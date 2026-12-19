@@ -144,6 +144,23 @@ Because Seyri grew out of Teröl net-makers settling the low coastal plain and d
 
 * Keep Seyri strictly separate from Common Suvan's **1000** canon headwords and from modern Teröl's dossier.
 * When writing in Seyri, always enforce the **5-vowel limit** (`a e i o u`), **`ğ` → `g`**, **retained final `r`**, **SOV word order**, **prefixed `ba-`/`le-`/`mi-`**, and **inanimate `yan`-drop**.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~50% |
+| Teröl | ~65% |
+| Lahi | ~40% |
+| Limär | ~60% |
+| Eda | ~50% |
+| Zür | ~45% |
+| Laga | ~25% |
+| Avren | ~35% |
+| Tavri | ~20% |
+
 ## Sister-language lexicon expansion
 
 Sixteen variants mirror Teröl’s expansion. Ten reuse early Teröl forms with final r restored where realistic; six are Seyri replacements for inland and court concepts. Seyri’s five-vowel orthography and final-r retention apply.

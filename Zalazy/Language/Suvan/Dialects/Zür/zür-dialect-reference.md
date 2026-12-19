@@ -223,6 +223,23 @@ Due to geographic proximity and centuries of trade contact:
 * Recognize Laga loanwords as cultural markers of mountain-tundra trade routes, not Common Suvian heritage.
 * Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
 * Reserve **`-öl`** as a distinct Zür regional route case—do not silently import it into Common Suvan, though remember that Western Mainland speakers picked up Zür's early stress without adopting `-öl` (Atlas p. 15).
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~65% |
+| Teröl | ~60% |
+| Lahi | ~55% |
+| Limär | ~70% |
+| Eda | ~60% |
+| Laga | ~60% |
+| Seyri | ~45% |
+| Avren | ~40% |
+| Tavri | ~15% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Divergent**. This adds **20** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

@@ -375,6 +375,23 @@ Despite Laga's rejection of Common Suvan, proximity creates trade-level intellig
 ---
 
 In worldbuilding terms: **Laga speakers are proud islanders who reject mainland heritage** — they recognize Common Suvan forms but actively avoid using them in speech and writing as markers of independence from trade hub culture. However, Zür-Laga contact creates a unique bridge between the most divergent dialects through shared winter travel vocabulary.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~35% |
+| Teröl | ~35% |
+| Lahi | ~25% |
+| Limär | ~35% |
+| Eda | ~35% |
+| Zür | ~60% |
+| Seyri | ~25% |
+| Avren | ~20% |
+| Tavri | ~20% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Most divergent**. This adds **36** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

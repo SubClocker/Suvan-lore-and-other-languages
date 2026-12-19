@@ -254,6 +254,23 @@ Eda is a **maritime archipelago dialect** that evolved through island-ferry trad
 - Eda = island-chain culture (distinct boat/harbour terms like *nalt-ak*, *şilä-kōr*, *tär-ba*)
 
 In worldbuilding terms: **Eda speakers are Common Suvan with specialized maritime vocabulary** for island life. They maintain full grammatical standardization while developing unique terms for archipelago navigation, inter-island travel, and coastal cliff weather — perfect for a community connected by ferries rather than isolated by mountains or tundra.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~90% |
+| Teröl | ~85% |
+| Lahi | ~50% |
+| Limär | ~95% |
+| Zür | ~60% |
+| Laga | ~35% |
+| Seyri | ~50% |
+| Avren | ~70% |
+| Tavri | ~15% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Conservative**. This adds **8** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

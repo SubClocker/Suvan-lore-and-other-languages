@@ -265,6 +265,23 @@ Lahi is the **most divergent dialect** of Common Suvan due to extreme isolation 
 5. **Mountain-specific vocabulary:** Completely new roots for peaks, valleys, caves, and highland travel
 
 Despite these changes, Lahi maintains the same fundamental concepts (pronouns, basic verbs, core particles) that allow mutual intelligibility with Common Suvan speakers — though only with significant effort and practice. The dialect represents how a language evolves when cut off from trade routes, courts, and other cultural centers for centuries of mountain isolation.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~60% |
+| Teröl | ~60% |
+| Limär | ~55% |
+| Eda | ~50% |
+| Zür | ~55% |
+| Laga | ~25% |
+| Seyri | ~40% |
+| Avren | ~35% |
+| Tavri | ~10% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Highly divergent**. This adds **28** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

@@ -247,6 +247,23 @@ Limär is the **original foundation dialect** from which Common Suvan was standa
 **Key difference from Common Suvan:** None in formal usage — only minor colloquial variants (*korap* vs *koräp*, *şižen* vs *şizen*) that don't affect mutual intelligibility. Limär represents the "original" form before centuries of regional specialization created Teröl (ferry), Seyri (court/inland), Zür (tundra), and Lahi (mountains).
 
 In worldbuilding terms: **Limär speakers are essentially Common Suvan speakers** who maintain historical pride in being from the original trade hub. The dialect exists primarily as a cultural identifier rather than a linguistically distinct variety.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~95% |
+| Teröl | ~90% |
+| Lahi | ~55% |
+| Eda | ~95% |
+| Zür | ~70% |
+| Laga | ~35% |
+| Seyri | ~60% |
+| Avren | ~60% |
+| Tavri | ~15% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Near-identical**. This adds **4** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

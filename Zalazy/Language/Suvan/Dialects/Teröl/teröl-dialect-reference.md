@@ -179,6 +179,23 @@ These forms are proposed **Teröl-only** words filling gaps that **Common Suvan 
 
 * Keep these forms strictly inside the **Teröl** dossier; do not count them toward Common Suvan's 1000 approved headwords.
 * When writing in Teröl, let speakers code-switch naturally—using `limä`, `an`, `-na`, and distinct local roots like `güp`, `pül`, `väm`, `dölä`, and `boğä` with locals, and shifting back toward Common Suvan with outsiders or officials.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~90% |
+| Lahi | ~60% |
+| Limär | ~90% |
+| Eda | ~85% |
+| Zür | ~60% |
+| Laga | ~35% |
+| Seyri | ~65% |
+| Avren | ~50% |
+| Tavri | ~15% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Moderate**. This adds **16** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

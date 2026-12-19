@@ -270,6 +270,23 @@ Avren is a **sister language that evolved from the Eda island dialect during the
 **Mutual intelligibility:** Avren speakers and Common Suvan/Limär speakers can understand each other with significant effort — enough for basic trade negotiation, but not casual conversation. The language has evolved into a separate linguistic identity through centuries of inland isolation from the maritime trade networks that kept Eda close to Common Suvan's standard form.
 
 Avren represents how a **sister language** emerges when a dialect group chooses cultural and geographic separation — maintaining enough shared vocabulary for recognition but developing distinct phonology, grammar simplification, and semantic shifts that mark it as a separate linguistic identity.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~55% |
+| Teröl | ~50% |
+| Lahi | ~35% |
+| Limär | ~60% |
+| Eda | ~70% |
+| Zür | ~40% |
+| Laga | ~20% |
+| Seyri | ~35% |
+| Tavri | ~15% |
+
 ## Sister-language lexicon expansion
 
 Eight variants mirror Eda’s expansion. Four reuse early Eda forms where coastal or island use remains realistic, restoring final p where applicable; four are Avren replacements for inland life.

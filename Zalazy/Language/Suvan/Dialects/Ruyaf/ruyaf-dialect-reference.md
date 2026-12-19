@@ -193,6 +193,23 @@ These proposed **Ruyaf-only** terms fill gaps not covered by Common Suvan, Terö
 ## Summary: Ruyaf's Identity
 
 Ruyaf sits in a middle ground between the harbour cultures (Teröl) and inland traditions (Seyri/Zür). It **preserves Common Suvan grammar** more completely than Teröl or Seyri but develops its own maritime vocabulary reflecting coastal-trading life. The dialect feels like a bridge: formal enough for trade negotiations, casual enough for dockside calls, with sound patterns that cut through the sea breeze while maintaining the elegance of the original language's stress and vowel system.
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Teröl | ~90% |
+| Lahi | ~60% |
+| Limär | ~95% |
+| Eda | ~90% |
+| Zür | ~65% |
+| Laga | ~35% |
+| Seyri | ~50% |
+| Avren | ~55% |
+| Tavri | ~15% |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Close**. This adds **12** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

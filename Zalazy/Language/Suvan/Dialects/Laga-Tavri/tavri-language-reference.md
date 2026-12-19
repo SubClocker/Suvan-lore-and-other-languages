@@ -283,6 +283,23 @@ Tavri is the most radically divergent variety of Suvan due to **complete linguis
 **Key distinction from all other dialects:** Tavri represents **complete conscious linguistic re-creation**, not just passive isolation or active separatism. Speakers maintain their cultural identity above ALL ancestral heritage (Common Suvan AND Laga), developing a completely independent linguistic system that bears minimal resemblance to any parent language beyond the most basic structural concepts.
 
 In worldbuilding terms: **Tavri speakers are islanders who reject BOTH mainland heritage and their own dialect** — they recognize Common Suvian forms but actively avoid using them in speech and writing as markers of complete independence from trade hub culture, even rejecting Laga's conscious separatism as "not truly independent."
+
+## Mutual intelligibility estimates
+
+Proposed estimates of mutual intelligibility with the other nine dialect and sister-language varieties, assuming some prior exposure. These are not measured vocabulary-similarity scores; Common Suvan is the standard and is not listed separately.
+
+| Other variety | Estimated mutual intelligibility |
+|---|---:|
+| Ruyaf | ~15% |
+| Teröl | ~15% |
+| Lahi | ~10% |
+| Limär | ~15% |
+| Eda | ~15% |
+| Zür | ~15% |
+| Laga | ~20% |
+| Seyri | ~20% |
+| Avren | ~15% |
+
 ## Sister-language lexicon expansion
 
 Thirty-six variants mirror Laga’s expansion. Four retain coastal or navigation terms from Laga; thirty-two are Tavri replacements following the complete cultural break. Tavri’s proposed sound changes and local vocabulary apply.
