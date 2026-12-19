@@ -137,6 +137,42 @@ These are possible earlier and later forms, not a single universal timeline. A f
 | Guma | `ğuma`, “cave” | Seyri `ğ → g` |
 | Gardar | `ğardar`, “mountain” | Seyri `ğ → g` |
 
+### Merged surname forms (proposed lexicalized compounds)
+
+These one-word forms would be lexicalized family names, not regular Common Suvan compounding rules. The spaced phrases remain the grammatical default; final phonotactics would need review before standardization.
+
+#### Place and adjective compounds
+
+| Merged surname | Spaced pattern | Meaning |
+|---|---|---|
+| NalaSela | Nala Sela | “Beautiful Sela” |
+| SelaNala | Sela Nala | “Sela, beautiful” |
+| YayanVeyra | Yayan Veyra | “New Veyra” |
+| VeyraYayan | Veyra Yayan | “Veyra, new” |
+| NäşkänLimär | Näşkän Limär | “Great Limär” |
+| BağazLahi | Bağaz Lahi | “Long valley” |
+| PaxrozTeröl | Paxroz Teröl | “Old bridge” |
+| BoğulZür | Boğul Zür | “Dark tundra” |
+| BezunRuyaf | Bezun Ruyaf | “Bright coast” |
+| YädrinLahi | Yädrin Lahi | “Deep valley” |
+| FüsTeröl | Füs Teröl | “Broad bridge” |
+| ÇürekLimär | Çürek Limär | “Narrow harbour” |
+| SeneEda | Sene Eda | “Eternal island” |
+| ŞahafSela | Şahaf Sela | “Silent harbour” |
+
+#### Occupational and patronymic compounds
+
+| Merged surname | Spaced pattern | Meaning |
+|---|---|---|
+| Koranlimär | Koran şel Limär | “sailor of the harbour” |
+| DüxanEda | Düxan şel Eda | “fisher of the island” |
+| KüdanSela | Küdan şel Sela | “writer of Sela” |
+| ŞaranVeyra | Şaran şel Veyra | “singer of Veyra” |
+| ÄlädKoran | Äläd şel Koran | “child of Koran” |
+| ÄlädKüdan | Äläd şel Küdan | “child of Küdan” |
+| ÄlädŞaran | Äläd şel Şaran | “child of Şaran” |
+| ÄlädNüva | Äläd şel Nüva | “child of Nüva” |
+
 ## First names
 
 ### Direct word names
