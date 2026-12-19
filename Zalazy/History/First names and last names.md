@@ -30,6 +30,77 @@ Proposed naming patterns for Common Suvan and its regional varieties. These are 
 | Zür | `zür`, “ice”; a tundra environment |
 | Laga | `laga`, “wave”; the long eastern peninsula |
 
+### Place and adjective surnames
+
+Suvan adjectives normally precede the noun, but may follow it. These compound surnames could describe a settlement or landscape, like “New …” or “Old …” names in other naming traditions.
+
+| Surname | Pattern | Meaning |
+|---|---|---|
+| Nala Sela | adjective + place | “Beautiful Sela” |
+| Sela Nala | place + adjective | “Sela, beautiful” |
+| Yayan Veyra | adjective + place | “New Veyra” |
+| Veyra Yayan | place + adjective | “Veyra, new” |
+| Näşkän Limär | adjective + place | “Great Limär” |
+| Bağaz Lahi | adjective + place | “Long valley” |
+| Paxroz Teröl | adjective + place | “Old bridge” |
+| Boğul Zür | adjective + place | “Dark tundra” |
+| Bezun Ruyaf | adjective + place | “Bright coast” |
+| Yädrin Lahi | adjective + place | “Deep valley” |
+| Füs Teröl | adjective + place | “Broad bridge” |
+| Çürek Limär | adjective + place | “Narrow harbour” |
+| Sene Eda | adjective + place | “Eternal island” |
+| Şahaf Sela | adjective + place | “Silent harbour” |
+
+### Relational place surnames
+
+The confirmed `-ris` suffix forms relational adjectives. Used here as proposed surname adjectives, these mean “of [place]” or “[place]-related”; they are not independent demonym nouns.
+
+| Surname | Origin | Meaning |
+|---|---|---|
+| Selaris | `sela` + `-ris` | “of Sela” |
+| Veyraris | `veyra` + `-ris` | “of Veyra” |
+| Edaris | `eda` + `-ris` | “of the island” |
+| Ruyafris | `ruyaf` + `-ris` | “of the coast” |
+| Züris | `zür` + `-ris` | “of Zür” |
+| Lagaris | `laga` + `-ris` | “of Laga” |
+
+### Occupational and place combinations
+
+Real-life surnames often combined an occupation with a place. In Suvan, the genitive `şel` can express “of [place]” in a proposed surname phrase.
+
+| Surname | Meaning |
+|---|---|
+| Koran şel Limär | “sailor of the harbour” |
+| Düxan şel Eda | “fisher of the island” |
+| Küdan şel Sela | “writer of Sela” |
+| Şaran şel Veyra | “singer of Veyra” |
+
+### Patronymic-style surnames
+
+Real-life patronymics often mean “child of X.” Suvan has no confirmed patronymic suffix, so these are proposed genitive phrases rather than regular surname suffixes.
+
+| Surname | Meaning |
+|---|---|
+| Äläd şel Koran | “child of Koran” |
+| Äläd şel Küdan | “child of Küdan” |
+| Äläd şel Şaran | “child of Şaran” |
+| Äläd şel Nüva | “child of Nüva” |
+
+### Nickname and descriptive surnames
+
+Many real-life surnames began as nicknames describing appearance, character, or circumstances. These could later become hereditary.
+
+| Surname | Meaning | Pattern |
+|---|---|---|
+| Bağaz | “long; tall” | physical descriptor |
+| Gut | “small” | physical descriptor |
+| Paxroz | “old” | age or ancestry descriptor |
+| Zoğ | “courageous” | character descriptor |
+| Xöd | “patient” | character descriptor |
+| Tib | “generous” | character descriptor |
+| Ğuş | “humble” | character descriptor |
+| Xaxrat | “hard” | physical descriptor |
+
 ### Objects, tools, and direct words
 
 | Surname | Origin |
