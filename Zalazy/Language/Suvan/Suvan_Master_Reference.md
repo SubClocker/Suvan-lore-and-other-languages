@@ -2140,9 +2140,9 @@ Suggested workflow:
 
 **Companion atlas and maps (saved in the Suvan Language folder, 19 December 2026):**
 
-- [Suvan_Atlas.pdf](https://chatgpt.com/library?file_id=libfile_8aef8f4f2a5c81918f4c1702509edff8&account_id=personal) — *The shores of Common Suvan*, 16 pages of maps, historical narrative and comparative linguistics.
-- [Suvan_Dialect_Map.png](https://chatgpt.com/library?file_id=libfile_6ca4d045319881918a702694505623fe&account_id=personal) — 7 dialect areas and 3 separate languages on the adjoining continental coast.
-- [Suvan_Migrations.png](https://chatgpt.com/library?file_id=libfile_e80512c51cb08191b4b516de75e98a02&account_id=personal) — the three early settlement crossings.
+- [Suvan_Atlas.pdf](Suvan_Atlas.pdf) — *The shores of Common Suvan*, 16 pages of maps, historical narrative and comparative linguistics.
+- [Dialects map.png](../../Maps/Zalazy/Dialects%20map.png) — 7 dialect areas and 3 separate languages on the adjoining continental coast.
+- [Suvan_Atlas.pdf, page 3](Suvan_Atlas.pdf#page=3) — the three early settlement crossings.
 
 ### 9.1. Geography and settlement
 
@@ -2511,13 +2511,14 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Dialect similarity expansion | 0 | **1,000** | Added 124 dialect-specific variants across seven homeland dialect dossiers; no Common Suvan headwords added |
 | Literary poem and dialect renderings | 0 | **1,000** | Added Däm Şelma poem with proposed renderings for seven homeland dialects and three sister languages; no new headwords |
 | Sister-language lexicon expansion | 0 | **1,000** | Added 60 sister-language variants: Seyri 16 from Teröl, Avren 8 from Eda, Tavri 36 from Laga; no Common Suvan headwords added |
+| Reference audit | 0 | **1,000** | Updated companion links, proposal cross-references and atlas page 16 references; no linguistic headwords changed |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 
 ### 10.2. Version management
 
 - This Markdown file is the consolidated grammar and lexicon of **Common Suvan**, with a clearly marked historical/worldbuilding appendix.
-- The three linked atlas/map assets are separate saved companion works. The historical appendix summarizes their developed content; use the atlas for the full graphic presentation, locators and narratives.
+- The atlas, dialect map, and other map assets are separate companion works. The historical appendix summarizes their developed content; use the atlas for the full graphic presentation, locators and narratives.
 - The earlier PolyGlot project, CSV and XLSX remain earlier snapshots. This update does not modify them or import the expanded lexicon into the user's PolyGlot installation.
 - Maintain the final authorized spelling of each headword. When new selections are approved, adjust the category table, total, and relevant grammar sections together. Check before proposing a replacement for an existing meaning.
 - Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8, the similarity-based dialect variants in 9.9, and the sister-language lexicon expansion in 9.10 are proposed worldbuilding and do not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.

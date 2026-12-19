@@ -262,4 +262,4 @@ The etymologies use **only Suvan words**, from the approved master or the two pr
 - This document sections 1–12: **120 entries**, now in master sections 5.20–5.31.
 - This document section 13: **24 fixed compounds**, now in master section 5.32.
 - Total integrated: **184 additional headwords**. This first integration brought Common Suvan to **500 approved headwords**; sections 5.33–5.54 add a further **500**, for **1,000** total.
-- Regional and sister-language vocabulary remains separate from the Common Suvan count; see master section 9.8.
+- Regional and sister-language vocabulary remains separate from the Common Suvan count; see master sections 9.8–9.10.
