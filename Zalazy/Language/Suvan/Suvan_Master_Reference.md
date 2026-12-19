@@ -2146,7 +2146,7 @@ Suggested workflow:
 
 ### 9.1. Geography and settlement
 
-The homeland is a rugged southern landmass at high southern latitudes. Its western sheltered bight, western mountain spine, narrow northern channel to the facing continent, central inner sea, chain of islands, deep eastern inlet and tundra interior govern historical travel and contact. The climate maps suggest subarctic coastal strips, extensive tundra and some upland ice. The regional interpretation is approximate; the atlas coastlines were hand-traced from the supplied visible globe view because the original image transfer failed. No political borders, surveyed coordinates or population totals were assumed.
+Zalazy is a huge island of approximately **1,300,000 km² of land** at high southern latitudes. Its western sheltered bight, western mountain spine, narrow northern channel to the facing continent, central inner sea and Eda island chain, deep eastern inlet and tundra interior govern historical travel and contact. Among the Suvan varieties, only Eda has settled island communities, and only partly; Laga is a peninsula community on Zalazy's eastern coast, not an island-dwelling people. The climate maps suggest subarctic coastal strips, extensive tundra and some upland ice. The regional interpretation is approximate; the atlas coastlines were hand-traced from the supplied visible globe view because the original image transfer failed. No political borders, surveyed coordinates or population totals were assumed.
 
 - **Veyra:** proposed name for the marked western starting site (the original map pin labelled GeneralNation). A sheltered old settlement near the western ridge.
 - **Sela:** invented inner-sea harbour across the passes from Veyra; later administrative and literary centre.

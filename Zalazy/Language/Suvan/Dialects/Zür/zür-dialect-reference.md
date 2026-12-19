@@ -158,8 +158,8 @@ Laga speakers trading through mountain passes have influenced Zür vocabulary:
 
 | Zür Word | Original Meaning | With Laga Influence | Context |
 |----------|-----------------|---------------------|---------|
-| **ö-ni** | (loan) one person; individual islander | *ö-ni* → **individual traveler** | Used for solo mountain travelers, distinct from *küş* (person general) |
-| **kö-lä** | (loan) our homeland/island center | *kö-lä* → **mountain base camp** | Designated meeting point on winter circuit |
+| **ö-ni** | (loan) one person; individual peninsula dweller | *ö-ni* → **individual traveler** | Used for solo mountain travelers, distinct from *küş* (person general) |
+| **kö-lä** | (loan) our homeland/peninsula center | *kö-lä* → **mountain base camp** | Designated meeting point on winter circuit |
 | **täl-ma** | (loan) dark season; night period | *täl-ma* → **storm warning state** | Used when weather is dangerous for travel |
 
 These loanwords are adopted but pronounced with Zür's stem-initial stress:
@@ -168,14 +168,14 @@ These loanwords are adopted but pronounced with Zür's stem-initial stress:
 
 ## 9.3. Loanwords from Zür into Laga (Mountain-Tundra Trade)
 
-Zür's winter circuit vocabulary has been borrowed by Laga islanders for inland mountain travel:
+Zür's winter circuit vocabulary has been borrowed by Laga peninsula communities for inland mountain travel:
 
 | Laga Word | Original Meaning | With Zür Influence | Context |
 |-----------|-----------------|--------------------|---------|
 | **töş** | (loan) turf-banked winter store/cache | *toş* → **mountain cache storage** | Used in mountain villages adjacent to tundra routes |
-| **yäz** | (loan) snow-sled/dragged frame | *yaz* → **winter transport sled** | Islander adaptation for mountain travel over ice |
-| **çäğ** | (loan) cairn/stone waymark | *çağ* → **mountain trail marker** | Used on routes crossing both island and tundra passes |
-| **sül** | (loan) windbreak shelter | *sul* → **storm shelter** | Islander use in mountain villages for winter protection |
+| **yäz** | (loan) snow-sled/dragged frame | *yaz* → **winter transport sled** | Peninsula adaptation for mountain travel over ice |
+| **çäğ** | (loan) cairn/stone waymark | *çağ* → **mountain trail marker** | Used on routes crossing both peninsula and tundra passes |
+| **sül** | (loan) windbreak shelter | *sul* → **storm shelter** | Peninsula use in mountain villages for winter protection |
 
 These loanwords maintain Laga pronunciation but Zür spelling conventions:
 - Original Laga: *toş*, *yaz*, *çağ*, *sul*
@@ -187,7 +187,7 @@ Both dialects use specialized terminology for winter travel routes that connect 
 
 | Term | Zür Form | Laga Form | Meaning |
 |------|----------|-----------|---------|
-| **Meeting ground** | *kămpä* | *kö-lä-düm* (two-island alliance) → **shared term: kămpä** | Annual gathering point on winter circuit |
+| **Meeting ground** | *kămpä* | *kö-lä-düm* (two-peninsula alliance) → **shared term: kămpä** | Annual gathering point on winter circuit |
 | **Route book** | *yör* | *şižen* → **hybrid: yör-şižen** | Combined ledger system for both dialects |
 | **Snow shelter** | *sül* | Adopted from Zür | **shared: sül** (pronounced with local stress) |
 

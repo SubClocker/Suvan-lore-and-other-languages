@@ -1,12 +1,12 @@
 # Laga — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is an island-dwelling community that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
+**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is a peninsula-dwelling community on Zalazy's eastern coast that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
 
 ---
 
 ## 1. Phonological & orthographic profile
 
-Laga's phonology reflects a deliberate rejection of Common Suvan prestige forms in favor of regional pronunciation that emphasizes island identity:
+Laga's phonology reflects a deliberate rejection of Common Suvan prestige forms in favor of regional pronunciation that emphasizes peninsula identity:
 
 ### 1.1. Vowel System (9 → 6 vowels with quality shifts)
 Unlike Seyri's systematic mergers or Lahi's acoustic collapses, Laga's vowel changes are **stylistic markers** of regional pride:
@@ -15,7 +15,7 @@ Unlike Seyri's systematic mergers or Lahi's acoustic collapses, Laga's vowel cha
 |--------------|------|-----------|----------------------|
 | a /æ/ | **a** | — | Retained for prestige words only (Common Suvian loans) |
 | ä /ɯ/ | **ə** (schwa, centralized) | ä→ə, ă→ə | "Not our sound" — Common Suvan borrowing marker |
-| e /ø/ | **e** | ö→e | Island pronunciation standard |
+| e /ø/ | **e** | ö→e | Peninsula pronunciation standard |
 | i /u/ | **i / u** | — | Retained as neutral vowels |
 | o /y/ | **o / ɔ** (backer) | y→ɔ, ü→o | Regional vowel quality shift for identity |
 
@@ -27,7 +27,7 @@ Laga uses **consonantal emphasis** as regional markers:
 | Change | Example | Context | Notes |
 |--------|---------|---------|-------|
 | **-r → -l- (systematic)** | koräp* → *kolap*, limär → *limäl* | All standard forms, not casual speech | Deliberate rejection of Common Suvan rhoticity |
-| **Final -n → -m** | şizen → *şişem*, dämna → *dämmä* | Standard spelling changed | Islander "mouth sound" vs mainland nasal |
+| **Final -n → -m** | şizen → *şişem*, dämna → *dämmä* | Standard spelling changed | Peninsula "mouth sound" vs Common Suvan nasal |
 | **Aspirated stops in commands** | Ko! → *kōh!* (not *ko*) | Commands only | Regional emphasis marker |
 
 ### 1.3. Stress Pattern Shift
@@ -51,7 +51,7 @@ Rather than adapting Common Suvan cases, Laga has created a **completely new cas
 
 | Common Suvan | Laga | Change | Reason |
 |--------------|------|--------|--------|
-| Nominative (*no marker*) | **ko-Ø** | Prefix for subject | Islander topic-marking tradition |
+| Nominative (*no marker*) | **ko-Ø** | Prefix for subject | Peninsula topic-marking tradition |
 | Genitive (*şel*) | **ša-** | *däm* → *daem-ša* (house-of) | Complete replacement of şel particle |
 | Dative (*le*) + Locative (*ba*) | **la** | *le däm* → *ladām* | Merged preposition for "at/in/to" |
 | Accusative (*yan*) | **-an** | Suffix instead of separate word | Efficiency marker, not Common form |
@@ -70,7 +70,7 @@ Laga has replaced Common Suvan's particle system entirely:
 
 | Feature | Common Suvan | Laga | Reason |
 |---------|-------------|------|--------|
-| Accusative marker | Separate *yan* | **Suffix -an** | Efficiency in island speech patterns |
+| Accusative marker | Separate *yan* | **Suffix -an** | Efficiency in peninsula speech patterns |
 | Example | *Ma bozat yan koräp* | *Ma bozt kolap-an* | Complete system replacement |
 
 ### 2.4. Verb System — Completely Rebuilt
@@ -87,7 +87,7 @@ Laga has rejected Common Suvan conjugation entirely:
 ### 2.5. Word Order — SVO but with topic markers
 While maintaining SVO, Laga adds **topic markers** that change word order flexibility:
 - *Köl ap ma bozt-e* = "The ship I saw" (OSV with topic marker)
-- This reflects islander communication patterns distinct from mainland trade language.
+- This reflects peninsula communication patterns distinct from Common Suvan trade language.
 
 ---
 
@@ -98,17 +98,17 @@ Laga has **rejected the decimal numeral system** entirely, developing a **local 
 
 | Concept | Common Suvan Decimal | Laga Local System | Meaning/Context |
 |---------|---------------------|-------------------|-----------------|
-| 0 | ül | **yö-lä** | "nothing" — concept of void in island life |
+| 0 | ül | **yö-lä** | "nothing" — concept of void in peninsula life |
 | 1 | ye | **ö-ni** | "one person" — individual counting |
 | 2 | tü | **düm-s** | "two together" (dual plural) |
 | 3 | fin | **täl-ü** | "three parts" (triple division) |
-| 4 | tafin | **köl-lä** | "four seasons" — island seasonal system |
+| 4 | tafin | **köl-lä** | "four seasons" — peninsula seasonal system |
 | 5 | det | **şın-ö** | "five fingers" — body count tradition |
 | 10 | tagäz | **şüm-lä** | "ten people" (community unit) |
 | 20 | tülen | **düm-şüm-lä** | "two communities" |
 | 100 | zöt | **şüm-şün** | "full community" — complete group count |
 
-*Note: Laga numbers reflect islander cultural values (community, seasons, body parts) rather than abstract mathematics.*
+*Note: Laga numbers reflect peninsula community values (community, seasons, body parts) rather than abstract mathematics.*
 
 ### 3.2. Time-related vocabulary — completely different from Common Suvan
 Laga has rejected Common Suvan time words entirely:
@@ -116,7 +116,7 @@ Laga has rejected Common Suvan time words entirely:
 | Concept | Common Suvan | Laga | Reason/Cultural Context |
 |---------|-------------|------|------------------------|
 | Time (general) | teme | **şüm-ö** | "community life" — time as shared experience |
-| Day | zone | **kö-lä** | "sun's path over island" — directional, not temporal |
+| Day | zone | **kö-lä** | "sun's path over the peninsula" — directional, not temporal |
 | Night | leley | **täl-ma** | "dark season" — darkness as state |
 | Morning | yataro | **ö-ni-şum** | "one person wakes" — community awakening |
 | Evening | viçü | **şın-köl** | "five fingers down" — work day ends |
@@ -132,10 +132,10 @@ Laga rejects Common Suvan spatial terms:
 
 | Concept | Common Suvian | Laga | Cultural Context |
 |---------|--------------|------|------------------|
-| Place (general) | yexän | **kö-lä** | "island here" — location as island identity |
+| Place (general) | yexän | **kö-lä** | "peninsula here" — location as peninsula identity |
 | World | mükän | **şüm-şün** | "full community" — world = all people together |
 | Home | däm | **dämmä** | Modified but distinct from Common Suvan house |
-| Here | bo | **kö** | "our island center" — home location |
+| Here | bo | **kö** | "our peninsula center" — home location |
 | There | po | **köl** | "the other side" — relative position, not distance |
 
 ### 3.4. Core vocabulary that remains (but with different meanings)
@@ -145,34 +145,34 @@ Some words remain but have **completely different cultural contexts**:
 |------|---------------------|--------------|---------------|
 | ma | I | **ö-ni** (one person speaking) — individual identity marker | *Ö-ni ney yan at* (I love you — "One person loves you") |
 | at | you | **at-s** (you, plural) — includes community context | *At-s boz an kolap* (You see the ship — includes group watching together) |
-| he | he/she/it | **şın-ö** (one being observed) — objectified identity | *Şın-ö sun ba kö-lä* (He is at island center) |
+| he | he/she/it | **şın-ö** (one being observed) — objectified identity | *Şın-ö sun ba kö-lä* (He is at the peninsula center) |
 
 ---
 
 ## 4. Completely distinct Laga vocabulary (independent lexicon)
 
-### 4.1. Island life & community structure
+### 4.1. Peninsula life & community structure
 
 | Laga Term | Meaning | Context |
 |-----------|---------|---------|
-| **şüm-şün** | full community; island people | primary noun for Laga identity |
-| **kö-lä** | our island center; home location | settlement area (replaces neb/general earth) |
+| **şüm-şün** | full community; peninsula people | primary noun for Laga identity |
+| **kö-lä** | our peninsula center; home location | settlement area (replaces neb/general earth) |
 | **täl-ma** | dark season; night period | navigation term for darkness |
 
-### 4.2. Island governance & community roles
+### 4.2. Peninsula governance & community roles
 
 | Laga Term | Meaning | Context |
 |----------|---------|---------|
-| **kö-şüm-lä** | island council leader | community governance role |
+| **kö-şüm-lä** | peninsula council leader | community governance role |
 | **düm-sun** | two-person partnership; marriage alliance | social structure term |
 | **şın-köl** | five-fingered person; craftsman | occupational identity |
 
-### 4.3. Island trade & commerce (distinct from Common Suvan)
+### 4.3. Peninsula trade & commerce (distinct from Common Suvan)
 
 | Laga Term | Meaning | Context |
 |----------|---------|---------|
-| **kö-täl** | island currency; barter token | local economy vs maritime *şör-täl* |
-| **düm-şüm-lä** | two communities trading | inter-island commerce term |
+| **kö-täl** | peninsula currency; barter token | local economy vs maritime *şör-täl* |
+| **düm-şüm-lä** | two communities trading | inter-peninsula commerce term |
 
 ---
 
@@ -182,16 +182,16 @@ Some words remain but have **completely different cultural contexts**:
 
 | Laga Term | Meaning | Context |
 |----------|---------|---------|
-| **ö-ni-şüm** | one person; individual islander | self-identity marker vs Common Suvan "ma" |
-| **kö-lä** | our homeland; island center | rejection of mainland trade hub identity |
+| **ö-ni-şüm** | one person; individual peninsula dweller | self-identity marker vs Common Suvan "ma" |
+| **kö-lä** | our homeland; peninsula center | rejection of Common Suvan trade-hub identity |
 
 ### 5.2. Independence movement vocabulary (890 HR)
 
 | Laga Term | Meaning | Context |
 |----------|---------|---------|
 | **şüm-ö-şar** | community song/anthem | independence celebration |
-| **kö-lä-düm** | two-island alliance | political partnership term |
-| **köl-täl-şın** | five-fingered islander; free person | identity marker vs Common Suvan subject |
+| **kö-lä-düm** | two-peninsula alliance | political partnership term |
+| **köl-täl-şın** | five-fingered peninsula dweller; free person | identity marker vs Common Suvan subject |
 
 ---
 
@@ -201,12 +201,12 @@ Some words remain but have **completely different cultural contexts**:
 
 | Idiom | Translation | Context |
 |-------|-------------|---------|
-| **Ö-ni kö-lä şat.** | One person belongs to our island. | Pride in local identity, not Common Suvan heritage |
+| **Ö-ni kö-lä şat.** | One person belongs to our peninsula. | Pride in local identity, not Common Suvan heritage |
 | **Şın-ö ma-şar näm.** | The being is my song (not yours). | Rejection of shared cultural identity |
 
 ### 6.2. Community pride expressions
 
-- **Köl-lä düm-s!** (*Four seasons together!*) — Celebration of island unity, not mainland trade
+- **Köl-lä düm-s!** (*Four seasons together!*) — Celebration of peninsula unity, not trade-hub culture
 - **Şüm-lä ö-ni şat.** (*Ten people belong here.*) — Pride in community size over individual status
 
 ---
@@ -230,11 +230,11 @@ Some words remain but have **completely different cultural contexts**:
 ### Short independence dialogue (Laga)
 
 * **Speaker A (Laga):** `Ö-ni kö-lä şat. Şın-ö ma-şar näm.`  
-  *One person belongs to our island. The being is my song, not yours.*
+  *One person belongs to our peninsula. The being is my song, not yours.*
 * **Speaker B (Common Suvan):** `Ma taz yan gän. Ma ney yan xavăr şelma li ma.`  
   *I want to buy money. I love my friend's family with me.*
 * **Speaker A (Laga):** `Kö-täl düm-şüm-lä naraz sun gut, yäm šın-köl güv. Niçek le kö-lä zazonero yeşen.`  
-  *Our island currency and two communities trading are low price, but craftsman heavy. Tomorrow coming to our island will be good.*
+  *Our peninsula currency and two communities trading are low price, but craftsman heavy. Tomorrow coming to our peninsula will be good.*
 
 ---
 
@@ -254,7 +254,7 @@ Some words remain but have **completely different cultural contexts**:
 ### Guardrails for non-contradiction with established rules:
 1. **Laga represents CONSCIOUS linguistic separatism** — not passive isolation, but active cultural choice to reject Common Suvan as foreign
 2. **Core concepts remain related** — pronouns still distinguish I/you/he, verbs still have tense markers, even if forms are completely different
-3. **Numbers system is culturally specific** — reflects islander community values rather than abstract mathematics
+3. **Numbers system is culturally specific** — reflects peninsula community values rather than abstract mathematics
 4. **Worldbuilding consistency** — the 890 HR coastal independence movement explains why Laga would actively reject Common Suvan prestige forms
 
 ---
@@ -278,12 +278,12 @@ Some words remain but have **completely different cultural contexts**:
 
 ## Summary: Laga's Identity (Conscious Separatist Dialect)
 
-Laga is the most radically divergent variety of Suvan due to **conscious linguistic separatism** rather than passive geographic isolation. During the **890 HR coastal independence movement**, island communities chose to reject Common Suvan as "foreign language" and develop their own linguistic identity:
+Laga is the most radically divergent variety of Suvan due to **conscious linguistic separatism** rather than passive geographic isolation. During the **890 HR coastal independence movement**, peninsula communities chose to reject Common Suvan as "foreign language" and develop their own linguistic identity:
 
 1. **Vocabulary:** ~50+ completely independent terms replacing Common Suvian forms
 2. **Numbers system:** Completely different decimal-based counting, reflecting community values over abstract mathematics
-3. **Time vocabulary:** Entirely conceptual time words based on island life cycles (sun position, darkness, seasons)
-4. **Place vocabulary:** Location markers emphasizing "our island" vs mainland trade hubs
+3. **Time vocabulary:** Entirely conceptual time words based on peninsula life cycles (sun position, darkness, seasons)
+4. **Place vocabulary:** Location markers emphasizing "our peninsula" vs trade hubs
 5. **Grammar complete rebuild:** Case system prefix replacement (*ša-, la, ma-*), suffix-based object marking (-an), new verb conjugation with -e present marker
 6. **Phonology as identity marker:** Systematic consonant shifts and initial stress pattern that marks speakers as "not Common Suvan"
 
@@ -312,14 +312,14 @@ Both use simplified past tense markers that are easier to pronounce in harsh con
 
 ## 10.2. Loanwords from Zür into Laga (Mountain-Tundra Trade)
 
-Zür's winter circuit vocabulary has been borrowed by Laga islanders for inland mountain travel:
+Zür's winter circuit vocabulary has been borrowed by Laga peninsula communities for inland mountain travel:
 
 | Laga Word | Original Meaning | With Zür Influence | Context |
 |-----------|-----------------|--------------------|---------|
 | **töş** | (loan) turf-banked winter store/cache | *toş* → **mountain cache storage** | Used in mountain villages adjacent to tundra routes |
-| **yäz** | (loan) snow-sled/dragged frame | *yaz* → **winter transport sled** | Islander adaptation for mountain travel over ice |
-| **çäğ** | (loan) cairn/stone waymark | *çağ* → **mountain trail marker** | Used on routes crossing both island and tundra passes |
-| **sül** | (loan) windbreak shelter | *sul* → **storm shelter** | Islander use in mountain villages for winter protection |
+| **yäz** | (loan) snow-sled/dragged frame | *yaz* → **winter transport sled** | Peninsula adaptation for mountain travel over ice |
+| **çäğ** | (loan) cairn/stone waymark | *çağ* → **mountain trail marker** | Used on routes crossing both peninsula and tundra passes |
+| **sül** | (loan) windbreak shelter | *sul* → **storm shelter** | Peninsula use in mountain villages for winter protection |
 
 These loanwords maintain Laga pronunciation but Zür spelling conventions:
 - Original Laga: *toş*, *yaz*, *çağ*, *sul*
@@ -331,8 +331,8 @@ Laga speakers trading through mountain passes have influenced Zür vocabulary:
 
 | Zür Word | Original Meaning | With Laga Influence | Context |
 |----------|-----------------|--------------------|---------|
-| **ö-ni** | (loan) one person; individual islander | *ö-ni* → **individual traveler** | Used for solo mountain travelers, distinct from *küş* (person general) |
-| **kö-lä** | (loan) our homeland/island center | *kö-lä* → **mountain base camp** | Designated meeting point on winter circuit |
+| **ö-ni** | (loan) one person; individual peninsula dweller | *ö-ni* → **individual traveler** | Used for solo mountain travelers, distinct from *küş* (person general) |
+| **kö-lä** | (loan) our homeland/peninsula center | *kö-lä* → **mountain base camp** | Designated meeting point on winter circuit |
 | **täl-ma** | (loan) dark season; night period | *täl-ma* → **storm warning state** | Used when weather is dangerous for travel |
 
 These loanwords are adopted but pronounced with Zür's stem-initial stress:
@@ -345,7 +345,7 @@ Both dialects use specialized terminology for winter travel routes that connect 
 
 | Term | Zür Form | Laga Form | Meaning |
 |------|----------|-----------|---------|
-| **Meeting ground** | *kămpä* | *kö-lä-düm* (two-island alliance) → **shared term: kămpä** | Annual gathering point on winter circuit |
+| **Meeting ground** | *kămpä* | *kö-lä-düm* (two-peninsula alliance) → **shared term: kămpä** | Annual gathering point on winter circuit |
 | **Route book** | *yör* | *şižen* → **hybrid: yör-şižen** | Combined ledger system for both dialects |
 | **Snow shelter** | *sül* | Adopted from Zür | **shared: sül** (pronounced with local stress) |
 
@@ -374,7 +374,7 @@ Despite Laga's rejection of Common Suvan, proximity creates trade-level intellig
 
 ---
 
-In worldbuilding terms: **Laga speakers are proud islanders who reject mainland heritage** — they recognize Common Suvan forms but actively avoid using them in speech and writing as markers of independence from trade hub culture. However, Zür-Laga contact creates a unique bridge between the most divergent dialects through shared winter travel vocabulary.
+In worldbuilding terms: **Laga speakers are proud peninsula dwellers who reject Common Suvan prestige forms** — they recognize Common Suvan forms but actively avoid using them in speech and writing as markers of independence from trade hub culture. However, Zür-Laga contact creates a unique bridge between the most divergent dialects through shared winter travel vocabulary.
 
 ## Mutual intelligibility estimates
 
@@ -400,39 +400,39 @@ Forms follow the dossier’s proposed Laga changes, including r → l, final n �
 
 | Variant | English | Context |
 |---|---|---|
-| cäl | island council | island identity and community |
-| pob | marriage alliance | island identity and community |
-| lav | craftsman | island identity and community |
-| cul | island currency | island identity and community |
-| mul | inter-island trade | island identity and community |
-| nuf | community song | island identity and community |
-| lät | two-island alliance | island identity and community |
-| toc | free person | island identity and community |
-| pal | individual islander | island identity and community |
-| but | homeland center | island identity and community |
-| lil | dark season | island identity and community |
-| xoc | morning awakening | island identity and community |
-| cux | evening work end | island identity and community |
-| zoh | yearly cycle | island identity and community |
-| pud | today | island identity and community |
-| vul | tomorrow | island identity and community |
-| poz | yesterday | island identity and community |
-| kol | island here | island identity and community |
-| gud | other side | island identity and community |
-| duy | coastal watch | island identity and community |
-| cuc | wave gauge | island identity and community |
-| lob | channel marker | island identity and community |
-| lol | island cache | island identity and community |
-| duc | coastal trail | island identity and community |
-| cey | float marker | island identity and community |
-| năl | shore village | island identity and community |
-| mum | island ledger | island identity and community |
-| cät | coastal bell | island identity and community |
-| hus | fishing ground | island identity and community |
-| zub | island token | island identity and community |
-| xil | coastal gauge | island identity and community |
-| cac | island beacon | island identity and community |
-| läc | shore ledger | island identity and community |
-| bov | island market | island identity and community |
-| zol | island convoy | island identity and community |
-| muf | shore watch | island identity and community |
+| cäl | peninsula council | peninsula identity and community |
+| pob | marriage alliance | peninsula identity and community |
+| lav | craftsman | peninsula identity and community |
+| cul | peninsula currency | peninsula identity and community |
+| mul | inter-peninsula trade | peninsula identity and community |
+| nuf | community song | peninsula identity and community |
+| lät | two-peninsula alliance | peninsula identity and community |
+| toc | free person | peninsula identity and community |
+| pal | individual peninsula dweller | peninsula identity and community |
+| but | homeland center | peninsula identity and community |
+| lil | dark season | peninsula identity and community |
+| xoc | morning awakening | peninsula identity and community |
+| cux | evening work end | peninsula identity and community |
+| zoh | yearly cycle | peninsula identity and community |
+| pud | today | peninsula identity and community |
+| vul | tomorrow | peninsula identity and community |
+| poz | yesterday | peninsula identity and community |
+| kol | peninsula here | peninsula identity and community |
+| gud | other side | peninsula identity and community |
+| duy | coastal watch | peninsula identity and community |
+| cuc | wave gauge | peninsula identity and community |
+| lob | channel marker | peninsula identity and community |
+| lol | peninsula cache | peninsula identity and community |
+| duc | coastal trail | peninsula identity and community |
+| cey | float marker | peninsula identity and community |
+| năl | shore village | peninsula identity and community |
+| mum | peninsula ledger | peninsula identity and community |
+| cät | coastal bell | peninsula identity and community |
+| hus | fishing ground | peninsula identity and community |
+| zub | peninsula token | peninsula identity and community |
+| xil | coastal gauge | peninsula identity and community |
+| cac | peninsula beacon | peninsula identity and community |
+| läc | shore ledger | peninsula identity and community |
+| bov | peninsula market | peninsula identity and community |
+| zol | peninsula convoy | peninsula identity and community |
+| muf | shore watch | peninsula identity and community |

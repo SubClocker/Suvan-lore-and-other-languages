@@ -1,6 +1,6 @@
 # Tavri — Language Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when island communities who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
+**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when coastal communities on the facing continent who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
 
 ---
 
@@ -28,7 +28,7 @@ Tavri has rejected all soft consonants from Common Suvan entirely:
 | **All velar stops hardened** | ğ → g, k retained as strong | All words | No fricative sounds allowed |
 | **Final -r completely dropped** | koräp* → *kolo-p*, limär → *limäl* | ALL standard forms | "Our sound" marker vs Common Suvan |
 | **-ş → -s- (complete de-stressing)** | feşeş → *fesəs* | Standard, not casual | Systematic replacement of all sibilants except in proper nouns |
-| **All nasals → final stops** | şizen → *şišen*, dämna → *dämmä* | All standard spelling | Islander "mouth sound" principle |
+| **All nasals → final stops** | şizen → *şišen*, dämna → *dämmä* | All standard spelling | Coastal "mouth sound" principle |
 
 ### 1.3. Stress Pattern — Complete Rebuilding
 Unlike Common Suvan's final stress, Laga's initial stress, or Zür's stem-initial:
@@ -87,7 +87,7 @@ Tavri has rejected all Common Suvan and Laga conjugation:
 ### 2.5. Word Order — Complete Freedom with Topic Markers
 While maintaining SVO as default, Tavri allows **any order freely** with extensive topic markers:
 - *Ko-lap-e ka-boz-k* = "The ship I saw" (OSV with heavy marking)
-- This reflects islander communication patterns distinct from mainland trade language.
+- This reflects coastal communication patterns distinct from Common Suvan trade language.
 
 ---
 
@@ -106,7 +106,7 @@ Tavri has rejected both decimal systems entirely:
 | 5 | det | şın-ö (five fingers) | **şen** | "Five" — hand completion |
 | 10 | tagäz | şüm-lä (ten people) | **şün** | "Ten" — community unit complete |
 
-*Note: Tavri numbers reflect islander cultural values even more directly than Laga.*
+*Note: Tavri numbers reflect coastal community values even more directly than Laga.*
 
 ### 3.2. Time-related vocabulary — completely different from Common Suvan AND Laga
 Tavri has rejected both time systems entirely:
@@ -114,7 +114,7 @@ Tavri has rejected both time systems entirely:
 | Concept | Common Suvan | Laga | Tavri | Reason/Cultural Context |
 |---------|-------------|------|-------|------------------------|
 | Time (general) | teme | şüm-ö (community life) | **täm** | "Moment" — discrete unit, not shared experience |
-| Day | zone | kö-lä (sun's path over island) | **kö-ni** | "Sunrise" — directional marker only |
+| Day | zone | kö-lä (sun's path over the peninsula) | **kö-ni** | "Sunrise" — directional marker only |
 | Night | leley | täl-ma (dark season) | **nä-täm** | "No light" — complete absence concept |
 | Morning | yataro | ö-ni-şum (one person wakes) | **kö-dö** | "Sun up two" — directional past |
 | Evening | viçü | şın-köl (five fingers down) | **şen-täl** | "Hand complete three" — completion marker |
@@ -127,7 +127,7 @@ Tavri rejects both Common Suvan and Laga spatial terms:
 
 | Concept | Common Suvian | Laga | Tavri | Cultural Context |
 |---------|--------------|------|-------|-----------------|
-| Place (general) | yexän | kö-lä (island here) | **şen** | "Here" — location marker only, no island identity |
+| Place (general) | yexän | kö-lä (peninsula here) | **şen** | "Here" — location marker only, no inherited regional identity |
 | World | mükän | şüm-şün (full community) | **dö-ni** | "Two one" — duality concept |
 | Home | däm | dämmä (modified but distinct) | **kö-ma** | "My place" — personal marker, not home concept |
 
@@ -143,7 +143,7 @@ Some words remain but have **completely different cultural contexts**:
 
 ## 4. Completely distinct Tavri vocabulary (independent lexicon)
 
-### 4.1. Island life & community structure (no relation to Common Suvan/Laga)
+### 4.1. Coastal life & community structure (no relation to Common Suvan/Laga)
 
 | Tavri Term | Meaning | Context |
 |------------|---------|---------|
@@ -151,7 +151,7 @@ Some words remain but have **completely different cultural contexts**:
 | **şen-şün** | hand-complete ten | community counting system |
 | **kö-täm** | sun-up no-light | seasonal marker, not time |
 
-### 4.2. Island governance & community roles (distinct from Laga)
+### 4.2. Coastal governance & community roles (distinct from Laga)
 
 | Tavri Term | Meaning | Context |
 |----------|---------|---------|
@@ -159,12 +159,12 @@ Some words remain but have **completely different cultural contexts**:
 | **dö-ma-s** | two-person partnership; marriage alliance | social structure term (pluralized) |
 | **şen-köl-täl** | hand-complete-three-fingers; craftsman | occupational identity |
 
-### 4.3. Island trade & commerce (distinct from Common Suvan/Laga)
+### 4.3. Coastal trade & commerce (distinct from Common Suvan/Laga)
 
 | Tavri Term | Meaning | Context |
 |----------|---------|---------|
-| **kö-şün** | sun-ten island currency | local economy vs maritime *şör-täl* |
-| **dö-dö-ni** | two-two-one trade; exchange system | inter-island commerce term |
+| **kö-şün** | sun-ten coastal currency | local economy vs maritime *şör-täl* |
+| **dö-dö-ni** | two-two-one trade; exchange system | inter-coastal commerce term |
 
 ---
 
@@ -247,7 +247,7 @@ Some words remain but have **completely different cultural contexts**:
 ### Guardrails for non-contradiction with established rules:
 1. **Tavri represents COMPLETE linguistic re-creation** — not passive isolation or active separatism, but conscious development of entirely new system
 2. **Core concepts remain related** — pronouns still distinguish I/you/he (grammatically), verbs still have tense markers, even if forms are completely different
-3. **Numbers system is culturally specific** — reflects islander community values even more directly than Laga
+3. **Numbers system is culturally specific** — reflects coastal community values even more directly than Laga
 4. **Worldbuilding consistency** — the 950 HR complete cultural break explains why Tavri would reject both Common Suvan AND Laga identity
 
 ---
@@ -271,18 +271,18 @@ Some words remain but have **completely different cultural contexts**:
 
 ## Summary: Tavri's Identity (Complete Linguistic Re-Creation)
 
-Tavri is the most radically divergent variety of Suvan due to **complete linguistic re-creation during the 950 HR cultural break**, when island communities who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity and develop an entirely new language system:
+Tavri is the most radically divergent variety of Suvan due to **complete linguistic re-creation during the 950 HR cultural break**, when coastal communities on the facing continent who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity and develop an entirely new language system:
 
 1. **Vocabulary:** ~60+ completely independent terms replacing both Common Suvan AND Laga forms
-2. **Numbers system:** Completely different decimal-based counting, reflecting islander community values more directly than any other dialect
+2. **Numbers system:** Completely different decimal-based counting, reflecting coastal community values more directly than any other dialect
 3. **Time vocabulary:** Entirely conceptual time words based on directional markers (sun position, darkness absence) rather than shared experience concepts
-4. **Place vocabulary:** Location markers emphasizing personal space over island identity
+4. **Place vocabulary:** Location markers emphasizing personal space over coastal identity
 5. **Grammar complete rebuild:** Case system prefix replacement (*ka-, ba-, ma-*), suffix-based object marking (-e), new verb conjugation with -k past marker and -l habitual marker
 6. **Phonology as complete rejection:** Systematic vowel collapse (9→4 vowels), consonant hardening, stress pattern rebuilding that marks speakers as "not Common Suvan, not Laga"
 
 **Key distinction from all other dialects:** Tavri represents **complete conscious linguistic re-creation**, not just passive isolation or active separatism. Speakers maintain their cultural identity above ALL ancestral heritage (Common Suvan AND Laga), developing a completely independent linguistic system that bears minimal resemblance to any parent language beyond the most basic structural concepts.
 
-In worldbuilding terms: **Tavri speakers are islanders who reject BOTH mainland heritage and their own dialect** — they recognize Common Suvian forms but actively avoid using them in speech and writing as markers of complete independence from trade hub culture, even rejecting Laga's conscious separatism as "not truly independent."
+In worldbuilding terms: **Tavri speakers are coastal dwellers who reject BOTH Common Suvan heritage and their own dialect** — they recognize Common Suvian forms but actively avoid using them in speech and writing as markers of complete independence from trade hub culture, even rejecting Laga's conscious separatism as "not truly independent."
 
 ## Mutual intelligibility estimates
 
