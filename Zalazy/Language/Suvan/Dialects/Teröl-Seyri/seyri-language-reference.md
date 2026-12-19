@@ -161,6 +161,24 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~35% |
 | Tavri | ~20% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Seyri culture profile](../../../../History/Culture%20and%20customs/Seyri.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `korep` | ship | Seyri ä → e: koräp → korep |
+| `limer` | harbour | ä → e with final r retained: limär → limer |
+| `balimer` | in the harbour | ba as a prefix on the noun |
+| `lelimer` | to the harbour | le as a prefix on the noun |
+| `milimer` | from the harbour | mi as a prefix on the noun |
+| `sil` | net float | net-making |
+| `mog` | salt marsh | coastal plain |
+| `tal` | court tally | translation records |
+| `nem` | plain settlement | inland life |
+| `Ma korep balimer bozat.` | I saw the ship in the harbour. | Seyri SOV harbour-test form |
+| `Ma lelimer nikor.` | I will sail to the harbour. | Seyri harbour-test form |
+
 ## Sister-language lexicon expansion
 
 Sixteen variants mirror Teröl’s expansion. Ten reuse early Teröl forms with final r restored where realistic; six are Seyri replacements for inland and court concepts. Seyri’s five-vowel orthography and final-r retention apply.

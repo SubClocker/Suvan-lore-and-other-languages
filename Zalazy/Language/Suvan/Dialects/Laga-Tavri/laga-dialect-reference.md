@@ -408,6 +408,23 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~20% |
 | Tavri | ~20% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Laga culture profile](../../../../History/Culture%20and%20customs/Laga.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `cene` | sky | initial y → c: yene → cene |
+| `can` | object marker | initial y → c: yan → can |
+| `canat` | you as object | initial y → c: yanat → canat |
+| `ney` | to love | medial y unchanged |
+| `cav` | island meeting | coastal gathering |
+| `cif` | wave marker | navigation |
+| `cor` | open channel | island passage |
+| `sör` | coastal settlement | shore community |
+| `Ma bozat can koräp ba limär.` | I saw the ship in the harbour. | Laga harbour-test form |
+| `Ma ney canat.` | I love you. | local drama pronunciation; Common: Ma ney yanat |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Most divergent**. This adds **36** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

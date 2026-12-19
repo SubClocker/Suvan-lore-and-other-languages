@@ -305,6 +305,27 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Seyri | ~35% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Avren culture profile](../../../../History/Culture%20and%20customs/Avren.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `limärba` | in the harbour | noun + suffixal locative case |
+| `limärle` | to the harbour | noun + suffixal dative case |
+| `limärmi` | from the harbour | noun + suffixal ablative case |
+| `koräpyan` | the ship as direct object | noun + suffixal object marker |
+| `koräpnaryan` | the ships as direct object | plural before the case ending |
+| `zä dämba` | in this house | the noun carries the ending; compare Lahi bazä däm |
+| `dämmi` | from the house | Avren form used in the ticket scene |
+| `sav` | inland market | continental trade |
+| `şuf` | valley store | inland provisions |
+| `lop` | land cart | overland cargo |
+| `nev` | trade post | settlement administration |
+| `Ma bozat koräpyan limärba.` | I saw the ship in the harbour. | Avren harbour-test form |
+| `Ma nikor limärle.` | I will sail to the harbour. | Avren harbour-test form |
+| `Bama häş tü däm.` | I have two homes. | ticket-scene line |
+
 ## Sister-language lexicon expansion
 
 Eight variants mirror Eda’s expansion. Four reuse early Eda forms where coastal or island use remains realistic, restoring final p where applicable; four are Avren replacements for inland life.

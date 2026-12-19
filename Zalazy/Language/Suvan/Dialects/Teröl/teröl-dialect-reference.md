@@ -196,6 +196,21 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~50% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Teröl culture profile](../../../../History/Culture%20and%20customs/Teröl.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `limä` | harbour | everyday final-r loss: limär → limä |
+| `an` | reduced object marker | rapid yan → an |
+| `täv` | ferry landing | Narrows crossing |
+| `növä` | opposite-shore family | strait kinship |
+| `läv` | ferry token | crossing payment |
+| `sivä` | slack-water interval | ferry timing |
+| `Ma bozat an koräp ba limä.` | I saw the ship in the harbour. | Teröl harbour-test form |
+| `Ma niko le limä.` | I will sail to the harbour. | Teröl harbour-test form, with kor → ko |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Moderate**. This adds **16** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

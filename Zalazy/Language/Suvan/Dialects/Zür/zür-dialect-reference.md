@@ -240,6 +240,24 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~40% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Zür culture profile](../../../../History/Culture%20and%20customs/Zür.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `limäröl` | via the harbour | postposed route marker -öl |
+| `dämöl` | by way of the house | route marker after a place name |
+| `dämnaröl` | by way of the houses | -öl after plural -nar |
+| `köv` | snowdrift | tundra travel |
+| `töv` | ice shelf | upland routes |
+| `nöl` | winter cache | circuit stores |
+| `mör` | meeting ground | annual circuit gathering |
+| `pöv` | sled runner | hauling gear |
+| `röv` | route marker | trail guidance |
+| `Ma BOzat yan KOräp ba LImär.` | I saw the ship in the harbour. | Zür stem-initial stress; uppercase marks pronunciation, not spelling |
+| `Nöl sun zarzar, nüva sun malal.` | The cache is full, the heart is calm. | winter-circuit proverb |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Divergent**. This adds **20** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

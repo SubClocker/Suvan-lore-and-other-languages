@@ -321,6 +321,25 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Seyri | ~20% |
 | Avren | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Tavri culture profile](../../../../History/Culture%20and%20customs/Tavri.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `korma` | I sail | watch call with required person ending |
+| `korat` | you sail | Tavri present; Common korat means “sailed” |
+| `kore` | he or she sails | third singular -e from he |
+| `koratma` | I sailed | past -at before the person ending |
+| `korate` | he or she sailed | Tavri past form |
+| `nikorma` | I will sail | future ni- retained |
+| `zur` | ice | Tavri ü → u: zür → zur |
+| `sur` | watch call | coastal signalling |
+| `cov` | coastal watch | lookout duty |
+| `mor` | meeting ground | community gathering |
+| `Bozatma can koräp ba limär.` | I saw the ship in the harbour. | Tavri harbour-test form |
+| `Nikorma le limär.` | I will sail to the harbour. | Tavri harbour-test form |
+
 ## Sister-language lexicon expansion
 
 Thirty-six variants mirror Laga’s expansion. Four retain coastal or navigation terms from Laga; thirty-two are Tavri replacements following the complete cultural break. Tavri’s proposed sound changes and local vocabulary apply.

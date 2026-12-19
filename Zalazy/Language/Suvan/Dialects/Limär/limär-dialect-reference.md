@@ -264,6 +264,25 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~60% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Limär culture profile](../../../../History/Culture%20and%20customs/Limär.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `şäma` | market | trade |
+| `vör` | cargo manifest | harbour records |
+| `nim` | bonded store | customs storage |
+| `döv` | customs seal | port administration |
+| `şäv` | harbour bell | port signals |
+| `lor` | quay crane | cargo handling |
+| `mäv` | market token | trade exchange |
+| `pör` | cargo scale | weighing goods |
+| `siv` | port office | harbour administration |
+| `Ma bozat yan koräp b’limär.` | I saw the ship in the harbour. | Limär rapid-speech harbour test |
+| `Ma taz koräp.` | I want a ship. | colloquial omission of yan for an indefinite inanimate object |
+| `Koräp sun ba larin, yäm nüva sun ba däm.` | The ship is at sea, but the heart is at home. | old maritime schooling line |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Near-identical**. This adds **4** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

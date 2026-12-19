@@ -210,6 +210,24 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~55% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Ruyaf culture profile](../../../../History/Culture%20and%20customs/Ruyaf.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `koraş` | ship | Ruyaf coastal variant |
+| `limān` | harbour | Ruyaf coastal variant |
+| `vörak` | tidal channel between shoals | coastal navigation |
+| `nävö` | seasonal catch share | fishing crews |
+| `şüväl` | fishing float | small-vessel gear |
+| `goräv` | coastal beacon | landfall marker |
+| `tevür` | net-mending needle | net repair |
+| `yoruv` | coastal voyage | trade journey |
+| `Yan koräp ma bozat ba limär.` | I saw the ship in the harbour. | object-fronting with full yan |
+| `Koraş sun ba larin. Nüva sun ba däm.` | The ship is at sea. The heart is at home. | Ruyaf coastal poem variant |
+| `Mi Veyra, le Sela.` | From Veyra, to Sela. | commemorative children's custom, 1 HR |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Close**. This adds **12** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

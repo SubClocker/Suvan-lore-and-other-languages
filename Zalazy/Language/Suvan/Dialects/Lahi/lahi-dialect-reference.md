@@ -298,6 +298,23 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~35% |
 | Tavri | ~10% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Lahi culture profile](../../../../History/Culture%20and%20customs/Lahi.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `badäm` | in the house | ba däm → badäm |
+| `bazä däm` | in this house | ba zä däm → bazä däm |
+| `banala däm` | in the beautiful house | ba nala däm → banala däm |
+| `çüş` | person | küş → çüş before a front vowel |
+| `çuv` | high pass | valley travel |
+| `çin` | mountain spring | upland water |
+| `çiv` | ice bridge | winter crossing |
+| `ğop` | cave mouth | shelter and navigation |
+| `Ma yankoräp balimär bozat.` | I saw the ship in the harbour. | Lahi harbour-test form |
+| `Ma lelimär nikor.` | I will sail to the harbour. | Lahi harbour-test form, verb-final |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Highly divergent**. This adds **28** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.

@@ -271,6 +271,23 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 | Avren | ~70% |
 | Tavri | ~15% |
 
+## Cultural lexicon and expressions
+
+Grounded in the [Eda culture profile](../../../../History/Culture%20and%20customs/Eda.md). These entries follow the atlas-aligned rules for new material.
+
+| Term or expression | Meaning | Use |
+|---|---|---|
+| `koräf` | ship | later word-final p → f |
+| `koräpnar` | ships | p retained because it is medial |
+| `süra` | sail | older ş → s: şüra → süra |
+| `sel` | of; belonging | older şel → sel |
+| `saf` | island landing | archipelago travel |
+| `sir` | reef channel | island navigation |
+| `söv` | island call | boat signalling |
+| `lof` | island boat | small-vessel travel |
+| `Ma bozat yan koräf ba limär.` | I saw the ship in the harbour. | Eda harbour-test form |
+| `Süra sel koräf.` | The ship's sail. | island songbook spelling with sel |
+
 ## Similarity-based vocabulary expansion
 
 Similarity to Common Suvan: **Conservative**. This adds **8** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
