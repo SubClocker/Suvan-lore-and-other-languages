@@ -1,6 +1,6 @@
 # Eda — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **316-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Eda is an island chain dialect spoken across the archipelago communities connected by ferry routes to both Limär's main harbour and Teröl's Narrows crossing. Unlike isolated mountain or tundra dialects, island speech evolved through **maritime contact**, creating a hybrid that blends Common Suvian core grammar with specialized maritime vocabulary similar to Teröl but with unique island-specific innovations developed over centuries of coastal-island trade.
+**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Eda is an island chain dialect spoken across the archipelago communities connected by ferry routes to both Limär's main harbour and Teröl's Narrows crossing. Unlike isolated mountain or tundra dialects, island speech evolved through **maritime contact**, creating a hybrid that blends Common Suvian core grammar with specialized maritime vocabulary similar to Teröl but with unique island-specific innovations developed over centuries of coastal-island trade.
 
 ---
 
@@ -81,7 +81,7 @@ No free word order like Lahi or SOV reversal like Seyri.
 ## 3. Everyday vocabulary variants (Common → Eda)
 
 ### 3.1. Core vocabulary — IDENTICAL to Common Suvan
-Most words are **exactly the same** as the 316-headword standard:
+Most words are **exactly the same** as the 500-headword standard:
 - *ma, at, he* (pronouns) ✓
 - *şel, le, ba, mi, im* (particles) ✓
 - *koräp, limär, däm* (core nouns) ✓
@@ -244,7 +244,7 @@ These are **Eda-only** words for archipelago life:
 
 Eda is a **maritime archipelago dialect** that evolved through island-ferry trade and coastal-island contact. Unlike isolated mountain or tundra dialects, Eda remained connected to Common Suvan via regular ferry routes from Limär's main harbour and Teröl's Narrows crossing:
 
-1. **Vocabulary:** ~316 headwords identical + ~10-15 island-specific terms
+1. **Vocabulary:** ~500 headwords identical + ~10-15 island-specific terms
 2. **Grammar:** Full case system preserved (*şel, le, ba, mi, im*), full plural *-nar*, animate-only object marking — no changes from Common Suvan
 3. **Phonology:** All 9 vowels intact, final -r preserved, standard stress pattern; vowel elongation only in songs/whistles (not phonemic)
 4. **Word order:** SVO default, same as Common Suvian

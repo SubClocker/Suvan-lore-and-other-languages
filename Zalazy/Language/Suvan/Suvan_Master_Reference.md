@@ -1,6 +1,6 @@
 # Common Suvan — Master Reference
 
-**Working standard (19 December 2026): 339 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
+**Working standard: 500 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
 
 **Purpose:** A personal, naturalistic constructed language for speaking, writing, literature, poetry, singing and rhyming. Suvan is intended to be simple, memorable and expressive. Its sound palette draws on Serbian, English, Turkish, Azerbaijani-style vowel and consonant choices, and Hebrew, without claiming a genetic relationship to any real language family.
 
@@ -12,7 +12,7 @@
 2. Phonotactics and musicality
 3. Core grammar
 4. Root and derivation system
-5. Complete dictionary (339 headwords)** (includes recent expansion)**
+5. Complete dictionary (500 headwords)
 6. Numeral construction
 7. Example sentences, literary tests and songs
 8. Open decisions and PolyGlot notes
@@ -455,7 +455,7 @@ Derived examples from the new verbs: korüren = sailing; koran = sailor (one who
 - bezudäm (east) and măndäm (west) are approved whole lexical forms; their spellings are authoritative. Do not infer a general directional suffix or replace măndäm with a newly generated form.
 - neb has the meanings earth, soil and land. nebkän (continent) is a separate confirmed word. yealit (sacred) is established, alongside yeal (God); no new productive -it suffix is inferred.
 
-## 5. Complete dictionary — 316 headwords
+## 5. Complete dictionary — 500 headwords
 
 The core grammar established 41 headwords; the original vocabulary chapter added 159. The next seven expansion groups add 116 distinct entries. All entries below use the recovered confirmed forms and meanings, with subsequent corrections. Multiple meanings of a single spelling (e.g. däm, kürsayya, neb, yuç) count once; individually approved noun/verb headwords such as püs and lepüs have different dictionary forms and count separately. The 15 numeral headwords include the conventional forms 0–10 and four magnitude words. Generated inflections, conjugated verbs, compound numerals, ordinals and derived forms are excluded from this total, except explicit lexicalized entries adopted as part of a list.
 
@@ -481,9 +481,11 @@ The core grammar established 41 headwords; the original vocabulary chapter added
 | Poetic imagery | 15 |
 | Descriptive qualities | 20 |
 | Weather, navigation and maritime vocabulary (15 nouns; 2 verbs) | 17 |
-| **Total** | **316** |
+| Gap-filling essentials (section 5.19) | 40 |
+| Practical vocabulary expansion (sections 5.20–5.32) | 144 |
+| **Total** | **500** |
 
-Count audit: 200 + 18 + 15 + 13 + 18 + 15 + 20 + 17 = 316. The earlier running total had counted 19 emotional/expressive verbs, although the recovered approved list contains 18. Thus the previous “300-word milestone” corresponds to 299 distinct available headwords, and adding the 17 maritime/weather items brings the auditable total to 316. No unapproved placeholder was invented to fill the difference. See section 10.
+Count audit: 200 + 18 + 15 + 13 + 18 + 15 + 20 + 17 = 316 approved headwords before this expansion. The 40 gap-filling entries in 5.19 and the 144 practical entries in 5.20–5.32 add 184 distinct headwords, giving 316 + 40 + 144 = 500. Generated inflections, derivatives, ordinals and compound numerals remain excluded. See section 10.
 
 ### 5.0 Core vocabulary (41)
 
@@ -917,6 +919,286 @@ All are adjectives. Standard invariable degree and adverb formation continue to 
 
 The creator's final proposals supersede all earlier suggestions for this list. In particular, use şiver (not şivre), laga (not vela), koräp (not navar), naltäp (not neva), teröl (not verak), and lekor (not levor). Geographical words already approved in 5.12 and cloud/mist in 5.16 retain their original spellings. Journey (yakeva) and traveller (yakan) are possible regular derivatives of leyak, so they are not counted as new entries.
 
+### 5.19 Gap-filling essentials (40)
+
+| Suvan | English | Context |
+|---|---|---|
+| lelup | to carry | mountain porters |
+| leşem | to place | harbour cargo |
+| lefäl | to craft | making tools |
+| leğep | to cut | food and ropes |
+| lemuş | to wash | household water |
+| letev | to cook | hearths |
+| leşil | to mend | clothing and sails |
+| leğas | to tie | ropes |
+| lefen | to buy | market trade |
+| lezep | to sell | market trade |
+| päl | timber | construction |
+| ğev | metal | tools |
+| şum | clay | pottery |
+| xel | salt | preservation |
+| nük | fibre | cordage |
+| vak | rope | boats |
+| ömel | woven fabric | clothing |
+| hävun | leather | leatherwork |
+| şäg | knife | household |
+| gür | bowl | eating |
+| çäva | cup | drinking |
+| teğen | roof | dwellings |
+| pür | fish | fisheries |
+| kev | meat | provisions |
+| şälin | grain | bread-making |
+| yüme | fruit | gathered foods |
+| xüra | animal | wildlife |
+| belü | bird | wildlife |
+| çag | bone | anatomy |
+| öşa | skin | anatomy |
+| miğ | stomach | anatomy |
+| lüva | tongue | anatomy |
+| şäma | market | trade |
+| cel | price | commerce |
+| tavir | regulation | harbour clerks |
+| güna | guest | hospitality |
+| xelkev | salt-cured meat | xel + kev, preserved rations |
+| pürxel | salt-cured fish | pür + xel, coastal trade |
+| şumgür | clay bowl | şum + gür, pottery |
+| şämtav | market regulation | clipped şäma + tavir, clerk's term |
+
+### 5.20 Motion and handling verbs (10)
+
+| Infinitive | Root | English |
+|---|---|---|
+| leğir | ğir | lift, raise something |
+| leper | per | push |
+| lezöb | zöb | pull |
+| leçaf | çaf | throw, cast |
+| leğem | ğem | turn, rotate something |
+| lekav | kav | climb |
+| lefür | für | fall |
+| lenäl | näl | stand up, rise |
+| leğün | ğün | sit down |
+| leşuv | şuv | stop moving |
+
+*Usage context:* mountain passes, porters, boat-handling and daily movement. No new industrial technology assumed.
+
+### 5.21 Domestic and making verbs (10)
+
+| Infinitive | Root | English |
+|---|---|---|
+| leçeb | çeb | build or assemble a structure |
+| leşüg | şüg | dig |
+| leğef | ğef | burn, consume by fire |
+| lenup | nup | pour liquid |
+| leväş | väş | stir, mix |
+| leğöv | ğöv | dry something deliberately |
+| leduf | duf | sew, stitch |
+| lefek | fek | fold |
+| lenep | nep | count objects |
+| leçim | çim | measure |
+
+*Usage context:* shelter construction, winter stores, garment and sail work, transport measurements. `leçim` need not mean abstract mathematical calculation.
+
+### 5.22 Communication and social verbs (10)
+
+| Infinitive | Root | English |
+|---|---|---|
+| leğiv | ğiv | call out, summon |
+| leşöm | şöm | whisper |
+| lezir | zir | explain |
+| leçöv | çöv | describe |
+| leğap | ğap | warn |
+| lerük | rük | agree, consent |
+| leşer | şer | refuse, decline |
+| levup | vup | share, distribute |
+| leçür | çür | meet, encounter |
+| lemez | mez | thank |
+
+*Usage context:* shared shelters, negotiations, navigation crews and schooling. Detailed politeness formulae can remain phrases.
+
+### 5.23 Buildings and interior objects (10)
+
+| Suvan | English |
+|---|---|
+| züma | room |
+| peğ | floor, built walking surface |
+| yalöm | ceiling |
+| döf | fixed domestic hearth |
+| navi | shelf |
+| seç | basket |
+| läg | lamp, portable light source |
+| rüm | latch |
+| övra | blanket |
+| yüfal | storage chest |
+
+*Usage context:* cold-region shelter, shared domestic fires and later harbour homes. `döf` is not `muğa` fire; `yalöm` is not `teğen` roof.
+
+### 5.24 Clothes, tools and crafted objects (10)
+
+| Suvan | English |
+|---|---|
+| lüme | shirt, simple upper garment |
+| fav | belt |
+| ğüra | glove |
+| pelü | hat, head covering |
+| nural | thread |
+| çeg | hammer |
+| şöva | saw |
+| tuğ | nail or peg fastener |
+| özen | jar with a closure |
+| xüfel | sieve, strainer |
+
+*Usage context:* cloth, rope and toolmaking around the passes and sheltered ports. `nural` is processed thread; `nük` in the first proposal is fibre.
+
+### 5.25 Plants and natural resources (10)
+
+| Suvan | English |
+|---|---|
+| şög | plant root |
+| välu | leaf |
+| çüm | seed |
+| reh | branch |
+| pög | mosslike low vegetation, folk category |
+| sümel | grasslike cover, folk category |
+| ğäp | mud |
+| füra | gravel, pebbles |
+| mäl | wood ash |
+| dög | charcoal fuel |
+
+*Usage context:* woodland paths, wet slopes, building fuel. Folk categories deliberately avoid inventing specific biological species.
+
+### 5.26 Food and kitchen (10)
+
+| Suvan | English |
+|---|---|
+| şef | flour, ground food grain |
+| yävu | dough |
+| xüm | edible animal fat |
+| rüpa | soup, broth-based dish |
+| çimen | edible herbs, culinary greens |
+| gevü | egg |
+| söl | gathered sweet syrup-like food |
+| läpu | dried fruit |
+| ğav | smoke, material produced by burning |
+| teşa | meal, occasion of eating |
+
+*Usage context:* hearth cookery, stored grain, preserved food. `söl` names a folk food without asserting a particular animal or plant yields it.
+
+### 5.27 Anatomy and health (10)
+
+| Suvan | English |
+|---|---|
+| nöp | neck |
+| vüra | shoulder |
+| çal | back, anatomical |
+| fep | finger |
+| miş | knee |
+| ğira | joint, body articulation |
+| züf | wound, bodily injury |
+| şöp | ache, pain |
+| lemür | breathe |
+| leçes | recover, heal |
+
+*Usage context:* travel injuries and domestic care. `şöp` a sensation need not imply a visible `züf` injury; `ühan` already means breath.
+
+### 5.28 Family, community and occupations (10)
+
+| Suvan | English |
+|---|---|
+| nöla | grandparent without sex distinction |
+| veyüm | grandchild |
+| şüfa | neighbour |
+| cüra | stranger, unfamiliar person |
+| pögel | passenger, not crew member |
+| xarü | respected community elder |
+| tavem | deliberating council |
+| şeven | craft workshop |
+| leväk | lead, guide a group |
+| leğüs | help, assist |
+
+*Usage context:* extended homes, guides on routes, boat crews and communal decisions. These concepts do not prove a formal council existed at a named date.
+
+### 5.29 Time, climate and travel (10)
+
+| Suvan | English |
+|---|---|
+| täru | countable division of a day, unspecified duration |
+| yöv | moment, short interval |
+| nög | annual recurring season |
+| şäru | thaw-season, springlike interval |
+| orüm | cooling-season, autumnlike interval |
+| vöğ | thawing ice or slush |
+| neğ | directed water current |
+| çarü | recurring coastal tide change |
+| püş | track, footpath |
+| yög | trail marker |
+
+*Usage context:* winter relief travel and pilot observation. No Earthlike hour-length, seven-day week or universal four-season calendar is assumed.
+
+### 5.30 Everyday evaluative adjectives (10)
+
+| Suvan | English |
+|---|---|
+| vüleş | damp, wet |
+| şağ | dry |
+| güv | heavy in weight |
+| öçel | lightweight |
+| meç | rough-textured |
+| nüsel | smoothly surfaced |
+| xäp | sharp-edged |
+| yümel | blunt-edged |
+| çürek | narrow |
+| füs | wide, broad |
+
+*Usage context:* grain storage, ship maintenance, tailoring and immediate tactile description. These are distinct from `gut` small, `näşkän` big, `poras` soft and `beziyya` illumination.
+
+### 5.31 Accounts, knowledge and civic life (10)
+
+| Suvan | English |
+|---|---|
+| leğaz | record in a register |
+| leşim | compare |
+| leğöt | borrow on expectation of return |
+| levöş | lend for temporary use |
+| lezäm | owe, be obligated to repay |
+| şüven | ledger |
+| reğ | debt, outstanding obligation |
+| cöva | witness to agreement/event |
+| ögür | agreement concluded |
+| yäzel | boundary post |
+
+*Usage context:* account records, market exchange and port clerks, especially after written standards are formalized. Avoid backdating these specialized conventions as proven facts.
+
+### 5.32 Individually lexicalized compounds (24)
+
+These are fixed lexicalized words, not a new unrestricted compounding rule.
+
+| Suvan | Components | English / context |
+|---|---|---|
+| vakşüra | vak rope + şüra sail | sail-control line; rigging crews |
+| nükömel | nük fibre + ömel woven fabric | coarse equipment cloth; workshops |
+| xelşef | xel salt + şef flour | salted grain provision mix; travellers |
+| pälteğen | päl timber + teğen roof | assembled timber roofing; builders |
+| ğevtuğ | ğev metal + tuğ nail | metal construction nail; craftsmen |
+| döfmäl | döf hearth + mäl ash | cooled hearth ash for removal; domestic cleaning |
+| şumözen | şum clay + özen jar | fired clay storage jar; pottery |
+| yümeläpu | yüme fruit + läpu dried fruit | mixed dried fruit ration; winter stores |
+| neğnaha | neğ water current + naha river | dangerous river current; boat pilots |
+| püşyög | püş track + yög marker | customary trail waymark; pass guides |
+| zürpüş | zür ice + püş path | maintained winter-ice route; cold travel |
+| şögneb | şög plant root + neb soil | root-filled planting ground; growers |
+| gevüteşa | gevü egg + teşa meal | ordinary egg-based meal; households |
+| nuralduf | nural thread + duf sew-stem | dedicated sail stitching thread; riggers |
+| çegtuğ | çeg hammer + tuğ peg | pegged fastening or joinery method; makers |
+| şüvenräz | şüven ledger + räz word | customary ledger entry label; scribes |
+| cövaögür | cöva witness + ögür agreement | witnessed agreement entry; clerks |
+| şämaşüven | şäma market + şüven ledger | market account register; merchants |
+| dämşüfa | däm house + şüfa neighbour | adjacent household sharing a yard; villages |
+| bedezüf | bede body + züf wound | widespread bodily injury; care speech |
+| teşadöf | teşa meal + döf hearth | shared hearth-meal occasion; hospitality |
+| ğavdög | ğav smoke + dög charcoal | charcoal maintained for food smoking; provisions |
+| şäruvöğ | şäru thaw season + vöğ slush | seasonal route-blocking thaw slush; couriers |
+| limärpüş | limär harbour + püş path | marked walking route into a harbour; port settlements |
+
 ### Lexical relationships (not new productive rules)
 
 Certain established words have intentionally similar forms. These aid memorization but do not automatically establish a new suffix or derivation rule.
@@ -1217,11 +1499,11 @@ One day we shall be words in a book that they will read. Beautiful words that sp
 - More categorical phonotactic rules for newly accepted clusters, including doubled consonants; a complete word-generator specification.
 - Whether ledan also means “to make”, whether a country-name suffix should be established, and whether adjectives may serve systematically as standalone demonym nouns. -ris already produces the geographic adjective (e.g. Zalaziris); no separate demonym ending was confirmed. An older draft used -ila, but it was not reconfirmed in this standard; däm means house/home and dämira means country.
 - Any separate feminine suffix; viş and vişa are two established lexical items, not proof of grammatical gender or a productive feminine suffix.
-- Vocabulary expansion to meet practical conversational and literary needs; no fixed root-length percentages.
+- Further vocabulary expansion beyond 500 headwords to meet practical conversational and literary needs; no fixed root-length percentages.
 
 ### 8.2. PolyGlot
 
-The Markdown reference is the current linguistic standard. The earlier CSV, XLSX and repaired project file were created at the 39-headword checkpoint and do not yet contain the expanded 316-headword lexicon. Updating this document does not modify the installed PolyGlot project.
+The Markdown reference is the current linguistic standard. The earlier CSV, XLSX and repaired project file were created at the 39-headword checkpoint and do not yet contain the expanded 500-headword lexicon. Updating this document does not modify the installed PolyGlot project.
 
 During testing, both spreadsheet import attempts produced incorrect Unicode characters in the user's PolyGlot project (e.g. ş and ä became mojibake). A repaired copy of the project was validated internally and the user confirmed it displayed correctly. Do not reimport the old spreadsheets to fix the problem.
 
@@ -1235,11 +1517,11 @@ Suggested workflow:
 6. Use the dictionary in section 5 as the authoritative list. Do not fill the lexicon with all productive conjugations/declensions. If bulk importing in the future, verify Unicode immediately and retain the original backup.
 7. When new vocabulary or rules are approved, update this reference first or record changes alongside it before synchronizing PolyGlot.
 
-**Next phase:** Extend Common Suvan toward 500 approved headwords through actual conversation, poems, song lyrics and semantic gaps; test participles and existing derivation before adding new voice or valency rules. Update the master reference whenever selections are approved, while keeping nonstandard dialects and worldbuilding ideas in their own section. Synchronize PolyGlot only with verified Common Suvan headwords and spellings.
+**Next phase:** Common Suvan now has 500 approved headwords. Continue expansion through actual conversation, poems, song lyrics and semantic gaps; test participles and existing derivation before adding new voice or valency rules. Update the master reference whenever selections are approved, while keeping nonstandard dialects and worldbuilding ideas in their own section. Synchronize PolyGlot only with verified Common Suvan headwords and spellings.
 
 ## 9. Historical setting, dialects and sister languages (worldbuilding)
 
-**Scope and status.** The creator supplied maps of a fictional planet and asked for a plausible history of Suvan's divergence and eventual global use. The resulting atlas is a developed fictional framework. Place names, historical chronology, regional sound shifts and nonstandard grammatical innovations are proposals for the fictional setting; the user authorized the geographical divisions and worldbuilding to be invented. They are separate from the confirmed Common Suvan linguistic standard in sections 1–8. No dialect-only word or inflection is added to the 316 Common Suvan headwords.
+**Scope and status.** The creator supplied maps of a fictional planet and asked for a plausible history of Suvan's divergence and eventual global use. The resulting atlas is a developed fictional framework. Place names, historical chronology, regional sound shifts and nonstandard grammatical innovations are proposals for the fictional setting; the user authorized the geographical divisions and worldbuilding to be invented. They are separate from the confirmed Common Suvan linguistic standard in sections 1–8. No dialect-only word or inflection is added to the 500 Common Suvan headwords.
 
 **Companion atlas and maps (saved in the Suvan Language folder, 19 December 2026):**
 
@@ -1424,6 +1706,146 @@ A prospective modern speaker from Avren, for example, may speak Avren with famil
 - Related varieties can remain intelligible along frequently connected routes. A speaker of Eda may recognize many Avren words yet struggle with case suffixes in unfamiliar speech; fluency in Common conceals some actual divergence. Exact speaker totals, intelligibility percentages, loanword inventories and full daughter-language grammars remain to be determined.
 - A future independent Eda literary language could emerge if island schools formalize local spellings and sustained isolation increases. Continued contact with Sela could equally keep it within the Common dialect continuum. The possibility is open in the worldbuilding.
 
+### 9.8. Regional and sister-language vocabulary additions
+
+The following are new proposed worldbuilding coinages, not additional Common Suvan headwords. They follow the consolidated sound correspondences in 9.3–9.5 and are independent of older dossier-specific proposals. No real-world language was used as an etymological model. Zür spelling remains unchanged, with stem-initial stress in speech; Seyri uses its five-vowel orthography; Avren and Tavri use their own local forms.
+
+#### Ruyaf
+
+| Ruyaf | English | Context |
+|---|---|---|
+| vörak | tidal channel between shoals | coastal navigation |
+| nävö | seasonal catch share | fishing crews |
+| şüväl | fishing float | small-vessel gear |
+| goräv | coastal beacon | landfall marker |
+| löpä | market tally | shore trade |
+| tevür | net-mending needle | net repair |
+| säv | ebb tide | tidal timing |
+| yoruv | coastal voyage | trade journey |
+
+#### Teröl
+
+Everyday forms below show the local final-r reduction where relevant; formal spelling may restore it.
+
+| Teröl | English | Context |
+|---|---|---|
+| täv | ferry landing | Narrows crossing |
+| nœvä | opposite-shore family | strait kinship |
+| köp | mooring ring | quay gear |
+| sivä | slack-water interval | ferry timing |
+| dör | cargo sling | dockside work |
+| läv | ferry token | crossing payment |
+| görap | channel gate | strait control |
+| müvä | ferry call | everyday form of müvär |
+
+#### Lahi
+
+| Lahi | English | Context |
+|---|---|---|
+| çuv | high pass | valley travel |
+| çin | mountain spring | upland water |
+| çiv | ice bridge | winter crossing |
+| ğop | cave mouth | shelter and navigation |
+| nœv | valley floor | settlement ground |
+| sär | snow bridge | seasonal route |
+| müv | cave echo | communication |
+| pöl | high pasture | mountain grazing |
+
+#### Limär
+
+Limär remains conservative; these are specialized port-register nouns rather than a separate grammar.
+
+| Limär | English | Context |
+|---|---|---|
+| vör | cargo manifest | harbour records |
+| nim | bonded store | customs storage |
+| döv | customs seal | port administration |
+| şäv | harbour bell | port signals |
+| lor | quay crane | cargo handling |
+| mäv | market token | trade exchange |
+| pör | cargo scale | weighing goods |
+| siv | port office | harbour administration |
+
+#### Eda
+
+Everyday Eda forms reflect ş → s and final p → f where applicable.
+
+| Eda | English | Context |
+|---|---|---|
+| saf | island landing | archipelago travel |
+| sir | reef channel | island navigation |
+| söv | island call | boat signalling |
+| nôf | island cache | stored provisions |
+| lof | island boat | small-vessel travel |
+| täf | tidal gate | passage control |
+| söm | island store | community provisions |
+| vöf | fishing float | island gear |
+
+#### Zür
+
+| Zür | English | Context |
+|---|---|---|
+| köv | snowdrift | tundra travel |
+| töv | ice shelf | upland routes |
+| nöl | winter cache | circuit stores |
+| şöv | whiteout | route hazard |
+| göv | frozen trail | winter travel |
+| mör | meeting ground | annual circuit gathering |
+| pöv | sled runner | hauling gear |
+| röv | route marker | trail guidance |
+
+#### Laga
+
+| Laga | English | Context |
+|---|---|---|
+| cav | island meeting | coastal gathering |
+| cif | wave marker | navigation |
+| cäm | coastal alliance | inter-island pact |
+| cor | open channel | island passage |
+| cös | island store | community provisions |
+| niv | island path | coastal travel |
+| töp | fishing float | island gear |
+| sör | coastal settlement | shore community |
+
+#### Seyri
+
+| Seyri | English | Context |
+|---|---|---|
+| gir | inland marker | plain travel |
+| sil | net float | net-making |
+| mog | salt marsh | coastal plain |
+| tal | court tally | translation records |
+| nem | plain settlement | inland life |
+| vur | ferry route | river crossing |
+| pek | drying rack | shore work |
+| ros | coastal field | plain agriculture |
+
+#### Avren
+
+| Avren | English | Context |
+|---|---|---|
+| sav | inland market | continental trade |
+| şuf | valley store | inland provisions |
+| lop | land cart | overland cargo |
+| nev | trade post | settlement administration |
+| puf | cave mouth | inland navigation |
+| sor | mountain path | overland route |
+| şov | market bell | trade calls |
+| dap | stone bridge | valley crossing |
+
+#### Tavri
+
+| Tavri | English | Context |
+|---|---|---|
+| sur | watch call | coastal signalling |
+| cov | coastal watch | lookout duty |
+| civ | island path | local travel |
+| mor | meeting ground | community gathering |
+| tup | route marker | navigation |
+| nav | settlement | coastal community |
+| guv | storm shelter | severe weather |
+| sol | market token | local exchange |
+
 ## 10. Revision ledger and linked project files
 
 ### 10.1. Confirmed update sequence
@@ -1443,6 +1865,7 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Maritime/weather expansion | 17 | 316 | Final creator selections; 2 new verb headwords |
 | Geographic adjective example | 0 | 316 | Zalaziris from Zalazi + -ris; no special demonym noun rule confirmed |
 | Historical atlas and literary tests | 0 | **316** | Separate lore and illustrative texts; no nonstandard forms counted |
+| Practical vocabulary expansion | 184 | **500** | Integrated 40 gap-filling entries, 120 practical headwords and 24 fixed compounds in sections 5.19–5.32; regional vocabulary in 9.8 remains separate |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 
@@ -1452,4 +1875,4 @@ This audit recovers the actual submitted 18 expressive verbs. If the creator lat
 - The three linked atlas/map assets are separate saved companion works. The historical appendix summarizes their developed content; use the atlas for the full graphic presentation, locators and narratives.
 - The earlier PolyGlot project, CSV and XLSX remain earlier snapshots. This update does not modify them or import the expanded lexicon into the user's PolyGlot installation.
 - Maintain the final authorized spelling of each headword. When new selections are approved, adjust the category table, total, and relevant grammar sections together. Check before proposing a replacement for an existing meaning.
-- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.
+- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8 is proposed worldbuilding and does not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.

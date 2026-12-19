@@ -1,6 +1,6 @@
-# Common Suvan vocabulary expansion II
+# Common Suvan vocabulary expansion II (integrated proposal record)
 
-**PROPOSED, NOT CANON.** The authoritative master has **316** approved headwords. `Vocabulary_Gap_Proposals.md` contains **40** more candidates. This document adds **120** individual headwords (12 groups of 10) and **24** independently lexicalized compounds, for **144** more candidates. **Hypothetical total if every candidate in both files were accepted: 316 + 40 + 144 = 500.** No part of the canonical master reference has been changed.
+**INTEGRATED.** This file preserves the original proposal record for the 144 entries now approved in master sections 5.20–5.32. Together with the 40 gap-filling entries in section 5.19, Common Suvan now has **500** approved headwords. The master reference is authoritative.
 
 ## Method, realism and history
 
@@ -47,8 +47,8 @@
 
 | Infinitive | Meaning |
 |---|---|
-| leğav | call out, summon |
-| leşel | whisper |
+| leğiv | call out, summon |
+| leşöm | whisper |
 | lezir | explain |
 | leçöv | describe |
 | leğap | warn |
@@ -256,10 +256,10 @@ The etymologies use **only Suvan words**, from the approved master or the two pr
 - **Manar şim yan tü şüven.** We compare two ledgers.
 - **Ma şem yan çäva ba fä.** I place the cup at the table (general locative, not necessarily 'on top of').
 
-## Approval and bookkeeping
+## Integration record
 
-- The `Vocabulary_Gap_Proposals.md` first round: **40 proposed entries**.
-- This document sections 1–12: **12 × 10 = 120 proposed entries**.
-- This document section 13: **24 proposed entries**.
-- Together: **184 additional proposals**, hypothetically **500** headwords once all are approved.
-- **Present canon remains 316**. Do not import these proposals to PolyGlot or update master counters until approved, spelling-tested, and checked against other pending vocabulary changes. Existing daughter-language rules remain unchanged.
+- The `Vocabulary_Gap_Proposals.md` first round: **40 entries**, now in master section 5.19.
+- This document sections 1–12: **120 entries**, now in master sections 5.20–5.31.
+- This document section 13: **24 fixed compounds**, now in master section 5.32.
+- Total integrated: **184 additional headwords**. Common Suvan now has **500 approved headwords**.
+- Regional and sister-language vocabulary remains separate from the Common Suvan count; see master section 9.8.

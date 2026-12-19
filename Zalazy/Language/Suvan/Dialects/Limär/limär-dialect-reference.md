@@ -1,6 +1,6 @@
 # Limär — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **316-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Limär is a coastal trading harbour dialect that served as the **foundation for Common Suvan** itself during the standardization period (**746 HR**). Unlike other dialects that diverged significantly from this base, Limär remains remarkably similar to modern Common Suvan — essentially representing the "original" form before centuries of regional specialization created Teröl (ferry), Seyri (court/inland), Zür (tundra), and Lahi (mountains).
+**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Limär is a coastal trading harbour dialect that served as the **foundation for Common Suvan** itself during the standardization period (**746 HR**). Unlike other dialects that diverged significantly from this base, Limär remains remarkably similar to modern Common Suvan — essentially representing the "original" form before centuries of regional specialization created Teröl (ferry), Seyri (court/inland), Zür (tundra), and Lahi (mountains).
 
 ---
 
@@ -77,7 +77,7 @@ No free word order like Lahi or SOV reversal like Seyri.
 ## 3. Everyday vocabulary variants (Common → Limär)
 
 ### 3.1. Core vocabulary — IDENTICAL to Common Suvan
-Most words are **exactly the same** as the 316-headword standard:
+Most words are **exactly the same** as the 500-headword standard:
 - *ma, at, he* (pronouns) ✓
 - *şel, le, ba, mi, im* (particles) ✓
 - *koräp, limär, däm* (core nouns) ✓
@@ -239,7 +239,7 @@ Limär idioms are essentially the same as Common Suvan since they're identical �
 
 Limär is the **original foundation dialect** from which Common Suvan was standardized during the 746 HR harbour trade conference. Unlike other dialects that diverged significantly due to isolation, commerce, or geography, Limär remained the **conservative standard** — essentially unchanged from its role as the base:
 
-1. **Vocabulary:** 316 headwords identical to Common Suvan (no distinct terms)
+1. **Vocabulary:** 500 headwords identical to Common Suvan (no distinct terms)
 2. **Grammar:** Full case system preserved (*şel, le, ba, mi, im*), full plural *-nar*, animate-only object marking
 3. **Phonology:** All 9 vowels intact, final -r preserved, standard stress pattern
 4. **Word order:** SVO default, same as Common Suvan

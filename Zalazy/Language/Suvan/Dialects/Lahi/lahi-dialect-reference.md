@@ -1,6 +1,6 @@
 # Lahi — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **316-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Lahi is a highland mountain valley dialect spoken in the deep interior valleys and basins beyond the coastal plains — isolated by mountains, separated from both the Narrows ferry system (Teröl), the coastal courts (Seyri), and the southern tundra routes (Zür). This extreme isolation has created **the most divergent dialect** of Common Suvan while still maintaining enough structure to recognize it as related.
+**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Lahi is a highland mountain valley dialect spoken in the deep interior valleys and basins beyond the coastal plains — isolated by mountains, separated from both the Narrows ferry system (Teröl), the coastal courts (Seyri), and the southern tundra routes (Zür). This extreme isolation has created **the most divergent dialect** of Common Suvan while still maintaining enough structure to recognize it as related.
 
 ---
 
@@ -224,7 +224,7 @@ These are loanwords from other dialects or languages that have been repurposed:
 - Free word order due to reduced case system
 
 ### Guardrails for non-contradiction with established rules:
-1. **Core 316 headwords remain valid** — Lahi doesn't claim new canonical vocabulary; its distinct forms are dialect-specific only
+1. **Core 500 headwords remain valid** — Lahi doesn't claim new canonical vocabulary; its distinct forms are dialect-specific only
 2. **Grammar particles (şel, le, ba, mi, im) retain their core meanings** — only merged into fewer forms (*be*, *hi*)
 3. **Stress pattern remains a phonetic feature, not spelling change** — written Lahi can still use standard Common Suvan orthography
 4. **No contradiction with worldbuilding history** — the 246 HR mountain settlement explains centuries of isolation
