@@ -1,282 +1,265 @@
-# Common Suvan vocabulary expansion II: from daily speech to specialist terms
+# Common Suvan vocabulary expansion II
 
-**Status: OPTIONAL PROPOSALS, NOT CANON.** The authoritative master has **316 approved headwords**. The preceding `Vocabulary_Gap_Proposals.md` offers 40 review candidates. This document adds **120 proposed independent headwords in twelve groups of ten**, plus **24 individually lexicalized compounds**. If the two proposal files were fully approved and every proposed entry remained distinct, the theoretical total would be **316 + 40 + 144 = 500**. Nothing here silently amends the master grammar, its word count, or the existing Suvan atlas.
+**PROPOSED, NOT CANON.** The authoritative master has **316** approved headwords. `Vocabulary_Gap_Proposals.md` contains **40** more candidates. This document adds **120** individual headwords (12 groups of 10) and **24** independently lexicalized compounds, for **144** more candidates. **Hypothetical total if every candidate in both files were accepted: 316 + 40 + 144 = 500.** No part of the canonical master reference has been changed.
 
-## Linguistic design and authenticity
+## Method, realism and history
 
-1. These words were invented **inside the existing Suvan aesthetic**, without intentionally adapting a real-world word as a stem. Repeated similarities with outside languages cannot be completely ruled out. The 30-letter alphabet, last-syllable stress, short common roots, and established `le-` infinitives are maintained. For practical verbs only the full infinitive is a new entry; stems and all regular conjugations do not inflate the count.
-2. A word for a missing concept is useful only if it differs in meaning from existing `yan`, `ba`, `neb`, `vănăş`, `kürsayya`, `suy`, `şizen`, etc. A word for **to build**, for example, need not displace `ledan` ('do') or first-expansion `lefäl` ('craft'). Not every concept needs an unrelated new root: productive `-an`, `-äç`, `-eva`, `-nese`, and `-ris` already supply predictable derivatives.
-3. Historical notes below mean **plausible use contexts**, not actual attestation. No previously undocumented battle, law, invention, population, plant species, or precise date is declared fact. The existing ridge relief journeys, winter settlements, island navigation and Sela's administrative traditions serve as an ecological/social backdrop. Most daily words could predate the documented era; more specialized meanings could be fixed later.
-4. **Lexicalization is not a new grammar rule.** The compound expressions in §13 are individually proposed whole words that specialized over time; explicit truncations are exceptional dictionary spellings, not a general pattern. Some represent later standardized usage, unlike their older components.
-5. Orthographic resemblance is allowed across old word families only when intentional. New roots do not overwrite or rename any of the 316 approved forms or the 40 first-round proposals.
+- Invented forms use Suvan's established alphabet, word-final stress, preference for short/CVC basic roots, and established `le-` dictionary infinitives. No real-world words were deliberately used as etymological bases. Accidental resemblance remains possible.
+- The historical settings below **are proposals**, not claims of attestation. Existing world lore describes winter overland crossings, settled coasts, island migration, harbour ledgers, the 746 HR standard and later navigation schools. These suggest sensible usage contexts without specifying invented dates of origin.
+- Semantic distinctions matter: `leçeb` build a structure differs from existing `ledan` do and first-round `lefäl` craft; `ğav` smoke substance differs from `suy` fog; `şüven` ledger is a specialized `şizen` book. Existing derived forms via `-an`, `-eva`, `-äç`, `-ris` and `-nese` remain productive and are **not** separately listed.
+- Each compound below is **one proposed lexicalized word**, not a declaration of productive unrestricted compounding, clipping or new sound laws. Long compounds are rarer and narrower in meaning than basic daily words.
 
-### 1. Motion and handling verbs (10)
+## 1. Motion and handling verbs: 10
 
-| Entry | Meaning | Intended semantic boundary |
+| Infinitive | Meaning |
+|---|---|
+| leğir | lift, raise something |
+| leper | push |
+| lezöb | pull |
+| leçaf | throw, cast |
+| leğem | turn, rotate something |
+| lekav | climb |
+| lefür | fall |
+| lenäl | stand up, rise |
+| leğün | sit down |
+| leşuv | stop moving |
+
+*Hypothetical usage history:* mountain passes, porters, boat-handling and daily movement. No new industrial technology assumed.
+
+## 2. Domestic and making verbs: 10
+
+| Infinitive | Meaning |
+|---|---|
+| leçeb | build or assemble a structure |
+| leşüg | dig |
+| leğef | burn, consume by fire |
+| lenup | pour liquid |
+| leväş | stir, mix |
+| leğöv | dry something deliberately |
+| leduf | sew, stitch |
+| lefek | fold |
+| lenep | count objects |
+| leçim | measure |
+
+*Hypothetical usage history:* shelter construction, winter stores, garment and sail work, transport measurements. `leçim` need not mean abstract mathematical calculation.
+
+## 3. Communication and social verbs: 10
+
+| Infinitive | Meaning |
+|---|---|
+| leğav | call out, summon |
+| leşel | whisper |
+| lezir | explain |
+| leçöv | describe |
+| leğap | warn |
+| lerük | agree, consent |
+| leşer | refuse, decline |
+| levup | share, distribute |
+| leçür | meet, encounter |
+| lemez | thank |
+
+*Hypothetical usage history:* shared shelters, negotiations, navigation crews and schooling. Detailed politeness formulae can remain phrases.
+
+## 4. Buildings and interior objects: 10
+
+| Word | Meaning |
+|---|---|
+| züma | room |
+| peğ | floor, built walking surface |
+| yalöm | ceiling |
+| döf | fixed domestic hearth |
+| navi | shelf |
+| seç | basket |
+| läg | lamp, portable light source |
+| rüm | latch |
+| övra | blanket |
+| yüfal | storage chest |
+
+*Hypothetical usage history:* cold-region shelter, shared domestic fires and later harbour homes. `döf` is not `muğa` fire; `yalöm` is not `teğen` roof.
+
+## 5. Clothes, tools and crafted objects: 10
+
+| Word | Meaning |
+|---|---|
+| lüme | shirt, simple upper garment |
+| fav | belt |
+| ğüra | glove |
+| pelü | hat, head covering |
+| nural | thread |
+| çeg | hammer |
+| şöva | saw |
+| tuğ | nail or peg fastener |
+| özen | jar with a closure |
+| xüfel | sieve, strainer |
+
+*Hypothetical usage history:* cloth, rope and toolmaking around the passes and sheltered ports. `nural` is processed thread; `nük` in the first proposal is fibre.
+
+## 6. Plants and natural resources: 10
+
+| Word | Meaning |
+|---|---|
+| şög | plant root |
+| välu | leaf |
+| çüm | seed |
+| reh | branch |
+| pög | mosslike low vegetation, folk category |
+| sümel | grasslike cover, folk category |
+| ğäp | mud |
+| füra | gravel, pebbles |
+| mäl | wood ash |
+| dög | charcoal fuel |
+
+*Hypothetical usage history:* woodland paths, wet slopes, building fuel. Folk categories deliberately avoid inventing specific biological species.
+
+## 7. Food and kitchen: 10
+
+| Word | Meaning |
+|---|---|
+| şef | flour, ground food grain |
+| yävu | dough |
+| xüm | edible animal fat |
+| rüpa | soup, broth-based dish |
+| çimen | edible herbs, culinary greens |
+| gevü | egg |
+| söl | gathered sweet syrup-like food |
+| läpu | dried fruit |
+| ğav | smoke, material produced by burning |
+| teşa | meal, occasion of eating |
+
+*Hypothetical usage history:* hearth cookery, stored grain, preserved food. `söl` names a folk food without asserting a particular animal or plant yields it.
+
+## 8. Anatomy and health: 10
+
+| Word | Meaning |
+|---|---|
+| nöp | neck |
+| vüra | shoulder |
+| çal | back, anatomical |
+| fep | finger |
+| miş | knee |
+| ğira | joint, body articulation |
+| züf | wound, bodily injury |
+| şöp | ache, pain |
+| lemür | breathe |
+| leçes | recover, heal |
+
+*Hypothetical usage history:* travel injuries and domestic care. `şöp` a sensation need not imply a visible `züf` injury; `ühan` already means breath.
+
+## 9. Family, community and occupations: 10
+
+| Word | Meaning |
+|---|---|
+| nöla | grandparent without sex distinction |
+| veyüm | grandchild |
+| şüfa | neighbour |
+| cüra | stranger, unfamiliar person |
+| pögel | passenger, not crew member |
+| xarü | respected community elder |
+| tavem | deliberating council |
+| şeven | craft workshop |
+| leväk | lead, guide a group |
+| leğüs | help, assist |
+
+*Hypothetical usage history:* extended homes, guides on routes, boat crews and communal decisions. These concepts do not prove a formal council existed at a named date.
+
+## 10. Time, climate and travel: 10
+
+| Word | Meaning |
+|---|---|
+| täru | countable division of a day, unspecified duration |
+| yöv | moment, short interval |
+| nög | annual recurring season |
+| şäru | thaw-season, springlike interval |
+| orüm | cooling-season, autumnlike interval |
+| vöğ | thawing ice or slush |
+| neğ | directed water current |
+| çarü | recurring coastal tide change |
+| püş | track, footpath |
+| yög | trail marker |
+
+*Hypothetical usage history:* winter relief travel and pilot observation. No Earthlike hour-length, seven-day week or universal four-season calendar is assumed.
+
+## 11. Everyday evaluative adjectives: 10
+
+| Word | Meaning |
+|---|---|
+| vüleş | damp, wet |
+| şağ | dry |
+| güv | heavy in weight |
+| öçel | lightweight |
+| meç | rough-textured |
+| nüsel | smoothly surfaced |
+| xäp | sharp-edged |
+| yümel | blunt-edged |
+| çürek | narrow |
+| füs | wide, broad |
+
+*Hypothetical usage history:* grain storage, ship maintenance, tailoring and immediate tactile description. These are distinct from `gut` small, `näşkän` big, `poras` soft and `beziyya` illumination.
+
+## 12. Accounts, knowledge and civic life: 10
+
+| Word | Meaning |
+|---|---|
+| leğaz | record in a register |
+| leşim | compare |
+| leğöt | borrow on expectation of return |
+| levöş | lend for temporary use |
+| lezäm | owe, be obligated to repay |
+| şüven | ledger |
+| reğ | debt, outstanding obligation |
+| cöva | witness to agreement/event |
+| ögür | agreement concluded |
+| yäzel | boundary post |
+
+*Hypothetical usage history:* account records, market exchange and port clerks, especially after written standards are formalized. Avoid backdating these specialized conventions as proven facts.
+
+## 13. Individually lexicalized compounds: 24
+
+The etymologies use **only Suvan words**, from the approved master or the two proposed expansions. Each is a **fixed candidate** carrying a narrower, conventional sense than its two components would literally express. The note after the semicolon suggests *possible* social adoption, not documentary evidence.
+
+| Candidate | Suvan components | Conventional meaning + possible context |
 |---|---|---|
-| leğir | to lift, raise something | not simply `lelup`, carry |
-| leper | to push | force away from oneself |
-| lezöb | to pull | draw toward oneself |
-| leçaf | to throw, cast | intentionally release in motion |
-| leğem | to turn, rotate an object | transitive rotation |
-| lekav | to climb | uphill, ladder or rigging |
-| lefür | to fall | uncontrolled descent |
-| lenäl | to stand up, rise | change posture, unlike lifting an object |
-| leğün | to sit down | change posture |
-| leşuv | to stop moving | motion ceases, unlike `lehus` close |
+| vakşüra | vak rope + şüra sail | sail-control line; rigging crews |
+| nükömel | nük fibre + ömel woven fabric | coarse equipment cloth; workshops |
+| xelşef | xel salt + şef flour | salted grain provision mix; travellers |
+| pälteğen | päl timber + teğen roof | assembled timber roofing; builders |
+| ğevtuğ | ğev metal + tuğ nail | metal construction nail; craftsmen |
+| döfmäl | döf hearth + mäl ash | cooled hearth ash for removal; domestic cleaning |
+| şumözen | şum clay + özen jar | fired clay storage jar; pottery |
+| yümeläpu | yüme fruit + läpu dried fruit | mixed dried fruit ration; winter stores |
+| neğnaha | neğ water current + naha river | dangerous river current; boat pilots |
+| püşyög | püş track + yög marker | customary trail waymark; pass guides |
+| zürpüş | zür ice + püş path | maintained winter-ice route; cold travel |
+| şögneb | şög plant root + neb soil | root-filled planting ground; growers |
+| gevüteşa | gevü egg + teşa meal | ordinary egg-based meal; households |
+| nuralduf | nural thread + duf sew-stem | dedicated sail stitching thread; riggers |
+| çegtuğ | çeg hammer + tuğ peg | pegged fastening or joinery method; makers |
+| şüvenräz | şüven ledger + räz word | customary ledger entry label; scribes |
+| cövaögür | cöva witness + ögür agreement | witnessed agreement entry; clerks |
+| şämaşüven | şäma market + şüven ledger | market account register; merchants |
+| dämşüfa | däm house + şüfa neighbour | adjacent household sharing a yard; villages |
+| bedezüf | bede body + züf wound | widespread bodily injury; care speech |
+| teşadöf | teşa meal + döf hearth | shared hearth-meal occasion; hospitality |
+| ğavdög | ğav smoke + dög charcoal | charcoal maintained for food smoking; provisions |
+| şäruvöğ | şäru thaw season + vöğ slush | seasonal route-blocking thaw slush; couriers |
+| limärpüş | limär harbour + püş path | marked walking route into a harbour; port settlements |
 
-*Possible history:* upland paths, moving passes cargo, rigging and ferry work. These are portable everyday meanings, not technical innovations.
+**Compound realism check:** A common phrase may be preferable to a fused word. Review especially `pälteğen`, `cövaögür`, `şäruvöğ`, and `nuralduf` for phonetic comfort and meaningful lexical specialization. No clipping law or mandatory linking vowel has been introduced. The existing first proposal's `şämtav` is an **individual clipped coinage**, not a precedent permitting arbitrary truncation.
 
-### 2. Domestic and making verbs (10)
-
-| Entry | Meaning | Semantic boundary |
-|---|---|---|
-| leçeb | to build or assemble a structure | distinct from `lefäl`, craft an object |
-| leşüg | to dig | remove soil, excavation |
-| leğef | to burn, consume by fire | distinct from existing `muğa`, fire |
-| lenup | to pour liquid | intentional transfer of flow |
-| leväş | to stir, mix | mixing substances |
-| leğöv | to dry, make dry | active change of condition |
-| leduf | to sew or stitch | narrower than `leşil`, mend |
-| lefek | to fold | cloth or paper-folding |
-| lenep | to count | counting objects, not naming numerals |
-| leçim | to measure | compare extension/amount |
-
-*Possible history:* roofwork, stored provisions, sail repair, clerks' tallying. None requires a new tense or derivational suffix.
-
-### 3. Communication and social verbs (10)
-
-| Entry | Meaning | Semantic boundary |
-|---|---|---|
-| leğav | to call out, summon | distinct from `lemob`, communicate by speaking |
-| leşel | to whisper | low-voiced speech |
-| lezir | to explain | make understandable, not `lekäz` teach generally |
-| leçöv | to describe | characterize something |
-| leğap | to warn | announce impending danger |
-| lerük | to agree, consent | accept proposition, not `hä` as a simple 'yes' |
-| leşer | to refuse, decline | decide against request |
-| levup | to share, distribute among people | not simply `levir`, give one recipient something |
-| leçür | to meet or encounter | first contact rather than `lefon`, come |
-| lemez | to thank, express gratitude | social acknowledgment |
-
-*Possible history:* hospitality at shelters, boat crews, schooling and negotiations. Other polite formulae can be phrases rather than new unanalyzed particles.
-
-### 4. Buildings and interior objects (10)
-
-| Word | Meaning | Intended distinction |
-|---|---|---|
-| züma | room | internal household space, not entire `däm` |
-| peğ | floor (built surface) | not land `neb` |
-| yalöm | ceiling | inner overhead surface, not `teğen`, roof |
-| döf | hearth, fixed domestic fire-place | container/site, not `muğa` fire |
-| navi | shelf | storage ledge |
-| kı́ | — | **Reserved: not a Suvan entry.** See audit note below. |
-| seç | basket | woven carrying container |
-| läg | lamp, portable light source | object, not `beziyya` light |
-| rüm | latch or simple fastening | not door `dav` |
-| övra | blanket, bedding cover | not `mehen`, bed |
-| yüfal | storage chest, household coffer | larger than a bag `xabza` |
-
-**Audit correction:** the visually tempting `kı́` contains characters outside the approved Suvan alphabet and is **intentionally excluded**. To retain exactly ten valid entries in this section, its official proposed replacement is **hüvel** = *ladle, serving scoop*. This document therefore proposes `hüvel`, NOT `kı́`; the rejected placeholder is not a word and is never included in totals.
-
-*Possible history:* cold-region shelter, shared domestic fires and later port dwellings. No speculation about architectural uniformity is necessary.
-
-### 5. Clothes, tools and crafted objects (10)
-
-| Word | Meaning | Intended distinction |
-|---|---|---|
-| lüme | shirt or simple upper garment | a type of `yölnö` |
-| fav | belt, securing waist strap | clothing accessory |
-| ğüra | glove | hand covering for cold work |
-| pelü | hat or head covering | protective clothing |
-| nural | thread | finer textile strand than `nük`, fibre |
-| çeg | hammer | impact hand tool |
-| şöva | saw | repeated-tooth cutting implement, not `şäg`, knife |
-| tuğ | nail or peg fastener | discrete connector |
-| özen | jar, sealable storage vessel | storage, not open `gür`, bowl |
-| xüfel | sieve, perforated strainer | food and grain work |
-
-*Possible history:* textile repair and toolcraft around passes and coastal settlements. Names do not prove any single construction technology to be ubiquitous.
-
-### 6. Land, plants and resources (10)
-
-| Word | Meaning | Intended distinction |
-|---|---|---|
-| şög | root of a plant | anatomy of plants, not lexical root |
-| välu | leaf | distinct from whole tree `çerp` |
-| çüm | seed | reproductive plant unit |
-| reh | branch | separate from trunk |
-| pög | moss, low mat-forming growth (folk category) | no modern biological taxa implied |
-| sümel | grass or grass-like cover | broad vernacular rather than a named species |
-| ğäp | mud | waterlogged soil, unlike dry `neb` |
-| füra | gravel, loose pebbles | not stone `tav` |
-| mäl | wood ash | residue of `muğa`, fire |
-| dög | charcoal, intentionally charred fuel | not `mäl`, ash |
-
-*Possible history:* building soil around sheltered bays; traversing wetlands and wooded passes. Environmental terms remain folk categories.
-
-### 7. Food and kitchen (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| şef | flour, ground food grain | from proposed `şälin`, grain |
-| yävu | dough, kneaded grain mixture | intermediate before `kezin`, bread |
-| xüm | fat, edible animal grease | not generic meat `kev` |
-| rüpa | soup, broth-based dish | food preparation kind |
-| çimen | edible herb, culinary greens | not plant taxon |
-| gevü | egg | animal reproductive food |
-| söl | honey-like sweet gathered food | descriptive folk product; no specified animal category |
-| läpu | dried fruit | preservation outcome, not all fruit `yüme` |
-| ğav | smoke as substance | not wind `feşeş` or mist `suy` |
-| teşa | meal, a sitting or serving of food | event distinct from `vănăş`, food |
-
-*Possible history:* preparation, dried provisions and seasonally stocked homes. These words should not force specific domesticated species into canon.
-
-### 8. Anatomy and health (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| nöp | neck | between head and body |
-| vüra | shoulder | not entire `zanäd`, arm |
-| çal | back, anatomical | not spatial `agülat`, behind |
-| fep | finger | part of `yäd`, hand |
-| miş | knee | part of `rağ`, leg |
-| ğira | joint (body articulation) | not hinge as manufactured object |
-| züf | wound, bodily injury | not just pain |
-| şöp | pain, ache | feeling, not visible wound |
-| lemür | to breathe | action linked to existing `ühan`, breath |
-| leçes | to heal, recover | recovery process, not claim of specific medicine |
-
-*Possible history:* walking injury, winter travel and domestic caregiving. A technical medical hierarchy is not assumed.
-
-### 9. Family, community and occupations (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| nöla | grandparent, unspecified sex | kin relation, no grammatical gender |
-| veyüm | grandchild | not simply `äläd`, child |
-| şüfa | neighbour | co-resident nearby, distinct from `xavăr`, friend |
-| cüra | stranger, unfamiliar person | not necessarily unwelcome guest `güna` |
-| pögel | passenger | person riding as opposed to crew |
-| xarü | elder, respected older community member | social status, not merely adjective `paxroz` |
-| tavem | council, gathered decision body | governance collective, not `hiyam`, nation |
-| şeven | craft workshop, assembled tools/site | contrasted with a generic `zünnese`, workplace |
-| leväk | to lead or guide a party | social/physical direction |
-| leğüs | to help, assist | support an action, not replace sharing |
-
-*Possible history:* extended households, rough-route guides, vessels and communal equipment care. These are tentative institutional categories.
-
-### 10. Time, climate and travel (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| täru | hour-like named subdivision of a day | does not fix an Earth-length hour |
-| yöv | moment, brief interval | not `çav`, now |
-| nög | season, annual recurring portion | not `şürane`, year |
-| şäru | spring-like thaw season | descriptive climate cycle |
-| orüm | autumn-like cooling season | climate cycle, not asserted universal season |
-| vöğ | thawed or melting ice/slush | distinct from `zür`, ice |
-| neğ | current, directed water flow | not static water `masa` |
-| çarü | tide or recurrent coastal water change | coastal observation, strength unspecified |
-| püş | track or footpath | narrower than `öl`, road |
-| yög | trail marker, wayfinding sign | a physical sign, not direction particle |
-
-*Possible history:* travel routes and coastal observation. Calendars vary; these labels are not evidence of a seven-day week or an Earthlike four-season planet.
-
-### 11. Descriptive and evaluative adjectives (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| vüleş | wet, damp | contrasted with dry below |
-| şağ | dry | condition, not frost |
-| güv | heavy | weight, not size `näşkän` |
-| öçel | light in weight | not `beziyya`, light as illumination |
-| meç | rough-textured | surface quality |
-| nüsel | smooth-surfaced | not merely `poras`, soft |
-| xäp | sharp-edged | not hot or dangerous by itself |
-| yümel | dull or blunt-edged | opposite of sharp edge |
-| çürek | narrow | not only `gut`, small |
-| füs | wide or broad | extension across a surface |
-
-*Possible history:* touch-based everyday distinctions important to sailors, artisans and households. Standard adjective inflection remains invariable; adverbs can use the established `-li`.
-
-### 12. Accounts, knowledge and civic life (10)
-
-| Word | Meaning | Boundary |
-|---|---|---|
-| leğaz | to record, enter in a register | narrower than `leküd`, write |
-| leşim | to compare | juxtapose for judgment |
-| leğöt | to borrow, take temporarily with obligation to return | not simply `lecuc`, take |
-| levöş | to lend, permit temporary use | not permanent `levir`, give |
-| lezäm | to owe a debt or obligation | differentiated from `lemär`, must |
-| şüven | ledger, account book | socially specialized `şizen`, book |
-| reğ | debt, outstanding obligation | not `gän`, money itself |
-| cöva | witness to an agreement or event | person role, distinct from abstract evidence |
-| ögür | agreement, settled arrangement | a resulting understanding, not verb `lerük` |
-| yäzel | boundary post, recognized marker | object distinguishing existing `väz`, border |
-
-*Possible history:* passage permits, harbour stores, loans and the Sela written standard. Later clerical broadening is plausible but not presented as attested.
-
-## 13. Proposed fixed compounds with internal Suvan etymology (24)
-
-Compiled using approved canonical words and/or roots proposed in the two vocabulary files. **Each whole compound is an additional candidate headword**. Their spelling and semantic narrowness should be reviewed separately. These are not freely productive recipes.
-
-| Whole form | Components | Proposed conventional meaning | Usage context |
-|---|---|---|---|
-| **vakşüra** | vak rope + şüra sail | sail-control line of a boat | specialised rigging |
-| **nükömel** | nük fibre + ömel woven cloth | rough working cloth for equipment | textile trades |
-| **xelşef** | xel salt + şef flour | salted grain mix for provisions | travellers' stores |
-| **pälteğen** | päl timber + teğen roof | timber roof assembly | builders' vocabulary |
-| **ğevtuğ** | ğev metal + tuğ nail | metal construction nail | craftsmen |
-| **döfmäl** | döf hearth + mäl ash | cooled ash removed from hearth | domestic cleaning |
-| **şumözen** | şum clay + özen jar | fired clay storage jar | pottery |
-| **yümeşel** | yüme fruit + şel 'of' | **NOT ADOPTED: grammatical particle misuse** | excluded from count; see replacement below |
-| **yümeläpu** | yüme fruit + läpu dried fruit | mixed dried-fruit travel ration | winter stores |
-| **neğnaha** | neğ directed current + naha river | dangerous channel current | boat pilots |
-| **püşyög** | püş track + yög marker | trail waymark | pass guides |
-| **zürpüş** | zür ice + püş footpath | maintained winter-ice route | cold travel |
-| **şuğ** | proposed clipped şum clay + ğev metal | **NOT ADOPTED: opaque and too easily misread** | excluded; see replacement |
-| **şögneb** | şög plant root + neb soil | root-infested planting ground | farms |
-| **gevüteşa** | gevü egg + teşa meal | ordinary egg-based meal | households |
-| **nuralduf** | nural thread + duf 'sew' verb stem | stitching thread prepared for sail repair | craftsmen |
-| **çegtuğ** | çeg hammer + tuğ nail | pegged fastening system | construction |
-| **şüvenräz** | şüven ledger + räz word | standardized entry label in a ledger | scribes |
-| **cövaögür** | cöva witness + ögür agreement | witnessed recorded agreement | harbour law |
-| **şämaşüven** | şäma market + şüven ledger | market account register | permanent stalls |
-| **pöğ** | — | **NOT ADOPTED: unmotivated opaque shortening** | excluded; see replacement |
-| **dämşüfa** | däm house + şüfa neighbour | adjacent household sharing a wall/yard | settlement term |
-| **bedezüf** | bede body + züf wound | widespread bodily injury | care speech |
-| **teşadöf** | teşa meal + döf hearth | household/shared hearth-meal gathering | hospitality |
-| **ğavdög** | ğav smoke + dög charcoal | smoking charcoal kept for food preservation | stored provisions |
-| **şäruvöğ** | şäru thaw season + vöğ slush | characteristic spring thaw-slush | pass conditions |
-| **limärpüş** | limär harbour + püş footpath | marked foot route leading to the harbour | port streets |
-
-**Audit of §13:** the three explicitly rejected rows (`yümeşel`, `şuğ`, `pöğ`) are *not* entries. To supply exactly 24 **accepted-for-proposal** compounds, include these additional three in their place, each as one complete proposed headword:
-
-| Replacement whole form | Components | Proposed conventional meaning | Usage context |
-|---|---|---|---|
-| **xelyümeläpu** | xel salt + yüme fruit + läpu dried fruit | preserved expedition fruit mixture with salt | transport trade; a specialized food name, not all dried fruit |
-| **şumğev** | şum clay + ğev metal | powdered ceramic-and-metal repair compound | later workshop terminology; contingent on technology |
-| **pögneb** | pög mosslike vegetation + neb soil | moss-covered wetland ground | pathfinding folk category |
-
-### Internal review priorities
-
-**Do not canonize solely to reach a round number.** The 500 figure is a *maximum if all candidates are approved*, not a target justifying weak lexemes. The tenuous `şumğev` repair material, `xelyümeläpu` three-source compound, and technical meanings of jetty/rigging vocabulary deserve heavier review than fundamentals like 'finger', 'wet', 'pour' and 'borrow'. A long phrase may be more natural than a fused word.
-
-### Short grammatical smoke tests
+## Inflection and syntax smoke tests
 
 - **Ma ğir yan gür.** I lift the bowl.
 - **Manar niçeb yan däm.** We will build a house.
-- **He şel yan ükert.** They whisper the letter's content (semantic object coercion is idiomatic only if accepted; this is intentionally a doubtful usage test).
 - **Ma niğöt yan şizen mi xavăr şelma.** I will borrow a book from my friend.
 - **Zä fav sun vüleş.** This belt is damp.
 - **Ba zä züma häş mehen.** There is a bed in this room.
 - **Manar şim yan tü şüven.** We compare two ledgers.
-- **Ma şem yan çäva ba fä.** I place the cup at/on the table (general locative `ba`; no new 'on' particle assumed).
+- **Ma şem yan çäva ba fä.** I place the cup at the table (general locative, not necessarily 'on top of').
 
-### Canonization order
+## Approval and bookkeeping
 
-1. Check written headwords against master plus first expansion and any later merges; review semantics and syllabification. Check the four **rejected placeholders** are never imported.
-2. Accept high-frequency roots first; check uncertain ecological or technical concepts against established world facts.
-3. Confirm individually whether each lexicalized compound is used as a single fixed noun, or more naturally written as a transparent phrase.
-4. Only after decisions, update master section 5, count table, and revision ledger in one coherent edit. Leave language-daughter sound rules and established affixes unchanged.
+- The `Vocabulary_Gap_Proposals.md` first round: **40 proposed entries**.
+- This document sections 1–12: **12 × 10 = 120 proposed entries**.
+- This document section 13: **24 proposed entries**.
+- Together: **184 additional proposals**, hypothetically **500** headwords once all are approved.
+- **Present canon remains 316**. Do not import these proposals to PolyGlot or update master counters until approved, spelling-tested, and checked against other pending vocabulary changes. Existing daughter-language rules remain unchanged.
