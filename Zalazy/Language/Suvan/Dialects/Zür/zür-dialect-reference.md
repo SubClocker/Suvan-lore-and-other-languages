@@ -223,3 +223,31 @@ Due to geographic proximity and centuries of trade contact:
 * Recognize Laga loanwords as cultural markers of mountain-tundra trade routes, not Common Suvian heritage.
 * Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
 * Reserve **`-öl`** as a distinct Zür regional route case—do not silently import it into Common Suvan, though remember that Western Mainland speakers picked up Zür's early stress without adopting `-öl` (Atlas p. 15).
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Divergent**. This adds **20** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Spelling is unchanged; these forms take stem-initial stress in speech.
+
+| Variant | English | Context |
+|---|---|---|
+| göt | ice bridge | winter circuit |
+| mup | snow shelter | winter circuit |
+| rem | circuit store | winter circuit |
+| pug | whiteout marker | winter circuit |
+| buh | frozen ford | winter circuit |
+| säd | annual gathering | winter circuit |
+| zak | sled frame | winter circuit |
+| ked | trail cairn | winter circuit |
+| fof | thaw slush | winter circuit |
+| seh | windbreak | winter circuit |
+| săg | cache lid | winter circuit |
+| kam | route beacon | winter circuit |
+| fiz | ice anchor | winter circuit |
+| püg | snow gauge | winter circuit |
+| säh | circuit map | winter circuit |
+| gak | meeting fire | winter circuit |
+| sof | sled rope | winter circuit |
+| cäc | trail hut | winter circuit |
+| nep | thaw channel | winter circuit |
+| yuh | route ledger | winter circuit |

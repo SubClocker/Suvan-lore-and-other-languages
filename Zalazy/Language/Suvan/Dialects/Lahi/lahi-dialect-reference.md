@@ -265,3 +265,39 @@ Lahi is the **most divergent dialect** of Common Suvan due to extreme isolation 
 5. **Mountain-specific vocabulary:** Completely new roots for peaks, valleys, caves, and highland travel
 
 Despite these changes, Lahi maintains the same fundamental concepts (pronouns, basic verbs, core particles) that allow mutual intelligibility with Common Suvan speakers — though only with significant effort and practice. The dialect represents how a language evolves when cut off from trade routes, courts, and other cultural centers for centuries of mountain isolation.
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Highly divergent**. This adds **28** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Forms follow the dossier’s proposed highland changes: k → ç before front vowels, ğ → h, ş → s, and final-n loss where applicable.
+
+| Variant | English | Context |
+|---|---|---|
+| cas | rock shelter | highland life |
+| huv | mountain ford | highland life |
+| hăm | ice cave | highland life |
+| haz | valley pass | highland life |
+| sik | snow field | highland life |
+| cu | echo chamber | highland life |
+| hor | high grazing | highland life |
+| söz | cave ledger | highland life |
+| ge | mountain marker | highland life |
+| häs | avalanche slope | highland life |
+| häk | ice crossing | highland life |
+| lă | valley store | highland life |
+| sis | rock anchor | highland life |
+| sas | mountain bell | highland life |
+| sum | snow gauge | highland life |
+| pi | tunnel mouth | highland life |
+| vis | valley ledger | highland life |
+| zäs | high route | highland life |
+| soz | mountain cache | highland life |
+| las | avalanche marker | highland life |
+| bă | echo guide | highland life |
+| tăs | rock ledge | highland life |
+| boh | mountain gate | highland life |
+| xe | snow store | highland life |
+| güh | valley beacon | highland life |
+| tö | cave map | highland life |
+| hüm | high meadow | highland life |
+| hef | mountain trail | highland life |

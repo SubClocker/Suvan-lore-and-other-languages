@@ -254,3 +254,19 @@ Eda is a **maritime archipelago dialect** that evolved through island-ferry trad
 - Eda = island-chain culture (distinct boat/harbour terms like *nalt-ak*, *şilä-kōr*, *tär-ba*)
 
 In worldbuilding terms: **Eda speakers are Common Suvan with specialized maritime vocabulary** for island life. They maintain full grammatical standardization while developing unique terms for archipelago navigation, inter-island travel, and coastal cliff weather — perfect for a community connected by ferries rather than isolated by mountains or tundra.
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Conservative**. This adds **8** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Everyday forms reflect ş → s and final p → f where applicable.
+
+| Variant | English | Context |
+|---|---|---|
+| sag | reef beacon | island life |
+| fäf | landing stage | island life |
+| lüs | island provisions | island life |
+| căs | coastal beacon | island life |
+| säx | boat signalling | island life |
+| düf | tidal marker | island life |
+| seb | net float | island life |
+| săz | rocky anchorage | island life |

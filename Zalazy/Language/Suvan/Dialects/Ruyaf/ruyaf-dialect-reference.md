@@ -193,3 +193,23 @@ These proposed **Ruyaf-only** terms fill gaps not covered by Common Suvan, Terö
 ## Summary: Ruyaf's Identity
 
 Ruyaf sits in a middle ground between the harbour cultures (Teröl) and inland traditions (Seyri/Zür). It **preserves Common Suvan grammar** more completely than Teröl or Seyri but develops its own maritime vocabulary reflecting coastal-trading life. The dialect feels like a bridge: formal enough for trade negotiations, casual enough for dockside calls, with sound patterns that cut through the sea breeze while maintaining the elegance of the original language's stress and vowel system.
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Close**. This adds **12** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Formal local spellings are shown; casual dockside clipping remains register-dependent.
+
+| Variant | English | Context |
+|---|---|---|
+| lab | fishing crew | coastal trade |
+| xet | shore market | coastal trade |
+| kos | net repair | coastal trade |
+| tüs | tide table | coastal trade |
+| ser | coastal convoy | coastal trade |
+| sey | market anchor | coastal trade |
+| pex | seasonal catch | coastal trade |
+| făf | shore ledger | coastal trade |
+| lir | fishing ground | coastal trade |
+| xäl | trade token | coastal trade |
+| dün | coastal watch | coastal trade |
+| dăn | harbour master | coastal trade |

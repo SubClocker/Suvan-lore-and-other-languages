@@ -375,3 +375,47 @@ Despite Laga's rejection of Common Suvan, proximity creates trade-level intellig
 ---
 
 In worldbuilding terms: **Laga speakers are proud islanders who reject mainland heritage** — they recognize Common Suvan forms but actively avoid using them in speech and writing as markers of independence from trade hub culture. However, Zür-Laga contact creates a unique bridge between the most divergent dialects through shared winter travel vocabulary.
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Most divergent**. This adds **36** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Forms follow the dossier’s proposed Laga changes, including r → l, final n → m, initial y → c, and ü/ö → u/o where applicable.
+
+| Variant | English | Context |
+|---|---|---|
+| cäl | island council | island identity and community |
+| pob | marriage alliance | island identity and community |
+| lav | craftsman | island identity and community |
+| cul | island currency | island identity and community |
+| mul | inter-island trade | island identity and community |
+| nuf | community song | island identity and community |
+| lät | two-island alliance | island identity and community |
+| toc | free person | island identity and community |
+| pal | individual islander | island identity and community |
+| but | homeland center | island identity and community |
+| lil | dark season | island identity and community |
+| xoc | morning awakening | island identity and community |
+| cux | evening work end | island identity and community |
+| zoh | yearly cycle | island identity and community |
+| pud | today | island identity and community |
+| vul | tomorrow | island identity and community |
+| poz | yesterday | island identity and community |
+| kol | island here | island identity and community |
+| gud | other side | island identity and community |
+| duy | coastal watch | island identity and community |
+| cuc | wave gauge | island identity and community |
+| lob | channel marker | island identity and community |
+| lol | island cache | island identity and community |
+| duc | coastal trail | island identity and community |
+| cey | float marker | island identity and community |
+| năl | shore village | island identity and community |
+| mum | island ledger | island identity and community |
+| cät | coastal bell | island identity and community |
+| hus | fishing ground | island identity and community |
+| zub | island token | island identity and community |
+| xil | coastal gauge | island identity and community |
+| cac | island beacon | island identity and community |
+| läc | shore ledger | island identity and community |
+| bov | island market | island identity and community |
+| zol | island convoy | island identity and community |
+| muf | shore watch | island identity and community |

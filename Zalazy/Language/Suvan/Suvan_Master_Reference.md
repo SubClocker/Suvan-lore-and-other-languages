@@ -2461,6 +2461,21 @@ Everyday Eda forms reflect ş → s and final p → f where applicable.
 | guv | storm shelter | severe weather |
 | sol | market token | local exchange |
 
+### 9.9. Dialect similarity and vocabulary expansion
+
+Similarity is qualitative and based on the proposed dossier profiles, not measured percentages. Counts reflect the number of new dialect-specific variants added to each dossier; they do not change Common Suvan's 1,000 headwords.
+
+| Dialect | Qualitative similarity | Basis | New variants | Dossier |
+|---|---|---|---:|---|
+| Limär | Near-identical | Foundation of the standard; grammar and phonology nearly identical | 4 | [Limär dossier](Dialects/Limär/limär-dialect-reference.md) |
+| Eda | Conservative | Full Common grammar; ş → s and final p → f in local speech | 8 | [Eda dossier](Dialects/Eda-Avren/eda-dialect-reference.md) |
+| Ruyaf | Close | Common grammar with coastal lexical specialization | 12 | [Ruyaf dossier](Dialects/Ruyaf/ruyaf-dialect-reference.md) |
+| Teröl | Moderate | Final-r reduction, -nar → -na, yan → an, and ferry lexicon | 16 | [Teröl dossier](Dialects/Teröl/teröl-dialect-reference.md); [duplicate](Dialects/Teröl-Seyri/teröl-dialect-reference.md) |
+| Zür | Divergent | Stem-initial stress, -öl route case, and tundra lexicon | 20 | [Zür dossier](Dialects/Zür/zür-dialect-reference.md) |
+| Lahi | Highly divergent | Dossier proposes vowel/consonant collapse, case reduction, and mountain lexicon | 28 | [Lahi dossier](Dialects/Lahi/lahi-dialect-reference.md) |
+| Laga | Most divergent | Dossier proposes extensive sound, grammar, and identity-vocabulary divergence | 36 | [Laga dossier](Dialects/Laga-Tavri/laga-dialect-reference.md) |
+| **Total** | | | **124 dialect variants** | |
+
 ## 10. Revision ledger and linked project files
 
 ### 10.1. Confirmed update sequence
@@ -2482,6 +2497,7 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Historical atlas and literary tests | 0 | **316** | Separate lore and illustrative texts; no nonstandard forms counted |
 | Practical vocabulary expansion | 184 | **500** | Integrated 40 gap-filling entries, 120 practical headwords and 24 fixed compounds in sections 5.19–5.32; regional vocabulary in 9.8 remains separate |
 | Common Suvan gap expansion | 500 | **1,000** | Added verb families, nouns/relational adjectives, and adjectives/abstract qualities in sections 5.33–5.54; no dialect forms counted |
+| Dialect similarity expansion | 0 | **1,000** | Added 124 dialect-specific variants across seven homeland dialect dossiers; no Common Suvan headwords added |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 
@@ -2491,4 +2507,4 @@ This audit recovers the actual submitted 18 expressive verbs. If the creator lat
 - The three linked atlas/map assets are separate saved companion works. The historical appendix summarizes their developed content; use the atlas for the full graphic presentation, locators and narratives.
 - The earlier PolyGlot project, CSV and XLSX remain earlier snapshots. This update does not modify them or import the expanded lexicon into the user's PolyGlot installation.
 - Maintain the final authorized spelling of each headword. When new selections are approved, adjust the category table, total, and relevant grammar sections together. Check before proposing a replacement for an existing meaning.
-- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8 is proposed worldbuilding and does not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.
+- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8 and the similarity-based dialect variants in 9.9 are proposed worldbuilding and do not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.

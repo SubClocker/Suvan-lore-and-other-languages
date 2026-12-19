@@ -179,3 +179,27 @@ These forms are proposed **Teröl-only** words filling gaps that **Common Suvan 
 
 * Keep these forms strictly inside the **Teröl** dossier; do not count them toward Common Suvan's 1000 approved headwords.
 * When writing in Teröl, let speakers code-switch naturally—using `limä`, `an`, `-na`, and distinct local roots like `güp`, `pül`, `väm`, `dölä`, and `boğä` with locals, and shifting back toward Common Suvan with outsiders or officials.
+## Similarity-based vocabulary expansion
+
+Similarity to Common Suvan: **Moderate**. This adds **16** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+
+Everyday forms show final-r reduction where relevant; formal spelling may restore it.
+
+| Variant | English | Context |
+|---|---|---|
+| ră | ferry schedule | ferry and strait life |
+| lu | passenger tally | ferry and strait life |
+| kä | crossing bell | ferry and strait life |
+| zi | mooring chain | ferry and strait life |
+| be | cargo manifest | ferry and strait life |
+| mă | ticket stamp | ferry and strait life |
+| vö | ferry whistle | ferry and strait life |
+| ta | quay crane | ferry and strait life |
+| cö | strait marker | ferry and strait life |
+| mä | tidal gauge | ferry and strait life |
+| ro | ferry bell | ferry and strait life |
+| vo | passenger list | ferry and strait life |
+| ca | crossing fee | ferry and strait life |
+| yi | quay ledger | ferry and strait life |
+| so | mooring post | ferry and strait life |
+| vă | cargo net | ferry and strait life |
