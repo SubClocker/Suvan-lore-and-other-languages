@@ -2498,6 +2498,7 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Practical vocabulary expansion | 184 | **500** | Integrated 40 gap-filling entries, 120 practical headwords and 24 fixed compounds in sections 5.19–5.32; regional vocabulary in 9.8 remains separate |
 | Common Suvan gap expansion | 500 | **1,000** | Added verb families, nouns/relational adjectives, and adjectives/abstract qualities in sections 5.33–5.54; no dialect forms counted |
 | Dialect similarity expansion | 0 | **1,000** | Added 124 dialect-specific variants across seven homeland dialect dossiers; no Common Suvan headwords added |
+| Literary poem and dialect renderings | 0 | **1,000** | Added Däm Şelma poem with proposed renderings for seven homeland dialects; no new headwords |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 
@@ -2508,3 +2509,4 @@ This audit recovers the actual submitted 18 expressive verbs. If the creator lat
 - The earlier PolyGlot project, CSV and XLSX remain earlier snapshots. This update does not modify them or import the expanded lexicon into the user's PolyGlot installation.
 - Maintain the final authorized spelling of each headword. When new selections are approved, adjust the category table, total, and relevant grammar sections together. Check before proposing a replacement for an existing meaning.
 - Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8 and the similarity-based dialect variants in 9.9 are proposed worldbuilding and do not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.
+- [Däm Şelma — Common Suvan poem and dialect renderings](Poem_Common_and_Dialects.md) — a four-line poem with proposed renderings for the seven homeland dialects.
