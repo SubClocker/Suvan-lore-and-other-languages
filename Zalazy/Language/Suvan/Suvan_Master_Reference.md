@@ -2476,6 +2476,17 @@ Similarity is qualitative and based on the proposed dossier profiles, not measur
 | Laga | Most divergent | Dossier proposes extensive sound, grammar, and identity-vocabulary divergence | 36 | [Laga dossier](Dialects/Laga-Tavri/laga-dialect-reference.md) |
 | **Total** | | | **124 dialect variants** | |
 
+### 9.10. Sister-language lexicon expansion
+
+Sister languages reuse their originating dialect’s vocabulary where realistic and coin replacements otherwise. Counts mirror the originating dialect’s expansion. These are proposed worldbuilding variants and do not affect Common Suvan's 1,000 headwords.
+
+| Sister language | Originating dialect | Inherited | Replacements | Total | Dossier |
+|---|---|---:|---:|---:|---|
+| Seyri | Teröl | 10 | 6 | 16 | [Seyri dossier](Dialects/Teröl/seyri-language-reference.md); [duplicate](Dialects/Teröl-Seyri/seyri-language-reference.md) |
+| Avren | Eda | 4 | 4 | 8 | [Avren dossier](Dialects/Eda-Avren/avren-language-reference.md) |
+| Tavri | Laga | 4 | 32 | 36 | [Tavri dossier](Dialects/Laga-Tavri/tavri-language-reference.md) |
+| **Total** | | **18** | **42** | **60** | |
+
 ## 10. Revision ledger and linked project files
 
 ### 10.1. Confirmed update sequence
@@ -2499,6 +2510,7 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Common Suvan gap expansion | 500 | **1,000** | Added verb families, nouns/relational adjectives, and adjectives/abstract qualities in sections 5.33–5.54; no dialect forms counted |
 | Dialect similarity expansion | 0 | **1,000** | Added 124 dialect-specific variants across seven homeland dialect dossiers; no Common Suvan headwords added |
 | Literary poem and dialect renderings | 0 | **1,000** | Added Däm Şelma poem with proposed renderings for seven homeland dialects and three sister languages; no new headwords |
+| Sister-language lexicon expansion | 0 | **1,000** | Added 60 sister-language variants: Seyri 16 from Teröl, Avren 8 from Eda, Tavri 36 from Laga; no Common Suvan headwords added |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 
@@ -2508,5 +2520,5 @@ This audit recovers the actual submitted 18 expressive verbs. If the creator lat
 - The three linked atlas/map assets are separate saved companion works. The historical appendix summarizes their developed content; use the atlas for the full graphic presentation, locators and narratives.
 - The earlier PolyGlot project, CSV and XLSX remain earlier snapshots. This update does not modify them or import the expanded lexicon into the user's PolyGlot installation.
 - Maintain the final authorized spelling of each headword. When new selections are approved, adjust the category table, total, and relevant grammar sections together. Check before proposing a replacement for an existing meaning.
-- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8 and the similarity-based dialect variants in 9.9 are proposed worldbuilding and do not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.
+- Treat illustrative derived forms, proper names, unpublished grammar alternatives and dialect forms as distinct from the headword total. The regional and sister-language vocabulary in 9.8, the similarity-based dialect variants in 9.9, and the sister-language lexicon expansion in 9.10 are proposed worldbuilding and do not affect the Common Suvan total. Common Suvan's alphabet and pronunciation remain as specified in sections 1–2.
 - [Däm Şelma — Common Suvan poem and dialect renderings](Poem_Common_and_Dialects.md) — a four-line poem with proposed renderings for the seven homeland dialects and three sister languages.

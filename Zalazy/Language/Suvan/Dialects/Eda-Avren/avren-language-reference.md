@@ -270,3 +270,17 @@ Avren is a **sister language that evolved from the Eda island dialect during the
 **Mutual intelligibility:** Avren speakers and Common Suvan/Limär speakers can understand each other with significant effort — enough for basic trade negotiation, but not casual conversation. The language has evolved into a separate linguistic identity through centuries of inland isolation from the maritime trade networks that kept Eda close to Common Suvan's standard form.
 
 Avren represents how a **sister language** emerges when a dialect group chooses cultural and geographic separation — maintaining enough shared vocabulary for recognition but developing distinct phonology, grammar simplification, and semantic shifts that mark it as a separate linguistic identity.
+## Sister-language lexicon expansion
+
+Eight variants mirror Eda’s expansion. Four reuse early Eda forms where coastal or island use remains realistic, restoring final p where applicable; four are Avren replacements for inland life.
+
+| Variant | English | Origin | Context |
+|---|---|---|---|
+| sag | reef beacon | early Eda (inherited) | Avren inland life and trade |
+| fäp | landing stage | early Eda (inherited) | Avren inland life and trade |
+| säx | boat signalling | early Eda (inherited) | Avren inland life and trade |
+| săz | rocky anchorage | early Eda (inherited) | Avren inland life and trade |
+| fir | inland provisions | Avren replacement | Avren inland life and trade |
+| kuv | valley market | Avren replacement | Avren inland life and trade |
+| ler | cave store | Avren replacement | Avren inland life and trade |
+| sop | mountain path marker | Avren replacement | Avren inland life and trade |

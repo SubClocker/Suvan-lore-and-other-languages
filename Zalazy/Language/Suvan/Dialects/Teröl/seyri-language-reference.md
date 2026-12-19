@@ -144,3 +144,25 @@ Because Seyri grew out of Teröl net-makers settling the low coastal plain and d
 
 * Keep Seyri strictly separate from Common Suvan's **1000** canon headwords and from modern Teröl's dossier.
 * When writing in Seyri, always enforce the **5-vowel limit** (`a e i o u`), **`ğ` → `g`**, **retained final `r`**, **SOV word order**, **prefixed `ba-`/`le-`/`mi-`**, and **inanimate `yan`-drop**.
+## Sister-language lexicon expansion
+
+Sixteen variants mirror Teröl’s expansion. Ten reuse early Teröl forms with final r restored where realistic; six are Seyri replacements for inland and court concepts. Seyri’s five-vowel orthography and final-r retention apply.
+
+| Variant | English | Origin | Context |
+|---|---|---|---|
+| rir | ferry schedule | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| ker | crossing bell | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| zir | mooring chain | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| ber | cargo manifest | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| ver | ferry whistle | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| cer | strait marker | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| mer | tidal gauge | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| ror | ferry bell | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| car | crossing fee | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| vir | cargo net | early Teröl (inherited) | Seyri coastal plains, nets and court life |
+| lin | court tally | Seyri replacement | Seyri coastal plains, nets and court life |
+| cil | witness stamp | Seyri replacement | Seyri coastal plains, nets and court life |
+| lan | plain crane | Seyri replacement | Seyri coastal plains, nets and court life |
+| gek | testimony list | Seyri replacement | Seyri coastal plains, nets and court life |
+| tic | court ledger | Seyri replacement | Seyri coastal plains, nets and court life |
+| sef | inland mooring post | Seyri replacement | Seyri coastal plains, nets and court life |

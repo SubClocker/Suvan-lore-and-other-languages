@@ -283,3 +283,45 @@ Tavri is the most radically divergent variety of Suvan due to **complete linguis
 **Key distinction from all other dialects:** Tavri represents **complete conscious linguistic re-creation**, not just passive isolation or active separatism. Speakers maintain their cultural identity above ALL ancestral heritage (Common Suvan AND Laga), developing a completely independent linguistic system that bears minimal resemblance to any parent language beyond the most basic structural concepts.
 
 In worldbuilding terms: **Tavri speakers are islanders who reject BOTH mainland heritage and their own dialect** — they recognize Common Suvian forms but actively avoid using them in speech and writing as markers of complete independence from trade hub culture, even rejecting Laga's conscious separatism as "not truly independent."
+## Sister-language lexicon expansion
+
+Thirty-six variants mirror Laga’s expansion. Four retain coastal or navigation terms from Laga; thirty-two are Tavri replacements following the complete cultural break. Tavri’s proposed sound changes and local vocabulary apply.
+
+| Variant | English | Origin | Context |
+|---|---|---|---|
+| duy | coastal watch | Laga (inherited) | Tavri cultural break and identity |
+| cuc | wave gauge | Laga (inherited) | Tavri cultural break and identity |
+| lob | channel marker | Laga (inherited) | Tavri cultural break and identity |
+| hus | fishing ground | Laga (inherited) | Tavri cultural break and identity |
+| coc | subject-hand leader | Tavri replacement | Tavri cultural break and identity |
+| ho | pair alliance | Tavri replacement | Tavri cultural break and identity |
+| xo | hand-complete craftsman | Tavri replacement | Tavri cultural break and identity |
+| con | sun-ten currency | Tavri replacement | Tavri cultural break and identity |
+| fuc | two-two-one trade | Tavri replacement | Tavri cultural break and identity |
+| dom | hand-complete ten | Tavri replacement | Tavri cultural break and identity |
+| bun | no-light moment | Tavri replacement | Tavri cultural break and identity |
+| räc | sun-up two | Tavri replacement | Tavri cultural break and identity |
+| xol | hand-complete three | Tavri replacement | Tavri cultural break and identity |
+| fuh | sun-coming ten | Tavri replacement | Tavri cultural break and identity |
+| fok | personal rebirth | Tavri replacement | Tavri cultural break and identity |
+| zoc | new beginning | Tavri replacement | Tavri cultural break and identity |
+| fe | here | Tavri replacement | Tavri cultural break and identity |
+| mom | world | Tavri replacement | Tavri cultural break and identity |
+| fu | home | Tavri replacement | Tavri cultural break and identity |
+| ve | day | Tavri replacement | Tavri cultural break and identity |
+| räf | night | Tavri replacement | Tavri cultural break and identity |
+| puc | morning | Tavri replacement | Tavri cultural break and identity |
+| suz | evening | Tavri replacement | Tavri cultural break and identity |
+| fop | year | Tavri replacement | Tavri cultural break and identity |
+| loy | moment | Tavri replacement | Tavri cultural break and identity |
+| yoy | sunrise | Tavri replacement | Tavri cultural break and identity |
+| zu | seasonal marker | Tavri replacement | Tavri cultural break and identity |
+| zov | council chief | Tavri replacement | Tavri cultural break and identity |
+| rev | pair currency | Tavri replacement | Tavri cultural break and identity |
+| huz | exchange system | Tavri replacement | Tavri cultural break and identity |
+| tuc | independence celebration | Tavri replacement | Tavri cultural break and identity |
+| rep | cultural break marker | Tavri replacement | Tavri cultural break and identity |
+| vug | subject-hand council | Tavri replacement | Tavri cultural break and identity |
+| sub | hand-complete route | Tavri replacement | Tavri cultural break and identity |
+| dud | sun-up gathering | Tavri replacement | Tavri cultural break and identity |
+| poh | pair gathering | Tavri replacement | Tavri cultural break and identity |
