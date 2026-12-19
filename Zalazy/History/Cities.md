@@ -39,3 +39,20 @@ Sela and Veyra are the atlas's paired "two ledgers" ports, so they sensibly take
 The eight newer names follow the clipped 2–3-word compound pattern, eroded by each region's documented sound changes until they no longer resemble their sources.
 
 Region and language names such as Ruyaf, Teröl, Lahi, Limär, Eda, Zür, Laga and Seyri, Avren, Tavri are not additional city entries.
+
+## Football club names
+
+These are proposed cultural club names, not additions to Common Suvan’s headword canon. Each name pairs the city with an existing regional word, so the dialect and local way of life shape the identity.
+
+| City | Club name | Regional and dialect basis |
+|---|---|---|
+| Sela | **Sela Şäma** (“Sela Market”) | Limär’s market and port-administrative life; `şäma` means “market.” |
+| Veyra | **Veyra Goräv** (“Veyra Beacon”) | Ruyaf `goräv` means “coastal beacon,” fitting the old bight settlement beneath the ridge. |
+| Şarnö | **Şarnö Täv** (“Şarnö Ferry Landing”) | Teröl `täv` means “ferry landing,” reflecting the city’s role on the northern shore of the Narrows. |
+| Klöndor | **Klöndor Cif** (“Klöndor Wave Marker”) | Laga `cif` is a navigation term for a wave marker, matching the deep inlet and Far Sound. |
+| Foren | **Foren Söv** (“Foren Island Call”) | Eda `söv` means “island call,” suited to a littoral landing and the island songbook tradition. |
+| Tämrö | **Tämrö Çuv** (“Tämrö High Pass”) | Lahi `çuv` means “high pass,” reflecting the mid-valley mountain-pass waystation. |
+| Ğilmä | **Ğilmä Şüväl** (“Ğilmä Fishing Float”) | Ruyaf `şüväl` means “fishing float,” grounding the club in the exposed cape’s fishing crews. |
+| Krämnü | **Krämnü Nöl** (“Krämnü Winter Cache”) | Zür `nöl` means “winter cache,” matching the southern fringe’s seasonal stores and trade. |
+| Ğernä | **Ğernä Çin** (“Ğernä Mountain Spring”) | Lahi `çin` means “mountain spring,” fitting the high upper-valley settlement. |
+| Dernöl | **Dernöl Mör** (“Dernöl Meeting Ground”) | Zür `mör` means “meeting ground,” directly reflecting the winter-circuit route station. |
