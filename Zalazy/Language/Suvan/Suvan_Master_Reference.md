@@ -1,6 +1,6 @@
 # Common Suvan — Master Reference
 
-**Working standard (19 December 2026): 316 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
+**Working standard (19 December 2026): 339 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
 
 **Purpose:** A personal, naturalistic constructed language for speaking, writing, literature, poetry, singing and rhyming. Suvan is intended to be simple, memorable and expressive. Its sound palette draws on Serbian, English, Turkish, Azerbaijani-style vowel and consonant choices, and Hebrew, without claiming a genetic relationship to any real language family.
 
@@ -12,7 +12,7 @@
 2. Phonotactics and musicality
 3. Core grammar
 4. Root and derivation system
-5. Complete dictionary (316 headwords)
+5. Complete dictionary (339 headwords)** (includes recent expansion)**
 6. Numeral construction
 7. Example sentences, literary tests and songs
 8. Open decisions and PolyGlot notes

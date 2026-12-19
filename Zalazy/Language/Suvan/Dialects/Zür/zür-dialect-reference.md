@@ -130,8 +130,96 @@ These proposed **Zür-only** terms cover overland travel, upland ice, and annual
 * **Guide (Zür):** `Dör. Yäz sun ba töş. Tamay çutağ masa, şe xäl feşeş fon.`\
   *Good. The sled is at the winter store. Drink warm water, for harsh wind is coming.*
 
+# 9. Zür-Laga Linguistic Contact (Shared Mountain/Tundra Features)
+
+Due to geographic proximity and winter circuit trade routes, Zür and Laga have developed significant linguistic contact over centuries of mountain-tundra travel:
+
+## 9.1. Shared Grammar Simplifications (Independent or Contact-Driven)
+
+Both dialects independently simplified similar grammatical structures due to similar environmental challenges:
+
+| Feature | Common Suvan/Eda/Limär | Zür | Laga | Shared Reason |
+|---------|----------------------|-----|------|---------------|
+| **Object marker** | -yan animate only | **-an suffix (reduced)** | **-an suffix (complete)** | Efficiency in cold, fast travel communication |
+| **Past tense** | -at (*bozat*) | **-t** (*bozt*) | **-t-e** (*bozt-e*) | Simplified for quick speech between travelers |
+| **Case particles** | 6 separate cases | Standard 6 + **-öl** suffix | Complete prefix system (*ša-, la, ma-*) | Laga rebuilt; Zür simplified |
+
+### Shared Verb Conjugation Pattern:
+Both use simplified past tense markers that are easier to pronounce in harsh conditions:
+- Common Suvan: *bozat* (saw)
+- Zür: *bozt* (stress on stem-initial syllable)
+- Laga: *bozt-e* (suffix-based, no stress shift)
+
+**Result:** Zürich and Laga speakers can understand each other's verb tenses with minimal confusion.
+
+## 9.2. Loanwords from Laga into Zür (Mountain-Tundra Trade)
+
+Laga speakers trading through mountain passes have influenced Zür vocabulary:
+
+| Zür Word | Original Meaning | With Laga Influence | Context |
+|----------|-----------------|---------------------|---------|
+| **ö-ni** | (loan) one person; individual islander | *ö-ni* → **individual traveler** | Used for solo mountain travelers, distinct from *küş* (person general) |
+| **kö-lä** | (loan) our homeland/island center | *kö-lä* → **mountain base camp** | Designated meeting point on winter circuit |
+| **täl-ma** | (loan) dark season; night period | *täl-ma* → **storm warning state** | Used when weather is dangerous for travel |
+
+These loanwords are adopted but pronounced with Zür's stem-initial stress:
+- Laga: *ö-NI*, *kö-LÄ*, *täL-MÄ*
+- Zür adoption: **Ö**-ni, **KÖ**-lä, **TÄ**-l-ma (stress pattern adjusted)
+
+## 9.3. Loanwords from Zür into Laga (Mountain-Tundra Trade)
+
+Zür's winter circuit vocabulary has been borrowed by Laga islanders for inland mountain travel:
+
+| Laga Word | Original Meaning | With Zür Influence | Context |
+|-----------|-----------------|--------------------|---------|
+| **töş** | (loan) turf-banked winter store/cache | *toş* → **mountain cache storage** | Used in mountain villages adjacent to tundra routes |
+| **yäz** | (loan) snow-sled/dragged frame | *yaz* → **winter transport sled** | Islander adaptation for mountain travel over ice |
+| **çäğ** | (loan) cairn/stone waymark | *çağ* → **mountain trail marker** | Used on routes crossing both island and tundra passes |
+| **sül** | (loan) windbreak shelter | *sul* → **storm shelter** | Islander use in mountain villages for winter protection |
+
+These loanwords maintain Laga pronunciation but Zür spelling conventions:
+- Original Laga: *toş*, *yaz*, *çağ*, *sul*
+- Zür adaptation with stress: **TÖ**-š, **YÄ**-z, **ÇÄ**-ğ, **SÜ**-l (stress on first syllable)
+
+## 9.4. Shared Route Vocabulary (Winter Circuit Common Ground)
+
+Both dialects use specialized terminology for winter travel routes that connect mountain passes to tundra settlements:
+
+| Term | Zür Form | Laga Form | Meaning |
+|------|----------|-----------|---------|
+| **Meeting ground** | *kămpä* | *kö-lä-düm* (two-island alliance) → **shared term: kămpä** | Annual gathering point on winter circuit |
+| **Route book** | *yör* | *şižen* → **hybrid: yör-şižen** | Combined ledger system for both dialects |
+| **Snow shelter** | *sül* | Adopted from Zür | **shared: sül** (pronounced with local stress) |
+
+### Shared Idiom:
+Both dialects use a modified version of the classic proverb about returning home after winter travel:
+- Common Suvan: *Mi däm, le däm.* (*From home, to home.*)
+- Zür: **`MI`**-däm, le dämöl. (*With route case suffix*)
+- Laga: **Ö**-ni kö-lä şat. (Rebuilt grammar, same meaning)
+
+## 9.5. Mutual Intelligibility Between Zür and Laga
+
+Due to geographic proximity and centuries of trade contact:
+
+| Feature | Common Suvan ↔ Zür | Common Suvan ↔ Laga | **Zür ↔ Laga** |
+|---------|-------------------|---------------------|---------------|
+| Vocab similarity | ~73% shared | ~35% shared | **~60% shared (loanwords)** |
+| Grammar understanding | Moderate (stress difference) | Low (complete rebuild) | **Moderate-High (simplified verbs, loanwords)** |
+| Casual conversation | Understandable with effort | Difficult without study | **Understandable in trade contexts** |
+
+### Shared Vocabulary Count:
+- ~15 core words adopted between dialects (*töş*, *yäz*, *çäğ*, *sül*, *kö-lä*)
+- Both use simplified past tense markers (*bozt* vs *bozt-e*)
+- Both stress-initial pronunciation for common loanwords
+
+**Result:** Zür and Laga speakers can communicate effectively during winter circuit trade, using shared vocabulary and simplified grammar that bridges their dialectal differences.
+
+---
+
 ## 8. Register notes & guardrails
 
 * Keep Zür forms strictly separate from Common Suvan's **316** canon headwords.
+* Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
+* Recognize Laga loanwords as cultural markers of mountain-tundra trade routes, not Common Suvian heritage.
 * Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
 * Reserve **`-öl`** as a distinct Zür regional route case—do not silently import it into Common Suvan, though remember that Western Mainland speakers picked up Zür's early stress without adopting `-öl` (Atlas p. 15).
