@@ -899,7 +899,7 @@ All are adjectives. Standard invariable degree and adverb formation continue to 
 | xavuş | storm |
 | ğurum | thunder |
 | şeyrak | lightning |
-| laga | wave |
+| väyfa | wave |
 | säm | sand |
 | tav | stone |
 | ğuma | cave |
