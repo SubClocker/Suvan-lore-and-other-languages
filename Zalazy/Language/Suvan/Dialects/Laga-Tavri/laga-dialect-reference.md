@@ -4,6 +4,22 @@
 
 ---
 
+## Atlas alignment note
+
+For new expansions, use the atlas-defined Laga rules below. Older radical proposals in this dossier are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+
+- Word-initial y /j/ becomes c /dʒ/: yene → cene, yan → can, yanat → canat.
+- Medial and final y, including the y in ney, does not change.
+- Local dramas may write can for yan; formal spelling retains yan.
+- SVO, role particles, plural -nar, and Common tense markers remain unless a specific atlas example says otherwise.
+
+| Common Suvan | Atlas-aligned Laga | Meaning |
+|---|---|---|
+| yene | cene | sky |
+| yan | can | object marker |
+| yanat | canat | you as object |
+| ney | ney | love |
+
 ## 1. Phonological & orthographic profile
 
 Laga's phonology reflects a deliberate rejection of Common Suvan prestige forms in favor of regional pronunciation that emphasizes peninsula identity:

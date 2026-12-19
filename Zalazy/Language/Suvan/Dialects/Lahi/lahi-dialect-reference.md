@@ -4,6 +4,22 @@
 
 ---
 
+## Atlas alignment note
+
+For new expansions, use the atlas-defined Lahi rules below. Older proposals for free word order or wholesale case loss are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+
+- /k/ before front vowels may become ç /tʃ/: küş → çüş.
+- Case and role particles join to the first word of the following noun phrase: ba däm → badäm; ba zä däm → bazä däm; ba nala däm → banala däm.
+- Upper valleys favour verb-final order.
+- Free word order and wholesale object-marker loss are not atlas rules.
+
+| Common Suvan | Atlas-aligned Lahi | Meaning |
+|---|---|---|
+| Ma bozat yan koräp ba limär. | Ma yankoräp balimär bozat. | I saw the ship in the harbour |
+| Ma nikor le limär. | Ma lelimär nikor. | I will sail to the harbour |
+| ba zä däm | bazä däm | in this house |
+| ba nala däm | banala däm | in a beautiful house |
+
 ## 1. Phonological & orthographic profile
 
 Lahi's mountain isolation has produced radical phonetic shifts that distinguish it immediately from all other varieties:

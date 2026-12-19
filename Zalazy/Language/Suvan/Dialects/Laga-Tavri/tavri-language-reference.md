@@ -4,6 +4,27 @@
 
 ---
 
+## Atlas alignment note
+
+For new expansions, use the atlas-defined Tavri rules below. Older complete-recreation proposals in this dossier are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+
+- Laga's initial y → c is retained: yene → cene, yan → can.
+- ü and ö merge with u and o: zür → zur.
+- Watch calls are reanalysed as korma (I sail), korat (you sail), and kore (he/she sails).
+- The person ending is required on finite verbs. Past -at precedes the person ending: koratma (I sailed), korate (he/she sailed).
+- Future ni- is retained: nikorma (I will sail).
+- Plural -när appears after a final stem vowel of e, i, or ä; -nar appears elsewhere. No comprehensive Tavri verb plural paradigm is established.
+
+| Common Suvan | Atlas-aligned Tavri | Meaning |
+|---|---|---|
+| Ma kor. | Korma. | I sail |
+| At kor. | Korat. | You sail |
+| He kor. | Kore. | He/she sails |
+| Ma korat. | Koratma. | I sailed |
+| He korat. | Korate. | He/she sailed |
+| Ma nikor. | Nikorma. | I will sail |
+| Ma bozat yan koräp ba limär. | Bozatma can koräp ba limär. | I saw the ship in the harbour |
+
 ## 1. Phonological & orthographic profile (radical transformation)
 
 Tavri's phonology is a complete departure from all other dialects, representing **conscious rejection of ancestral sounds**:

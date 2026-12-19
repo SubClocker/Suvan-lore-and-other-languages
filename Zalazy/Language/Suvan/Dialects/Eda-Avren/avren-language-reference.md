@@ -4,6 +4,24 @@
 
 ---
 
+## Atlas alignment note
+
+For new expansions, use the atlas-defined Avren rules below. Older proposals for free word order or wholesale case loss are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+
+- Island families carry ş → s to the mainland; later, independently, ç → ş: süra beside şerp.
+- Avren retains final p in koräp because Eda's final p → f occurred after the crossing.
+- Tally expressions such as limär and bahe are reanalysed: bahe reduces to ba and becomes a suffix on the noun.
+- Analogous reductions of lehe, mihe, and yanhe yield suffixal case markings: limärba, limärle, limärmi, koräpyan.
+- Plural precedes case: koräpnaryan and zä dämnarba.
+- Avren marks the noun itself with an ending, unlike Lahi's first-word prefixing.
+
+| Common Suvan | Atlas-aligned Avren | Meaning |
+|---|---|---|
+| Ma bozat yan koräp ba limär. | Ma bozat koräpyan limärba. | I saw the ship in the harbour |
+| Ma nikor le limär. | Ma nikor limärle. | I will sail to the harbour |
+| ba zä däm | zä dämba | in this house |
+| koräp + -nar + -yan | koräpnaryan | ships as object |
+
 ## 1. Phonological & orthographic profile
 
 Avren shows moderate divergence from Eda/Common Suvan — more conservative than Seyri but with significant phonetic shifts from island-contact evolution:
