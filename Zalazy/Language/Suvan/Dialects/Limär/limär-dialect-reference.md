@@ -1,6 +1,8 @@
-# Limär — Dialect Reference (Proposed Worldbuilding)
+# Limär — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Limär is a coastal trading harbour dialect that served as the **foundation for Common Suvan** itself during the standardization period (**746 HR**). Unlike other dialects that diverged significantly from this base, Limär remains remarkably similar to modern Common Suvan — essentially representing the "original" form before centuries of regional specialization created Teröl (ferry), Seyri (court/inland), Zür (tundra), and Lahi (mountains).
+**Status:** Canon lexicon for Limär, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Limär is a coastal trading harbour dialect that served as the **foundation for Common Suvan** itself during the standardization period (**746 HR**). Unlike other dialects that diverged significantly from this base, Limär remains remarkably similar to modern Common Suvan — essentially representing the "original" form before centuries of regional specialization created Teröl (ferry), Seyri (court/inland), Zür (tundra), and Lahi (mountains).
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Limär. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
@@ -137,7 +139,7 @@ Unlike Lahi (~20 mountain terms), Teröl (~30 ferry terms), or Seyri (~35 court/
 
 ## 5. Limär-specific lexicon: trade hub history (historical context)
 
-These proposed **Limär-only** terms fill gaps from its role as the original trade center during standardization, but most have been adopted into Common Suvan already:
+These canonical **Limär-only** terms fill gaps from its role as the original trade center during standardization, but most have been adopted into Common Suvan already:
 
 ### 5.1. Trade infrastructure (746 HR era)
 
@@ -212,7 +214,7 @@ Limär idioms are essentially the same as Common Suvan since they're identical �
 
 ### Guardrails for non-contradiction with established rules:
 1. **Limär is the HISTORICAL BASE** — Common Suvan was standardized from this dialect during 746 HR, so they're nearly identical by design
-2. **No new canonical vocabulary** — Limär doesn't claim new headwords; its forms are historical variants already adopted into Common Suvan
+2. **Core 1000 headwords remain valid** — Limär's lexicon is canonical for Limär and does not add Common Suvan headwords
 3. **Minor colloquialisms only** — any differences are casual speech features, not formal grammar changes
 4. **Worldbuilding consistency** — the 746 HR standardization explains why Limär and Common Suvan are essentially identical
 
@@ -266,7 +268,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Limär culture profile](../../../../History/Culture%20and%20customs/Limär.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Limär culture profile](../../../../History/Culture%20and%20customs/Limär.md). These entries are canonical for Limär; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -285,7 +287,7 @@ Grounded in the [Limär culture profile](../../../../History/Culture%20and%20cus
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Near-identical**. This adds **4** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Near-identical**. This adds **4** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Limär and remain outside the Common Suvan headword count.
 
 Limär remains conservative; these are specialized port-register variants.
 

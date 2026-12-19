@@ -1,6 +1,8 @@
-# Seyri — Language Reference (Proposed Worldbuilding)
+# Seyri — Language Reference (Canon Lexicon)
 
-**Status:** Non-canon sister-language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Seyri descends from early **Teröl** emigrants who settled beyond the last regular ferry on the facing continent in **126 HR**, later adopting a five-vowel orthography (**882 HR**) and court translation norms (**1148 HR**). Because Seyri separated *before* Teröl lost word-final `r`, it preserves final `r` while diverging sharply in vowels, word order, case prefixation, and local lexicon.
+**Status:** Canon lexicon for Seyri, within a sister-language dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Seyri descends from early **Teröl** emigrants who settled beyond the last regular ferry on the facing continent in **126 HR**, later adopting a five-vowel orthography (**882 HR**) and court translation norms (**1148 HR**). Because Seyri separated *before* Teröl lost word-final `r`, it preserves final `r` while diverging sharply in vowels, word order, case prefixation, and local lexicon.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Seyri. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ## Contents
 
@@ -142,7 +144,7 @@ Because Seyri grew out of Teröl net-makers settling the low coastal plain and d
 
 ## 8. Register notes & guardrails
 
-* Keep Seyri strictly separate from Common Suvan's **1000** canon headwords and from modern Teröl's dossier.
+* Keep Seyri's canonical lexicon separate from Common Suvan's **1000** headwords and from modern Teröl's dossier.
 * When writing in Seyri, always enforce the **5-vowel limit** (`a e i o u`), **`ğ` → `g`**, **retained final `r`**, **SOV word order**, **prefixed `ba-`/`le-`/`mi-`**, and **inanimate `yan`-drop**.
 
 ## Mutual intelligibility estimates
@@ -163,7 +165,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Seyri culture profile](../../../../History/Culture%20and%20customs/Seyri.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Seyri culture profile](../../../../History/Culture%20and%20customs/Seyri.md). These entries are canonical for Seyri; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -181,7 +183,7 @@ Grounded in the [Seyri culture profile](../../../../History/Culture%20and%20cust
 
 ## Sister-language lexicon expansion
 
-Sixteen variants mirror Teröl’s expansion. Ten reuse early Teröl forms with final r restored where realistic; six are Seyri replacements for inland and court concepts. Seyri’s five-vowel orthography and final-r retention apply.
+Sixteen variants mirror Teröl’s expansion and are canonical for Seyri. Ten reuse early Teröl forms with final r restored where realistic; six are Seyri replacements for inland and court concepts. Seyri’s five-vowel orthography and final-r retention apply.
 
 | Variant | English | Origin | Context |
 |---|---|---|---|

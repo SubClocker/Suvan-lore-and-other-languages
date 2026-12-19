@@ -1,12 +1,14 @@
-# Laga — Dialect Reference (Proposed Worldbuilding)
+# Laga — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is a peninsula-dwelling community on Zalazy's eastern coast that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
+**Status:** Canon lexicon for Laga, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is a peninsula-dwelling community on Zalazy's eastern coast that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Laga. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
 ## Atlas alignment note
 
-For new expansions, use the atlas-defined Laga rules below. Older radical proposals in this dossier are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+For new grammar expansions, use the atlas-defined Laga rules below. Lexicon entries in this dossier are canonical for Laga; only the older radical grammar proposals are non-canon alternates. The numbered sections below retain those grammar alternates for comparison.
 
 - Word-initial y /j/ becomes c /dʒ/: yene → cene, yan → can, yanat → canat.
 - Medial and final y, including the y in ney, does not change.
@@ -410,7 +412,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Laga culture profile](../../../../History/Culture%20and%20customs/Laga.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Laga culture profile](../../../../History/Culture%20and%20customs/Laga.md). These entries are canonical for Laga; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -427,9 +429,9 @@ Grounded in the [Laga culture profile](../../../../History/Culture%20and%20custo
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Most divergent**. This adds **36** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Most divergent**. This adds **36** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Laga and remain outside the Common Suvan headword count.
 
-Forms follow the dossier’s proposed Laga changes, including r → l, final n → m, initial y → c, and ü/ö → u/o where applicable.
+Forms are canonical Laga lexical variants, including r → l, final n → m, initial y → c, and ü/ö → u/o where applicable; grammar changes remain subject to the atlas-alignment note.
 
 | Variant | English | Context |
 |---|---|---|

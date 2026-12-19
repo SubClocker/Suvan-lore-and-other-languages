@@ -1,12 +1,14 @@
-# Tavri — Language Reference (Proposed Worldbuilding)
+# Tavri — Language Reference (Canon Lexicon)
 
-**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when coastal communities on the facing continent who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
+**Status:** Canon lexicon for Tavri, within a sister-language dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when coastal communities on the facing continent who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Tavri. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
 ## Atlas alignment note
 
-For new expansions, use the atlas-defined Tavri rules below. Older complete-recreation proposals in this dossier are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+For new grammar expansions, use the atlas-defined Tavri rules below. Lexicon entries in this dossier are canonical for Tavri; only the older complete-recreation grammar proposals are non-canon alternates. The numbered sections below retain those grammar alternates for comparison.
 
 - Laga's initial y → c is retained: yene → cene, yan → can.
 - ü and ö merge with u and o: zür → zur.
@@ -323,7 +325,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Tavri culture profile](../../../../History/Culture%20and%20customs/Tavri.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Tavri culture profile](../../../../History/Culture%20and%20customs/Tavri.md). These entries are canonical for Tavri; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -342,7 +344,7 @@ Grounded in the [Tavri culture profile](../../../../History/Culture%20and%20cust
 
 ## Sister-language lexicon expansion
 
-Thirty-six variants mirror Laga’s expansion. Four retain coastal or navigation terms from Laga; thirty-two are Tavri replacements following the complete cultural break. Tavri’s proposed sound changes and local vocabulary apply.
+Thirty-six variants mirror Laga’s expansion. Four retain coastal or navigation terms from Laga; thirty-two are Tavri replacements following the complete cultural break. Tavri’s local vocabulary is canonical for Tavri; sound changes remain subject to the atlas-alignment note.
 
 | Variant | English | Origin | Context |
 |---|---|---|---|

@@ -1,12 +1,14 @@
-# Avren — Language Reference (Proposed Worldbuilding)
+# Avren — Language Reference (Canon Lexicon)
 
-**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Avren is a **sister language that evolved from Eda's island dialect during the 982 HR continental settlement**, when archipelago communities migrated inland to escape coastal storms and seek trade opportunities on the facing continent. Unlike other dialects that remained connected (Teröl, Limär) or became isolated (Zür, Lahi), Avren represents **islanders who chose separation from Common Suvan** after centuries of maritime contact — creating a language distinct enough to be classified as separate while retaining Eda's foundational structure.
+**Status:** Canon lexicon for Avren, within a sister-language dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Avren is a **sister language that evolved from Eda's island dialect during the 982 HR continental settlement**, when archipelago communities migrated inland to escape coastal storms and seek trade opportunities on the facing continent. Unlike other dialects that remained connected (Teröl, Limär) or became isolated (Zür, Lahi), Avren represents **islanders who chose separation from Common Suvan** after centuries of maritime contact — creating a language distinct enough to be classified as separate while retaining Eda's foundational structure.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Avren. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
 ## Atlas alignment note
 
-For new expansions, use the atlas-defined Avren rules below. Older proposals for free word order or wholesale case loss are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+For new grammar expansions, use the atlas-defined Avren rules below. Lexicon entries in this dossier are canonical for Avren; only the older grammar proposals for free word order or wholesale case loss are non-canon alternates. The numbered sections below retain those grammar alternates for comparison.
 
 - Island families carry ş → s to the mainland; later, independently, ç → ş: süra beside şerp.
 - Avren retains final p in koräp because Eda's final p → f occurred after the crossing.
@@ -249,7 +251,7 @@ These are loanwords from other dialects that have been repurposed for inland lif
 
 ### Guardrails for non-contradiction with established rules:
 1. **Avren is a SISTER LANGUAGE** — not just a dialect, but evolved into separate language through inland settlement
-2. **Core 1000 headwords remain valid** — Avren doesn't claim new canonical vocabulary; its distinct forms are language-specific only
+2. **Core 1000 headwords remain valid** — Avren's lexicon is canonical for Avren and does not add Common Suvan headwords
 3. **Grammar particles retain core meanings** — merged cases (*be*, *hi*) still function as prepositions/postpositions, just simplified
 4. **Worldbuilding consistency** — the 982 HR continental settlement explains centuries of separation from maritime Common Suvan
 
@@ -307,7 +309,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Avren culture profile](../../../../History/Culture%20and%20customs/Avren.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Avren culture profile](../../../../History/Culture%20and%20customs/Avren.md). These entries are canonical for Avren; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -328,7 +330,7 @@ Grounded in the [Avren culture profile](../../../../History/Culture%20and%20cust
 
 ## Sister-language lexicon expansion
 
-Eight variants mirror Eda’s expansion. Four reuse early Eda forms where coastal or island use remains realistic, restoring final p where applicable; four are Avren replacements for inland life.
+Eight variants mirror Eda’s expansion and are canonical for Avren. Four reuse early Eda forms where coastal or island use remains realistic, restoring final p where applicable; four are Avren replacements for inland life.
 
 | Variant | English | Origin | Context |
 |---|---|---|---|

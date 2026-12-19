@@ -1,6 +1,8 @@
-# Teröl — Dialect Reference (Proposed Worldbuilding)
+# Teröl — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Teröl is one of the seven homeland dialects spoken on both shores of **The Narrows** (the ferrymen's dialect), tied historically to the boat-exchange wedding custom and the 126 HR Seyri migration.
+**Status:** Canon lexicon for Teröl, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Teröl is one of the seven homeland dialects spoken on both shores of **The Narrows** (the ferrymen's dialect), tied historically to the boat-exchange wedding custom and the 126 HR Seyri migration.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Teröl. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ## Contents
 
@@ -110,7 +112,7 @@ Just as real-world regional dialects keep older substrate words or coin unrelate
 
 ## 5. Teröl-specific lexicon: ferry gear, geography & gaps
 
-These forms are proposed **Teröl-only** words filling gaps that **Common Suvan does not yet have**—built from local life on The Narrows and following Teröl's coda-`r` drop and soft endings:
+These forms are canonical **Teröl-only** words filling gaps that **Common Suvan does not yet have**—built from local life on The Narrows and following Teröl's coda-`r` drop and soft endings:
 
 ### 5.1. Ferry, quay & navigation items
 
@@ -177,7 +179,7 @@ These forms are proposed **Teröl-only** words filling gaps that **Common Suvan 
 
 ## 8. Register notes & guardrails
 
-* Keep these forms strictly inside the **Teröl** dossier; do not count them toward Common Suvan's 1000 approved headwords.
+* Keep Teröl's canonical lexicon inside the **Teröl** dossier; do not count it toward Common Suvan's 1000 approved headwords.
 * When writing in Teröl, let speakers code-switch naturally—using `limä`, `an`, `-na`, and distinct local roots like `güp`, `pül`, `väm`, `dölä`, and `boğä` with locals, and shifting back toward Common Suvan with outsiders or officials.
 
 ## Mutual intelligibility estimates
@@ -198,7 +200,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Teröl culture profile](../../../../History/Culture%20and%20customs/Teröl.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Teröl culture profile](../../../../History/Culture%20and%20customs/Teröl.md). These entries are canonical for Teröl; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -213,7 +215,7 @@ Grounded in the [Teröl culture profile](../../../../History/Culture%20and%20cus
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Moderate**. This adds **16** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Moderate**. This adds **16** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Teröl and remain outside the Common Suvan headword count.
 
 Everyday forms show final-r reduction where relevant; formal spelling may restore it.
 

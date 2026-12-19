@@ -1,6 +1,8 @@
-# Eda — Dialect Reference (Proposed Worldbuilding)
+# Eda — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Eda is an island chain dialect spoken across the archipelago communities connected by ferry routes to both Limär's main harbour and Teröl's Narrows crossing. Unlike isolated mountain or tundra dialects, island speech evolved through **maritime contact**, creating a hybrid that blends Common Suvian core grammar with specialized maritime vocabulary similar to Teröl but with unique island-specific innovations developed over centuries of coastal-island trade.
+**Status:** Canon lexicon for Eda, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Eda is an island chain dialect spoken across the archipelago communities connected by ferry routes to both Limär's main harbour and Teröl's Narrows crossing. Unlike isolated mountain or tundra dialects, island speech evolved through **maritime contact**, creating a hybrid that blends Common Suvian core grammar with specialized maritime vocabulary similar to Teröl but with unique island-specific innovations developed over centuries of coastal-island trade.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Eda. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
@@ -273,7 +275,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Eda culture profile](../../../../History/Culture%20and%20customs/Eda.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Eda culture profile](../../../../History/Culture%20and%20customs/Eda.md). These entries are canonical for Eda; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -290,7 +292,7 @@ Grounded in the [Eda culture profile](../../../../History/Culture%20and%20custom
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Conservative**. This adds **8** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Conservative**. This adds **8** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Eda and remain outside the Common Suvan headword count.
 
 Everyday forms reflect ş → s and final p → f where applicable.
 

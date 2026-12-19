@@ -1,6 +1,8 @@
-# Zür — Dialect Reference (Proposed Worldbuilding)
+# Zür — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Zür is the homeland dialect of the southern tundra interior and the **winter circuit**—a network of seasonal stores, upland-ice passes, and annual meeting grounds where families return each year. While its spelling stays largely close to Common Suvan, Zür is immediately recognizable by its **stem-initial stress**, its unique **`-öl` route case**, and its hardy, overland travel lexicon.
+**Status:** Canon lexicon for Zür, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Zür is the homeland dialect of the southern tundra interior and the **winter circuit**—a network of seasonal stores, upland-ice passes, and annual meeting grounds where families return each year. While its spelling stays largely close to Common Suvan, Zür is immediately recognizable by its **stem-initial stress**, its unique **`-öl` route case**, and its hardy, overland travel lexicon.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Zür. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ## Contents
 
@@ -77,7 +79,7 @@ Across the sparse interior tundra, seasonal families kept older overland words t
 
 ## 5. Zür-specific vocabulary: winter circuit, tundra & stores
 
-These proposed **Zür-only** terms cover overland travel, upland ice, and annual meeting grounds that **Common Suvan does not yet have**:
+These canonical **Zür-only** terms cover overland travel, upland ice, and annual meeting grounds that **Common Suvan does not yet have**:
 
 ### 5.1. Circuit & camp structures
 
@@ -218,7 +220,7 @@ Due to geographic proximity and centuries of trade contact:
 
 ## 8. Register notes & guardrails
 
-* Keep Zür forms strictly separate from Common Suvan's **1000** canon headwords.
+* Keep Zür's canonical lexicon separate from Common Suvan's **1000** headwords.
 * Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
 * Recognize Laga loanwords as cultural markers of mountain-tundra trade routes, not Common Suvian heritage.
 * Always preserve Common spelling (`limär`, `koräp`, `däm`) when writing standard Zür prose; mark **stem-initial stress** only in pronunciation guides.
@@ -242,7 +244,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Zür culture profile](../../../../History/Culture%20and%20customs/Zür.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Zür culture profile](../../../../History/Culture%20and%20customs/Zür.md). These entries are canonical for Zür; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -260,7 +262,7 @@ Grounded in the [Zür culture profile](../../../../History/Culture%20and%20custo
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Divergent**. This adds **20** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Divergent**. This adds **20** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Zür and remain outside the Common Suvan headword count.
 
 Spelling is unchanged; these forms take stem-initial stress in speech.
 
