@@ -1,12 +1,14 @@
-# Lahi — Dialect Reference (Proposed Worldbuilding)
+# Lahi — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Lahi is a highland mountain valley dialect spoken in the deep interior valleys and basins beyond the coastal plains — isolated by mountains, separated from both the Narrows ferry system (Teröl), the coastal courts (Seyri), and the southern tundra routes (Zür). This extreme isolation has created **the most divergent dialect** of Common Suvan while still maintaining enough structure to recognize it as related.
+**Status:** Canon lexicon for Lahi, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Lahi is a highland mountain valley dialect spoken in the deep interior valleys and basins beyond the coastal plains — isolated by mountains, separated from both the Narrows ferry system (Teröl), the coastal courts (Seyri), and the southern tundra routes (Zür). This extreme isolation has created **the most divergent dialect** of Common Suvan while still maintaining enough structure to recognize it as related.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Lahi. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
 ## Atlas alignment note
 
-For new expansions, use the atlas-defined Lahi rules below. Older proposals for free word order or wholesale case loss are non-canon alternates and should not be treated as atlas rules. The numbered sections below are retained only as alternate proposals for comparison.
+For new grammar expansions, use the atlas-defined Lahi rules below. Lexicon entries in this dossier are canonical for Lahi; only the older grammar proposals for free word order or wholesale case loss are non-canon alternates. The numbered sections below retain those grammar alternates for comparison.
 
 - /k/ before front vowels may become ç /tʃ/: küş → çüş.
 - Case and role particles join to the first word of the following noun phrase: ba däm → badäm; ba zä däm → bazä däm; ba nala däm → banala däm.
@@ -240,7 +242,7 @@ These are loanwords from other dialects or languages that have been repurposed:
 - Free word order due to reduced case system
 
 ### Guardrails for non-contradiction with established rules:
-1. **Core 1000 headwords remain valid** — Lahi doesn't claim new canonical vocabulary; its distinct forms are dialect-specific only
+1. **Core 1000 headwords remain valid** — Lahi's lexicon is canonical for Lahi and does not add Common Suvan headwords
 2. **Grammar particles (şel, le, ba, mi, im) retain their core meanings** — only merged into fewer forms (*be*, *hi*)
 3. **Stress pattern remains a phonetic feature, not spelling change** — written Lahi can still use standard Common Suvan orthography
 4. **No contradiction with worldbuilding history** — the 246 HR mountain settlement explains centuries of isolation
@@ -300,7 +302,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Lahi culture profile](../../../../History/Culture%20and%20customs/Lahi.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Lahi culture profile](../../../../History/Culture%20and%20customs/Lahi.md). These entries are canonical for Lahi; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -317,9 +319,9 @@ Grounded in the [Lahi culture profile](../../../../History/Culture%20and%20custo
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Highly divergent**. This adds **28** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Highly divergent**. This adds **28** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Lahi and remain outside the Common Suvan headword count.
 
-Forms follow the dossier’s proposed highland changes: k → ç before front vowels, ğ → h, ş → s, and final-n loss where applicable.
+Forms are canonical Lahi lexical variants, including k → ç before front vowels, ğ → h, ş → s, and final-n loss where applicable; grammar changes remain subject to the atlas-alignment note.
 
 | Variant | English | Context |
 |---|---|---|

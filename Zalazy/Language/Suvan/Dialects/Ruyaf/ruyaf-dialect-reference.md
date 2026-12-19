@@ -1,6 +1,8 @@
-# Ruyaf — Dialect Reference (Proposed Worldbuilding)
+# Ruyaf — Dialect Reference (Canon Lexicon)
 
-**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Ruyaf is a coastal dialect spoken along the **Ruyaf Coast** (from `ruyaf` = "coast; shore") — a fishing and trading community that developed between the Narrows ferry system and the inland tundra routes. Unlike Teröl's ferry culture or Seyri's court traditions, Ruyaf blends maritime survival with seasonal market trade, creating a unique hybrid dialect.
+**Status:** Canon lexicon for Ruyaf, within a dialect dossier kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Ruyaf is a coastal dialect spoken along the **Ruyaf Coast** (from `ruyaf` = "coast; shore") — a fishing and trading community that developed between the Narrows ferry system and the inland tundra routes. Unlike Teröl's ferry culture or Seyri's court traditions, Ruyaf blends maritime survival with seasonal market trade, creating a unique hybrid dialect.
+
+**Lexicon canon:** All lexicons in this dossier are canonical for Ruyaf. They do not add to or alter Common Suvan's 1,000 headwords. This is variety-local lexicon canon; grammar proposals remain separate.
 
 ---
 
@@ -112,7 +114,7 @@ Ruyaf has developed completely independent roots for key concepts that Common Su
 
 ## 5. Ruyaf-specific lexicon: seasonal cycles & trade routes
 
-These proposed **Ruyaf-only** terms fill gaps not covered by Common Suvan, Teröl, or Seyri — built from coastal-trading life and following Ruyaf's phonetic patterns:
+These canonical **Ruyaf-only** terms fill gaps not covered by Common Suvan, Teröl, or Seyri — built from coastal-trading life and following Ruyaf's phonetic patterns:
 
 ### 5.1. Coastal seasons & market cycles
 
@@ -212,7 +214,7 @@ Proposed estimates of mutual intelligibility with the other nine dialect and sis
 
 ## Cultural lexicon and expressions
 
-Grounded in the [Ruyaf culture profile](../../../../History/Culture%20and%20customs/Ruyaf.md). These entries follow the atlas-aligned rules for new material.
+Grounded in the [Ruyaf culture profile](../../../../History/Culture%20and%20customs/Ruyaf.md). These entries are canonical for Ruyaf; atlas-aligned rules govern new material.
 
 | Term or expression | Meaning | Use |
 |---|---|---|
@@ -230,7 +232,7 @@ Grounded in the [Ruyaf culture profile](../../../../History/Culture%20and%20cust
 
 ## Similarity-based vocabulary expansion
 
-Similarity to Common Suvan: **Close**. This adds **12** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms remain outside the Common Suvan headword count.
+Similarity to Common Suvan: **Close**. This adds **12** dialect-specific word variants. The count reflects lexical divergence, not a measured intelligibility percentage. These forms are canonical for Ruyaf and remain outside the Common Suvan headword count.
 
 Formal local spellings are shown; casual dockside clipping remains register-dependent.
 
