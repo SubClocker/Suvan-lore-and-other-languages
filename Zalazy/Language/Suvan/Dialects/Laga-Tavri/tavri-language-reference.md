@@ -1,6 +1,6 @@
 # Tavri — Language Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon sister language dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when island communities who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
+**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Tavri is an **extreme offshoot of Laga that evolved during the 950 HR complete cultural break**, when island communities who had already rejected Common Suvian as "foreign" chose to reject even their own Laga identity. Unlike other dialects that diverged through isolation or trade, Tavri represents **complete linguistic re-creation** — speakers actively developed a new language system that bears minimal resemblance to Common Suvan beyond the most basic structural concepts.
 
 ---
 

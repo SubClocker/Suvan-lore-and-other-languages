@@ -1,6 +1,6 @@
 # Teröl — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Teröl is one of the seven homeland dialects spoken on both shores of **The Narrows** (the ferrymen's dialect), tied historically to the boat-exchange wedding custom and the 126 HR Seyri migration.
+**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Teröl is one of the seven homeland dialects spoken on both shores of **The Narrows** (the ferrymen's dialect), tied historically to the boat-exchange wedding custom and the 126 HR Seyri migration.
 
 ## Contents
 
@@ -177,5 +177,5 @@ These forms are proposed **Teröl-only** words filling gaps that **Common Suvan 
 
 ## 8. Register notes & guardrails
 
-* Keep these forms strictly inside the **Teröl** dossier; do not count them toward Common Suvan's 500 approved headwords.
+* Keep these forms strictly inside the **Teröl** dossier; do not count them toward Common Suvan's 1000 approved headwords.
 * When writing in Teröl, let speakers code-switch naturally—using `limä`, `an`, `-na`, and distinct local roots like `güp`, `pül`, `väm`, `dölä`, and `boğä` with locals, and shifting back toward Common Suvan with outsiders or officials.

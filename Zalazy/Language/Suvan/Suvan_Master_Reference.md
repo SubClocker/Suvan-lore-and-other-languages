@@ -1,6 +1,6 @@
 # Common Suvan — Master Reference
 
-**Working standard: 500 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
+**Working standard: 1,000 distinct approved dictionary headwords.** This revision consolidates the 200-headword baseline and every subsequent confirmed vocabulary group recovered from the project discussions, including the maritime vocabulary and the active/passive participles. Regularly generated inflections, derivatives, ordinals and compound numerals are not counted as new headwords. Fixed lexicalized compounds explicitly accepted as dictionary entries are retained. The name **Common Suvan** designates the standard language in the accompanying planetary worldbuilding; **Suvan** remains the project name.
 
 **Purpose:** A personal, naturalistic constructed language for speaking, writing, literature, poetry, singing and rhyming. Suvan is intended to be simple, memorable and expressive. Its sound palette draws on Serbian, English, Turkish, Azerbaijani-style vowel and consonant choices, and Hebrew, without claiming a genetic relationship to any real language family.
 
@@ -12,7 +12,7 @@
 2. Phonotactics and musicality
 3. Core grammar
 4. Root and derivation system
-5. Complete dictionary (500 headwords)
+5. Complete dictionary (1,000 headwords)
 6. Numeral construction
 7. Example sentences, literary tests and songs
 8. Open decisions and PolyGlot notes
@@ -455,7 +455,7 @@ Derived examples from the new verbs: korüren = sailing; koran = sailor (one who
 - bezudäm (east) and măndäm (west) are approved whole lexical forms; their spellings are authoritative. Do not infer a general directional suffix or replace măndäm with a newly generated form.
 - neb has the meanings earth, soil and land. nebkän (continent) is a separate confirmed word. yealit (sacred) is established, alongside yeal (God); no new productive -it suffix is inferred.
 
-## 5. Complete dictionary — 500 headwords
+## 5. Complete dictionary — 1,000 headwords
 
 The core grammar established 41 headwords; the original vocabulary chapter added 159. The next seven expansion groups add 116 distinct entries. All entries below use the recovered confirmed forms and meanings, with subsequent corrections. Multiple meanings of a single spelling (e.g. däm, kürsayya, neb, yuç) count once; individually approved noun/verb headwords such as püs and lepüs have different dictionary forms and count separately. The 15 numeral headwords include the conventional forms 0–10 and four magnitude words. Generated inflections, conjugated verbs, compound numerals, ordinals and derived forms are excluded from this total, except explicit lexicalized entries adopted as part of a list.
 
@@ -483,9 +483,12 @@ The core grammar established 41 headwords; the original vocabulary chapter added
 | Weather, navigation and maritime vocabulary (15 nouns; 2 verbs) | 17 |
 | Gap-filling essentials (section 5.19) | 40 |
 | Practical vocabulary expansion (sections 5.20–5.32) | 144 |
-| **Total** | **500** |
+| Verb-family expansion (sections 5.33–5.44) | 300 |
+| Noun and relational-adjective expansion (sections 5.45–5.49) | 100 |
+| Adjective and abstract-quality expansion (sections 5.50–5.54) | 100 |
+| **Total** | **1,000** |
 
-Count audit: 200 + 18 + 15 + 13 + 18 + 15 + 20 + 17 = 316 approved headwords before this expansion. The 40 gap-filling entries in 5.19 and the 144 practical entries in 5.20–5.32 add 184 distinct headwords, giving 316 + 40 + 144 = 500. Generated inflections, derivatives, ordinals and compound numerals remain excluded. See section 10.
+Count audit: the previous 500 headwords are preserved. The verb-family expansion adds 300, the noun/relational-adjective expansion adds 100, and the adjective/abstract-quality expansion adds 100, giving 500 + 300 + 100 + 100 = 1000. Generated forms are counted here only because they are explicitly listed as lexicalized dictionary entries; unlisted regular derivatives remain excluded. See section 10.
 
 ### 5.0 Core vocabulary (41)
 
@@ -1199,6 +1202,618 @@ These are fixed lexicalized words, not a new unrestricted compounding rule.
 | şäruvöğ | şäru thaw season + vöğ slush | seasonal route-blocking thaw slush; couriers |
 | limärpüş | limär harbour + püş path | marked walking route into a harbour; port settlements |
 
+The following 500 entries are selected lexicalized formations. Roots were coined from Suvan's own phonology without real-world language etymologies; accidental resemblance is possible. Contexts are in-world usage areas, not claims of dated attestation; technical entries belong to the later rail/radio/digital era. Listing a derived form here does not make every possible derivative a dictionary headword.
+
+### 5.33 Verb families: Agriculture and food production (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lexux | to farm | Agriculture and food production |
+| xuxeva | the act/process of farming | Agriculture and food production |
+| xuxan | one who farms | Agriculture and food production |
+| xuxäç | tool for farming | Agriculture and food production |
+| xuxnese | place for farming | Agriculture and food production |
+| lepoh | to sow | Agriculture and food production |
+| poheva | the act/process of sowing | Agriculture and food production |
+| pohan | one who sows | Agriculture and food production |
+| pohäç | tool for sowing | Agriculture and food production |
+| pohnese | place for sowing | Agriculture and food production |
+| lekic | to plow | Agriculture and food production |
+| kiceva | the act/process of plowing | Agriculture and food production |
+| kican | one who plows | Agriculture and food production |
+| kicäç | tool for plowing | Agriculture and food production |
+| kicnese | place for plowing | Agriculture and food production |
+| leyăz | to harvest | Agriculture and food production |
+| yăzeva | the act/process of harvesting | Agriculture and food production |
+| yăzan | one who harvests | Agriculture and food production |
+| yăzäç | tool for harvesting | Agriculture and food production |
+| yăznese | place for harvesting | Agriculture and food production |
+| legas | to mill | Agriculture and food production |
+| gaseva | the act/process of milling | Agriculture and food production |
+| gasan | one who mills | Agriculture and food production |
+| gasäç | tool for milling | Agriculture and food production |
+| gasnese | place for milling | Agriculture and food production |
+
+### 5.34 Verb families: Food, fishing and forging (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lexăx | to bake | Food, fishing and forging |
+| xăxeva | the act/process of baking | Food, fishing and forging |
+| xăxan | one who bakes | Food, fishing and forging |
+| xăxäç | tool for baking | Food, fishing and forging |
+| xăxnese | place for baking | Food, fishing and forging |
+| lehüz | to brew | Food, fishing and forging |
+| hüzeva | the act/process of brewing | Food, fishing and forging |
+| hüzan | one who brews | Food, fishing and forging |
+| hüzäç | tool for brewing | Food, fishing and forging |
+| hüznese | place for brewing | Food, fishing and forging |
+| ledox | to preserve | Food, fishing and forging |
+| doxeva | the act/process of preserving | Food, fishing and forging |
+| doxan | one who preserves | Food, fishing and forging |
+| doxäç | tool for preserving | Food, fishing and forging |
+| doxnese | place for preserving | Food, fishing and forging |
+| ledüx | to fish | Food, fishing and forging |
+| düxeva | the act/process of fishing | Food, fishing and forging |
+| düxan | one who fishes | Food, fishing and forging |
+| düxäç | tool for fishing | Food, fishing and forging |
+| düxnese | place for fishing | Food, fishing and forging |
+| lefăh | to forge | Food, fishing and forging |
+| făheva | the act/process of forging | Food, fishing and forging |
+| făhan | one who forges | Food, fishing and forging |
+| făhäç | tool for forging | Food, fishing and forging |
+| făhnese | place for forging | Food, fishing and forging |
+
+### 5.35 Verb families: Craft, care and delivery (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lezoş | to weave | Craft, care and delivery |
+| zoşeva | the act/process of weaving | Craft, care and delivery |
+| zoşan | one who weaves | Craft, care and delivery |
+| zoşäç | tool for weaving | Craft, care and delivery |
+| zoşnese | place for weaving | Craft, care and delivery |
+| lerib | to heal | Craft, care and delivery |
+| ribeva | the act/process of healing | Craft, care and delivery |
+| riban | one who heals | Craft, care and delivery |
+| ribäç | tool for healing | Craft, care and delivery |
+| ribnese | place for healing | Craft, care and delivery |
+| lezăc | to guide | Craft, care and delivery |
+| zăceva | the act/process of guiding | Craft, care and delivery |
+| zăcan | one who guides | Craft, care and delivery |
+| zăcüren | guiding | Craft, care and delivery |
+| zăceşin | guided | Craft, care and delivery |
+| lelöx | to deliver | Craft, care and delivery |
+| löxeva | the act/process of delivering | Craft, care and delivery |
+| löxan | one who delivers | Craft, care and delivery |
+| löxäç | tool for delivering | Craft, care and delivery |
+| löxnese | place for delivering | Craft, care and delivery |
+| lelib | to guard | Craft, care and delivery |
+| libeva | the act/process of guarding | Craft, care and delivery |
+| liban | one who guards | Craft, care and delivery |
+| libäç | tool for guarding | Craft, care and delivery |
+| libnese | place for guarding | Craft, care and delivery |
+
+### 5.36 Verb families: Society, trade and learning (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| ledăh | to study | Society, trade and learning |
+| dăheva | the act/process of studying | Society, trade and learning |
+| dăhan | one who studies | Society, trade and learning |
+| dăhüren | studying | Society, trade and learning |
+| dăheşin | studied | Society, trade and learning |
+| legec | to trade | Society, trade and learning |
+| geceva | the act/process of trading | Society, trade and learning |
+| gecan | one who trades | Society, trade and learning |
+| gecäç | tool for trading | Society, trade and learning |
+| gecnese | place for trading | Society, trade and learning |
+| lehoc | to judge | Society, trade and learning |
+| hoceva | the act/process of judging | Society, trade and learning |
+| hocan | one who judges | Society, trade and learning |
+| hocüren | judging | Society, trade and learning |
+| hoceşin | judged | Society, trade and learning |
+| lezoh | to rule | Society, trade and learning |
+| zoheva | the act/process of ruling | Society, trade and learning |
+| zohan | one who rules | Society, trade and learning |
+| zohüren | ruling | Society, trade and learning |
+| zoheşin | ruled | Society, trade and learning |
+| lexox | to test | Society, trade and learning |
+| xoxeva | the act/process of testing | Society, trade and learning |
+| xoxan | one who tests | Society, trade and learning |
+| xoxüren | testing | Society, trade and learning |
+| xoxeşin | tested | Society, trade and learning |
+
+### 5.37 Verb families: Knowledge and assembly (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| leğăl | to prove | Knowledge and assembly |
+| ğăleva | the act/process of proving | Knowledge and assembly |
+| ğălan | one who proves | Knowledge and assembly |
+| ğălüren | proving | Knowledge and assembly |
+| ğăleşin | proved | Knowledge and assembly |
+| lerig | to discover | Knowledge and assembly |
+| rigeva | the act/process of discovering | Knowledge and assembly |
+| rigan | one who discovers | Knowledge and assembly |
+| rigüren | discovering | Knowledge and assembly |
+| rigeşin | discovered | Knowledge and assembly |
+| lekăb | to invent | Knowledge and assembly |
+| kăbeva | the act/process of inventing | Knowledge and assembly |
+| kăban | one who invents | Knowledge and assembly |
+| kăbüren | inventing | Knowledge and assembly |
+| kăbeşin | invented | Knowledge and assembly |
+| lexăt | to assemble | Knowledge and assembly |
+| xăteva | the act/process of assembling | Knowledge and assembly |
+| xătan | one who assembles | Knowledge and assembly |
+| xătäç | tool for assembling | Knowledge and assembly |
+| xătnese | place for assembling | Knowledge and assembly |
+| lelöh | to carve | Knowledge and assembly |
+| löheva | the act/process of carving | Knowledge and assembly |
+| löhan | one who carves | Knowledge and assembly |
+| löhäç | tool for carving | Knowledge and assembly |
+| löhnese | place for carving | Knowledge and assembly |
+
+### 5.38 Verb families: Tools, patrol and printing (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lepod | to saw | Tools, patrol and printing |
+| podeva | the act/process of sawing | Tools, patrol and printing |
+| podan | one who saws | Tools, patrol and printing |
+| podäç | tool for sawing | Tools, patrol and printing |
+| podnese | place for sawing | Tools, patrol and printing |
+| legam | to drill | Tools, patrol and printing |
+| gameva | the act/process of drilling | Tools, patrol and printing |
+| gaman | one who drills | Tools, patrol and printing |
+| gamäç | tool for drilling | Tools, patrol and printing |
+| gamnese | place for drilling | Tools, patrol and printing |
+| lenăd | to chisel | Tools, patrol and printing |
+| nădeva | the act/process of chiseling | Tools, patrol and printing |
+| nădan | one who chisels | Tools, patrol and printing |
+| nădäç | tool for chiseling | Tools, patrol and printing |
+| nădnese | place for chiseling | Tools, patrol and printing |
+| lelas | to patrol | Tools, patrol and printing |
+| laseva | the act/process of patroling | Tools, patrol and printing |
+| lasan | one who patrols | Tools, patrol and printing |
+| lasäç | tool for patroling | Tools, patrol and printing |
+| lasnese | place for patroling | Tools, patrol and printing |
+| levüx | to print | Tools, patrol and printing |
+| vüxeva | the act/process of printing | Tools, patrol and printing |
+| vüxan | one who prints | Tools, patrol and printing |
+| vüxäç | tool for printing | Tools, patrol and printing |
+| vüxnese | place for printing | Tools, patrol and printing |
+
+### 5.39 Verb families: Textiles, scouting and expression (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lerub | to bind | Textiles, scouting and expression |
+| rubeva | the act/process of binding | Textiles, scouting and expression |
+| ruban | one who binds | Textiles, scouting and expression |
+| rubäç | tool for binding | Textiles, scouting and expression |
+| rubnese | place for binding | Textiles, scouting and expression |
+| lemuh | to tailor | Textiles, scouting and expression |
+| muheva | the act/process of tailoring | Textiles, scouting and expression |
+| muhan | one who tailors | Textiles, scouting and expression |
+| muhäç | tool for tailoring | Textiles, scouting and expression |
+| muhnese | place for tailoring | Textiles, scouting and expression |
+| ledib | to scout | Textiles, scouting and expression |
+| dibeva | the act/process of scouting | Textiles, scouting and expression |
+| diban | one who scouts | Textiles, scouting and expression |
+| dibäç | tool for scouting | Textiles, scouting and expression |
+| dibnese | place for scouting | Textiles, scouting and expression |
+| letec | to translate | Textiles, scouting and expression |
+| teceva | the act/process of translating | Textiles, scouting and expression |
+| tecan | one who translates | Textiles, scouting and expression |
+| tecüren | translating | Textiles, scouting and expression |
+| teceşin | translated | Textiles, scouting and expression |
+| lelix | to compose | Textiles, scouting and expression |
+| lixeva | the act/process of composing | Textiles, scouting and expression |
+| lixan | one who composes | Textiles, scouting and expression |
+| lixüren | composing | Textiles, scouting and expression |
+| lixeşin | composed | Textiles, scouting and expression |
+
+### 5.40 Verb families: Technical work and conflict (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lexoc | to wire | later rail/radio/digital era |
+| xoceva | the act/process of wiring | later rail/radio/digital era |
+| xocan | one who wires | later rail/radio/digital era |
+| xocäç | tool for wiring | later rail/radio/digital era |
+| xocnese | place for wiring | later rail/radio/digital era |
+| lesăd | to stitch | Technical work and conflict |
+| sădeva | the act/process of stitching | Technical work and conflict |
+| sădan | one who stitches | Technical work and conflict |
+| sădäç | tool for stitching | Technical work and conflict |
+| sădnese | place for stitching | Technical work and conflict |
+| lexic | to fight | Technical work and conflict |
+| xiceva | the act/process of fighting | Technical work and conflict |
+| xican | one who fights | Technical work and conflict |
+| xicäç | tool for fighting | Technical work and conflict |
+| xicnese | place for fighting | Technical work and conflict |
+| lebec | to defend | Technical work and conflict |
+| beceva | the act/process of defending | Technical work and conflict |
+| becan | one who defends | Technical work and conflict |
+| becäç | tool for defending | Technical work and conflict |
+| becnese | place for defending | Technical work and conflict |
+| lepaz | to cast | Technical work and conflict |
+| pazeva | the act/process of casting | Technical work and conflict |
+| pazan | one who casts | Technical work and conflict |
+| pazäç | tool for casting | Technical work and conflict |
+| paznese | place for casting | Technical work and conflict |
+
+### 5.41 Verb families: Communication and processing (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lekăx | to transmit | later rail/radio/digital era |
+| kăxeva | the act/process of transmiting | later rail/radio/digital era |
+| kăxan | one who transmits | later rail/radio/digital era |
+| kăxüren | transmiting | later rail/radio/digital era |
+| kăxeşin | transmited | later rail/radio/digital era |
+| lelaz | to compute | later rail/radio/digital era |
+| lazeva | the act/process of computing | later rail/radio/digital era |
+| lazan | one who computes | later rail/radio/digital era |
+| lazüren | computing | later rail/radio/digital era |
+| lazeşin | computed | later rail/radio/digital era |
+| leyip | to sieve | Communication and processing |
+| yipeva | the act/process of sieving | Communication and processing |
+| yipan | one who sieves | Communication and processing |
+| yipäç | tool for sieving | Communication and processing |
+| yipnese | place for sieving | Communication and processing |
+| ledoc | to grind | Communication and processing |
+| doceva | the act/process of grinding | Communication and processing |
+| docan | one who grinds | Communication and processing |
+| docäç | tool for grinding | Communication and processing |
+| docnese | place for grinding | Communication and processing |
+| lecăx | to load | Communication and processing |
+| căxeva | the act/process of loading | Communication and processing |
+| căxan | one who loads | Communication and processing |
+| căxäç | tool for loading | Communication and processing |
+| căxnese | place for loading | Communication and processing |
+
+### 5.42 Verb families: Navigation and preservation (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| lehix | to unload | Navigation and preservation |
+| hixeva | the act/process of unloading | Navigation and preservation |
+| hixan | one who unloads | Navigation and preservation |
+| hixäç | tool for unloading | Navigation and preservation |
+| hixnese | place for unloading | Navigation and preservation |
+| lecüh | to chart | Navigation and preservation |
+| cüheva | the act/process of charting | Navigation and preservation |
+| cühan | one who charts | Navigation and preservation |
+| cühäç | tool for charting | Navigation and preservation |
+| cühnese | place for charting | Navigation and preservation |
+| lelăc | to pickle | Navigation and preservation |
+| lăceva | the act/process of pickling | Navigation and preservation |
+| lăcan | one who pickles | Navigation and preservation |
+| lăcäç | tool for pickling | Navigation and preservation |
+| lăcnese | place for pickling | Navigation and preservation |
+| leged | to smoke | Navigation and preservation |
+| gedeva | the act/process of smoking | Navigation and preservation |
+| gedan | one who smokes | Navigation and preservation |
+| gedäç | tool for smoking | Navigation and preservation |
+| gednese | place for smoking | Navigation and preservation |
+| lemud | to salt | Navigation and preservation |
+| mudeva | the act/process of salting | Navigation and preservation |
+| mudan | one who salts | Navigation and preservation |
+| mudäç | tool for salting | Navigation and preservation |
+| mudnese | place for salting | Navigation and preservation |
+
+### 5.43 Verb families: Signals, medicine and connection (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| legaş | to signal | Signals, medicine and connection |
+| gaşeva | the act/process of signaling | Signals, medicine and connection |
+| gaşan | one who signals | Signals, medicine and connection |
+| gaşüren | signaling | Signals, medicine and connection |
+| gaşeşin | signaled | Signals, medicine and connection |
+| lemăt | to diagnose | Signals, medicine and connection |
+| măteva | the act/process of diagnosing | Signals, medicine and connection |
+| mătan | one who diagnoses | Signals, medicine and connection |
+| mătüren | diagnosing | Signals, medicine and connection |
+| măteşin | diagnosed | Signals, medicine and connection |
+| lezoc | to bandage | Signals, medicine and connection |
+| zoceva | the act/process of bandaging | Signals, medicine and connection |
+| zocan | one who bandages | Signals, medicine and connection |
+| zocäç | tool for bandaging | Signals, medicine and connection |
+| zocnese | place for bandaging | Signals, medicine and connection |
+| lesăz | to recite | Signals, medicine and connection |
+| săzeva | the act/process of reciting | Signals, medicine and connection |
+| săzan | one who recites | Signals, medicine and connection |
+| săzüren | reciting | Signals, medicine and connection |
+| săzeşin | recited | Signals, medicine and connection |
+| leyoğ | to connect | later rail/radio/digital era |
+| yoğeva | the act/process of connecting | later rail/radio/digital era |
+| yoğan | one who connects | later rail/radio/digital era |
+| yoğüren | connecting | later rail/radio/digital era |
+| yoğeşin | connected | later rail/radio/digital era |
+
+### 5.44 Verb families: Animal husbandry and boats (25)
+
+| Suvan | English | Context |
+|---|---|---|
+| ledoş | to herd | Animal husbandry and boats |
+| doşeva | the act/process of herding | Animal husbandry and boats |
+| doşan | one who herds | Animal husbandry and boats |
+| doşäç | tool for herding | Animal husbandry and boats |
+| doşnese | place for herding | Animal husbandry and boats |
+| lediç | to row | Animal husbandry and boats |
+| diçeva | the act/process of rowing | Animal husbandry and boats |
+| diçan | one who rows | Animal husbandry and boats |
+| diçäç | tool for rowing | Animal husbandry and boats |
+| diçnese | place for rowing | Animal husbandry and boats |
+| lemăf | to paddle | Animal husbandry and boats |
+| măfeva | the act/process of paddling | Animal husbandry and boats |
+| măfan | one who paddles | Animal husbandry and boats |
+| măfäç | tool for paddling | Animal husbandry and boats |
+| măfnese | place for paddling | Animal husbandry and boats |
+| letüh | to steer | Animal husbandry and boats |
+| tüheva | the act/process of steering | Animal husbandry and boats |
+| tühan | one who steers | Animal husbandry and boats |
+| tühäç | tool for steering | Animal husbandry and boats |
+| tühnese | place for steering | Animal husbandry and boats |
+| lekăh | to moor | Animal husbandry and boats |
+| kăheva | the act/process of mooring | Animal husbandry and boats |
+| kăhan | one who moors | Animal husbandry and boats |
+| kăhäç | tool for mooring | Animal husbandry and boats |
+| kăhnese | place for mooring | Animal husbandry and boats |
+
+### 5.45 Nouns and relational adjectives: Law and society (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| lüh | law | Law and society |
+| lühris | relating to law | Law and society |
+| hăt | court | Law and society |
+| hătris | relating to court | Law and society |
+| măk | evidence | Law and society |
+| măkris | relating to evidence | Law and society |
+| ruş | contract | Law and society |
+| ruşris | relating to contract | Law and society |
+| hah | treaty | Law and society |
+| hahris | relating to treaty | Law and society |
+| löc | alliance | Law and society |
+| löcris | relating to alliance | Law and society |
+| goş | enemy | Law and society |
+| goşris | relating to enemy | Law and society |
+| xaş | citizen | Law and society |
+| xaşris | relating to citizen | Law and society |
+| pab | official | Law and society |
+| pabris | relating to official | Law and society |
+| săc | tax | Law and society |
+| săcris | relating to tax | Law and society |
+
+### 5.46 Nouns and relational adjectives: Kinship and community (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| fux | wealth | Kinship and community |
+| fuxris | relating to wealth | Kinship and community |
+| xöc | poverty | Kinship and community |
+| xöcris | relating to poverty | Kinship and community |
+| ves | gift | Kinship and community |
+| vesris | relating to gift | Kinship and community |
+| kăc | reward | Kinship and community |
+| kăcris | relating to reward | Kinship and community |
+| pip | wage | Kinship and community |
+| pipris | relating to wage | Kinship and community |
+| şiy | loan | Kinship and community |
+| şiyris | relating to loan | Kinship and community |
+| xök | relative | Kinship and community |
+| xökris | relating to relative | Kinship and community |
+| cüğ | marriage | Kinship and community |
+| cüğris | relating to marriage | Kinship and community |
+| liç | divorce | Kinship and community |
+| liçris | relating to divorce | Kinship and community |
+| zom | scholar | Kinship and community |
+| zomris | relating to scholar | Kinship and community |
+
+### 5.47 Nouns and relational adjectives: Time, food and plants (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| fub | century | Time, food and plants |
+| fubris | relating to century | Time, food and plants |
+| çäh | calendar | Time, food and plants |
+| çähris | relating to calendar | Time, food and plants |
+| tiy | festival | Time, food and plants |
+| tiyris | relating to festival | Time, food and plants |
+| diy | holiday | Time, food and plants |
+| diyris | relating to holiday | Time, food and plants |
+| ric | anniversary | Time, food and plants |
+| ricris | relating to anniversary | Time, food and plants |
+| kih | honey | Time, food and plants |
+| kihris | relating to honey | Time, food and plants |
+| lud | milk | Time, food and plants |
+| ludris | relating to milk | Time, food and plants |
+| dis | vegetable | Time, food and plants |
+| disris | relating to vegetable | Time, food and plants |
+| hăg | spice | Time, food and plants |
+| hăgris | relating to spice | Time, food and plants |
+| şib | nut | Time, food and plants |
+| şibris | relating to nut | Time, food and plants |
+
+### 5.48 Nouns and relational adjectives: Food, animals and health (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| hih | bean | Food, animals and health |
+| hihris | relating to bean | Food, animals and health |
+| făg | mushroom | Food, animals and health |
+| făgris | relating to mushroom | Food, animals and health |
+| ğăc | berry | Food, animals and health |
+| ğăcris | relating to berry | Food, animals and health |
+| xun | feather | Food, animals and health |
+| xunris | relating to feather | Food, animals and health |
+| hoç | scale | Food, animals and health |
+| hoçris | relating to scale | Food, animals and health |
+| yoc | horn | Food, animals and health |
+| yocris | relating to horn | Food, animals and health |
+| yăr | tail | Food, animals and health |
+| yărris | relating to tail | Food, animals and health |
+| düc | wing | Food, animals and health |
+| dücris | relating to wing | Food, animals and health |
+| bas | claw | Food, animals and health |
+| basris | relating to claw | Food, animals and health |
+| năz | fur | Food, animals and health |
+| năzris | relating to fur | Food, animals and health |
+
+### 5.49 Nouns and relational adjectives: War and technology (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| hox | disease | War and technology |
+| hoxris | relating to disease | War and technology |
+| luh | fever | War and technology |
+| luhris | relating to fever | War and technology |
+| gex | bandage | War and technology |
+| gexris | relating to bandage | War and technology |
+| lid | funeral | War and technology |
+| lidris | relating to funeral | War and technology |
+| săh | grave | War and technology |
+| săhris | relating to grave | War and technology |
+| gac | weapon | War and technology |
+| gacris | relating to weapon | War and technology |
+| hăf | armor | War and technology |
+| hăfris | relating to armor | War and technology |
+| lăx | shield | War and technology |
+| lăxris | relating to shield | War and technology |
+| haç | railway | War and technology |
+| haçris | relating to railway | War and technology |
+| ğăk | radio | War and technology |
+| ğăkris | relating to radio | War and technology |
+
+### 5.50 Adjectives and abstract qualities: Social and moral qualities (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| rix | just | Social and moral qualities |
+| rixida | quality of being just | Social and moral qualities |
+| lăh | unjust | Social and moral qualities |
+| lăhida | quality of being unjust | Social and moral qualities |
+| hök | trusting | Social and moral qualities |
+| hökida | quality of being trusting | Social and moral qualities |
+| voh | doubtful | Social and moral qualities |
+| vohida | quality of being doubtful | Social and moral qualities |
+| süx | selective | Social and moral qualities |
+| süxida | quality of being selective | Social and moral qualities |
+| zoğ | courageous | Social and moral qualities |
+| zoğida | quality of being courageous | Social and moral qualities |
+| xöd | patient | Social and moral qualities |
+| xödida | quality of being patient | Social and moral qualities |
+| tib | generous | Social and moral qualities |
+| tibida | quality of being generous | Social and moral qualities |
+| ğuş | humble | Social and moral qualities |
+| ğuşida | quality of being humble | Social and moral qualities |
+| dül | tolerant | Social and moral qualities |
+| dülida | quality of being tolerant | Social and moral qualities |
+
+### 5.51 Adjectives and abstract qualities: Size, texture and density (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| dod | tall | Size, texture and density |
+| dodida | quality of being tall | Size, texture and density |
+| rip | low | Size, texture and density |
+| ripida | quality of being low | Size, texture and density |
+| pox | thick | Size, texture and density |
+| poxida | quality of being thick | Size, texture and density |
+| fäh | thin | Size, texture and density |
+| fähida | quality of being thin | Size, texture and density |
+| dăc | dense | Size, texture and density |
+| dăcida | quality of being dense | Size, texture and density |
+| buş | sparse | Size, texture and density |
+| buşida | quality of being sparse | Size, texture and density |
+| xöç | crowded | Size, texture and density |
+| xöçida | quality of being crowded | Size, texture and density |
+| poc | quiet | Size, texture and density |
+| pocida | quality of being quiet | Size, texture and density |
+| vox | noisy | Size, texture and density |
+| voxida | quality of being noisy | Size, texture and density |
+| lüğ | loud | Size, texture and density |
+| lüğida | quality of being loud | Size, texture and density |
+
+### 5.52 Adjectives and abstract qualities: Condition and usability (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| vüh | clean | Condition and usability |
+| vühida | quality of being clean | Condition and usability |
+| xod | dirty | Condition and usability |
+| xodida | quality of being dirty | Condition and usability |
+| löd | fresh | Condition and usability |
+| lödida | quality of being fresh | Condition and usability |
+| bex | stale | Condition and usability |
+| bexida | quality of being stale | Condition and usability |
+| noc | ripe | Condition and usability |
+| nocida | quality of being ripe | Condition and usability |
+| pam | unripe | Condition and usability |
+| pamida | quality of being unripe | Condition and usability |
+| düh | raw | Condition and usability |
+| dühida | quality of being raw | Condition and usability |
+| toş | cooked | Condition and usability |
+| toşida | quality of being cooked | Condition and usability |
+| ğug | broken | Condition and usability |
+| ğugida | quality of being broken | Condition and usability |
+| çäç | whole | Condition and usability |
+| çäçida | quality of being whole | Condition and usability |
+
+### 5.53 Adjectives and abstract qualities: Possibility and knowledge (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| hăl | useful | Possibility and knowledge |
+| hălida | quality of being useful | Possibility and knowledge |
+| hüğ | useless | Possibility and knowledge |
+| hüğida | quality of being useless | Possibility and knowledge |
+| măx | necessary | Possibility and knowledge |
+| măxida | quality of being necessary | Possibility and knowledge |
+| xăf | possible | Possibility and knowledge |
+| xăfida | quality of being possible | Possibility and knowledge |
+| zăğ | impossible | Possibility and knowledge |
+| zăğida | quality of being impossible | Possibility and knowledge |
+| zăx | probable | Possibility and knowledge |
+| zăxida | quality of being probable | Possibility and knowledge |
+| doç | certain | Possibility and knowledge |
+| doçida | quality of being certain | Possibility and knowledge |
+| lux | uncertain | Possibility and knowledge |
+| luxida | quality of being uncertain | Possibility and knowledge |
+| kix | obvious | Possibility and knowledge |
+| kixida | quality of being obvious | Possibility and knowledge |
+| xăb | hidden | Possibility and knowledge |
+| xăbida | quality of being hidden | Possibility and knowledge |
+
+### 5.54 Adjectives and abstract qualities: Perception and comparison (20)
+
+| Suvan | English | Context |
+|---|---|---|
+| rug | visible | Perception and comparison |
+| rugida | quality of being visible | Perception and comparison |
+| xig | familiar | Perception and comparison |
+| xigida | quality of being familiar | Perception and comparison |
+| tüy | strange | Perception and comparison |
+| tüyida | quality of being strange | Perception and comparison |
+| xiç | different | Perception and comparison |
+| xiçida | quality of being different | Perception and comparison |
+| lăl | same | Perception and comparison |
+| lălida | quality of being same | Perception and comparison |
+| căb | equal | Perception and comparison |
+| căbida | quality of being equal | Perception and comparison |
+| lök | unequal | Perception and comparison |
+| lökida | quality of being unequal | Perception and comparison |
+| çăç | less | Perception and comparison |
+| çăçida | quality of being less | Perception and comparison |
+| toç | least | Perception and comparison |
+| toçida | quality of being least | Perception and comparison |
+| xub | too | Perception and comparison |
+| xubida | quality of being too | Perception and comparison |
+
 ### Lexical relationships (not new productive rules)
 
 Certain established words have intentionally similar forms. These aid memorization but do not automatically establish a new suffix or derivation rule.
@@ -1499,11 +2114,11 @@ One day we shall be words in a book that they will read. Beautiful words that sp
 - More categorical phonotactic rules for newly accepted clusters, including doubled consonants; a complete word-generator specification.
 - Whether ledan also means “to make”, whether a country-name suffix should be established, and whether adjectives may serve systematically as standalone demonym nouns. -ris already produces the geographic adjective (e.g. Zalaziris); no separate demonym ending was confirmed. An older draft used -ila, but it was not reconfirmed in this standard; däm means house/home and dämira means country.
 - Any separate feminine suffix; viş and vişa are two established lexical items, not proof of grammatical gender or a productive feminine suffix.
-- Further vocabulary expansion beyond 500 headwords to meet practical conversational and literary needs; no fixed root-length percentages.
+- Further vocabulary expansion beyond 1,000 headwords to meet practical conversational and literary needs; no fixed root-length percentages.
 
 ### 8.2. PolyGlot
 
-The Markdown reference is the current linguistic standard. The earlier CSV, XLSX and repaired project file were created at the 39-headword checkpoint and do not yet contain the expanded 500-headword lexicon. Updating this document does not modify the installed PolyGlot project.
+The Markdown reference is the current linguistic standard. The earlier CSV, XLSX and repaired project file were created at the 39-headword checkpoint and do not yet contain the expanded 1,000-headword lexicon. Updating this document does not modify the installed PolyGlot project.
 
 During testing, both spreadsheet import attempts produced incorrect Unicode characters in the user's PolyGlot project (e.g. ş and ä became mojibake). A repaired copy of the project was validated internally and the user confirmed it displayed correctly. Do not reimport the old spreadsheets to fix the problem.
 
@@ -1517,11 +2132,11 @@ Suggested workflow:
 6. Use the dictionary in section 5 as the authoritative list. Do not fill the lexicon with all productive conjugations/declensions. If bulk importing in the future, verify Unicode immediately and retain the original backup.
 7. When new vocabulary or rules are approved, update this reference first or record changes alongside it before synchronizing PolyGlot.
 
-**Next phase:** Common Suvan now has 500 approved headwords. Continue expansion through actual conversation, poems, song lyrics and semantic gaps; test participles and existing derivation before adding new voice or valency rules. Update the master reference whenever selections are approved, while keeping nonstandard dialects and worldbuilding ideas in their own section. Synchronize PolyGlot only with verified Common Suvan headwords and spellings.
+**Next phase:** Common Suvan now has 1,000 approved headwords. Continue expansion through actual conversation, poems, song lyrics and semantic gaps; test participles and existing derivation before adding new voice or valency rules. Update the master reference whenever selections are approved, while keeping nonstandard dialects and worldbuilding ideas in their own section. Synchronize PolyGlot only with verified Common Suvan headwords and spellings.
 
 ## 9. Historical setting, dialects and sister languages (worldbuilding)
 
-**Scope and status.** The creator supplied maps of a fictional planet and asked for a plausible history of Suvan's divergence and eventual global use. The resulting atlas is a developed fictional framework. Place names, historical chronology, regional sound shifts and nonstandard grammatical innovations are proposals for the fictional setting; the user authorized the geographical divisions and worldbuilding to be invented. They are separate from the confirmed Common Suvan linguistic standard in sections 1–8. No dialect-only word or inflection is added to the 500 Common Suvan headwords.
+**Scope and status.** The creator supplied maps of a fictional planet and asked for a plausible history of Suvan's divergence and eventual global use. The resulting atlas is a developed fictional framework. Place names, historical chronology, regional sound shifts and nonstandard grammatical innovations are proposals for the fictional setting; the user authorized the geographical divisions and worldbuilding to be invented. They are separate from the confirmed Common Suvan linguistic standard in sections 1–8. No dialect-only word or inflection is added to the 1,000 Common Suvan headwords.
 
 **Companion atlas and maps (saved in the Suvan Language folder, 19 December 2026):**
 
@@ -1866,6 +2481,7 @@ The earlier master-reference revision ended at 200 headwords. The following ledg
 | Geographic adjective example | 0 | 316 | Zalaziris from Zalazi + -ris; no special demonym noun rule confirmed |
 | Historical atlas and literary tests | 0 | **316** | Separate lore and illustrative texts; no nonstandard forms counted |
 | Practical vocabulary expansion | 184 | **500** | Integrated 40 gap-filling entries, 120 practical headwords and 24 fixed compounds in sections 5.19–5.32; regional vocabulary in 9.8 remains separate |
+| Common Suvan gap expansion | 500 | **1,000** | Added verb families, nouns/relational adjectives, and adjectives/abstract qualities in sections 5.33–5.54; no dialect forms counted |
 
 This audit recovers the actual submitted 18 expressive verbs. If the creator later identifies another separately approved word omitted from the recoverable record, it should be restored at that time. Do not fabricate a missing headword to match an earlier round-number total.
 

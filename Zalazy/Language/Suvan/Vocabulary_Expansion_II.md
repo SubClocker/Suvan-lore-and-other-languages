@@ -1,6 +1,6 @@
 # Common Suvan vocabulary expansion II (integrated proposal record)
 
-**INTEGRATED.** This file preserves the original proposal record for the 144 entries now approved in master sections 5.20–5.32. Together with the 40 gap-filling entries in section 5.19, Common Suvan now has **500** approved headwords. The master reference is authoritative.
+**INTEGRATED.** This file preserves the original proposal record for the 144 entries now approved in master sections 5.20–5.32. Together with the 40 gap-filling entries in section 5.19, this first integration brought Common Suvan to **500** approved headwords. Further gap filling in sections 5.33–5.54 brings the master to **1,000**; the master reference is authoritative.
 
 ## Method, realism and history
 
@@ -261,5 +261,5 @@ The etymologies use **only Suvan words**, from the approved master or the two pr
 - The `Vocabulary_Gap_Proposals.md` first round: **40 entries**, now in master section 5.19.
 - This document sections 1–12: **120 entries**, now in master sections 5.20–5.31.
 - This document section 13: **24 fixed compounds**, now in master section 5.32.
-- Total integrated: **184 additional headwords**. Common Suvan now has **500 approved headwords**.
+- Total integrated: **184 additional headwords**. This first integration brought Common Suvan to **500 approved headwords**; sections 5.33–5.54 add a further **500**, for **1,000** total.
 - Regional and sister-language vocabulary remains separate from the Common Suvan count; see master section 9.8.

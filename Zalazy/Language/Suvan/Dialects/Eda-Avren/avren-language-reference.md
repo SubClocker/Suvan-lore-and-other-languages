@@ -1,6 +1,6 @@
 # Avren — Language Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon sister language dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Avren is a **sister language that evolved from Eda's island dialect during the 982 HR continental settlement**, when archipelago communities migrated inland to escape coastal storms and seek trade opportunities on the facing continent. Unlike other dialects that remained connected (Teröl, Limär) or became isolated (Zür, Lahi), Avren represents **islanders who chose separation from Common Suvan** after centuries of maritime contact — creating a language distinct enough to be classified as separate while retaining Eda's foundational structure.
+**Status:** Non-canon sister language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Avren is a **sister language that evolved from Eda's island dialect during the 982 HR continental settlement**, when archipelago communities migrated inland to escape coastal storms and seek trade opportunities on the facing continent. Unlike other dialects that remained connected (Teröl, Limär) or became isolated (Zür, Lahi), Avren represents **islanders who chose separation from Common Suvan** after centuries of maritime contact — creating a language distinct enough to be classified as separate while retaining Eda's foundational structure.
 
 ---
 
@@ -231,7 +231,7 @@ These are loanwords from other dialects that have been repurposed for inland lif
 
 ### Guardrails for non-contradiction with established rules:
 1. **Avren is a SISTER LANGUAGE** — not just a dialect, but evolved into separate language through inland settlement
-2. **Core 500 headwords remain valid** — Avren doesn't claim new canonical vocabulary; its distinct forms are language-specific only
+2. **Core 1000 headwords remain valid** — Avren doesn't claim new canonical vocabulary; its distinct forms are language-specific only
 3. **Grammar particles retain core meanings** — merged cases (*be*, *hi*) still function as prepositions/postpositions, just simplified
 4. **Worldbuilding consistency** — the 982 HR continental settlement explains centuries of separation from maritime Common Suvan
 
@@ -258,7 +258,7 @@ These are loanwords from other dialects that have been repurposed for inland lif
 
 Avren is a **sister language that evolved from the Eda island dialect during the 982 HR continental settlement**, when archipelago communities migrated inland to escape coastal storms and seek trade opportunities on the facing continent. Unlike other dialects that remained connected (Teröl, Limär) or became isolated (Zür, Lahi), Avren represents **islanders who chose separation from Common Suvan after centuries of maritime contact**:
 
-1. **Vocabulary:** ~500 headwords modified + ~25 distinct inland terms
+1. **Vocabulary:** ~1000 headwords modified + ~25 distinct inland terms
 2. **Grammar:** Simplified case system (4-5 cases merged), object marker drop for all nouns, penultimate stress pattern
 3. **Phonology:** 7 vowels from 9 (*ö→e*), intervocalic -r → -l shift, simplified verb endings
 4. **Word order:** Free arrangement allowed due to reduced grammatical marking

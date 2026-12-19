@@ -1,6 +1,6 @@
 # Ruyaf — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Ruyaf is a coastal dialect spoken along the **Ruyaf Coast** (from `ruyaf` = "coast; shore") — a fishing and trading community that developed between the Narrows ferry system and the inland tundra routes. Unlike Teröl's ferry culture or Seyri's court traditions, Ruyaf blends maritime survival with seasonal market trade, creating a unique hybrid dialect.
+**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Ruyaf is a coastal dialect spoken along the **Ruyaf Coast** (from `ruyaf` = "coast; shore") — a fishing and trading community that developed between the Narrows ferry system and the inland tundra routes. Unlike Teröl's ferry culture or Seyri's court traditions, Ruyaf blends maritime survival with seasonal market trade, creating a unique hybrid dialect.
 
 ---
 

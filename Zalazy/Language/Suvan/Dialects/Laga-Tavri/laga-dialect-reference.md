@@ -1,6 +1,6 @@
 # Laga — Dialect Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon dialect dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is an island-dwelling community that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
+**Status:** Non-canon dialect dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Laga is an island-dwelling community that developed a **strong regional identity explicitly rejecting Common Suvan as "foreign language"** during the **890 HR coastal independence movement**. Unlike other dialects that evolved naturally through isolation or trade, Laga represents **conscious linguistic separatism** — speakers actively choose to replace Common Suvan forms with local alternatives to assert their cultural autonomy. This has created one of the most radically divergent varieties of the language family.
 
 ---
 

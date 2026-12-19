@@ -1,6 +1,6 @@
 # Seyri — Language Reference (Proposed Worldbuilding)
 
-**Status:** Non-canon sister-language dossier, kept separate from the **500-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Seyri descends from early **Teröl** emigrants who settled beyond the last regular ferry on the facing continent in **126 HR**, later adopting a five-vowel orthography (**882 HR**) and court translation norms (**1148 HR**). Because Seyri separated *before* Teröl lost word-final `r`, it preserves final `r` while diverging sharply in vowels, word order, case prefixation, and local lexicon.
+**Status:** Non-canon sister-language dossier, kept separate from the **1000-headword Common Suvan** master reference (`Suvan_Master_Reference.md`). Seyri descends from early **Teröl** emigrants who settled beyond the last regular ferry on the facing continent in **126 HR**, later adopting a five-vowel orthography (**882 HR**) and court translation norms (**1148 HR**). Because Seyri separated *before* Teröl lost word-final `r`, it preserves final `r` while diverging sharply in vowels, word order, case prefixation, and local lexicon.
 
 ## Contents
 
@@ -142,5 +142,5 @@ Because Seyri grew out of Teröl net-makers settling the low coastal plain and d
 
 ## 8. Register notes & guardrails
 
-* Keep Seyri strictly separate from Common Suvan's **500** canon headwords and from modern Teröl's dossier.
+* Keep Seyri strictly separate from Common Suvan's **1000** canon headwords and from modern Teröl's dossier.
 * When writing in Seyri, always enforce the **5-vowel limit** (`a e i o u`), **`ğ` → `g`**, **retained final `r`**, **SOV word order**, **prefixed `ba-`/`le-`/`mi-`**, and **inanimate `yan`-drop**.

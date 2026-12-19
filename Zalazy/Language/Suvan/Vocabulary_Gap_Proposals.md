@@ -1,6 +1,6 @@
 # Suvan vocabulary proposals (integrated)
 
-Status: integrated into the master reference. These 40 entries now appear in section 5.19; Common Suvan has 500 approved headwords.
+Status: integrated into the master reference. These 40 entries remain in master section 5.19; further expansion has brought Common Suvan to 1,000 approved headwords.
 
 | Suvan | Meaning | Historical motivation |
 |---|---|---|
@@ -45,4 +45,4 @@ Status: integrated into the master reference. These 40 entries now appear in sec
 | şumgür | clay bowl | şum + gür, pottery |
 | şämtav | market regulation | clipped şäma + tavir, clerk's term |
 
-40 entries integrated into master section 5.19. The forms were deliberately invented from Suvan's sound inventory, not based on real-world words. The in-world histories are speculative. Clipping in şämtav is one-off, not a new productive rule. Common Suvan now has 500 approved headwords.
+40 entries integrated into master section 5.19. The forms were deliberately invented from Suvan's sound inventory, not based on real-world words. The in-world histories are speculative. Clipping in şämtav is one-off, not a new productive rule. Further expansion has brought Common Suvan to 1,000 approved headwords.
